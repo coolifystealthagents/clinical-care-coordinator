@@ -135,14 +135,14 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
         Website / URL
         <input name="company_website" type="url" autoComplete="url" maxLength={240} placeholder="https://" />
       </label>
-      <label className="form-wide">
+      <label>
         Company Size <span aria-hidden="true">*</span>
         <select name="company_size" defaultValue="" required>
           <option value="" disabled>Select company size</option>
           {companySizes.map((value) => <option key={value}>{value}</option>)}
         </select>
       </label>
-      <label className="form-wide">
+      <label>
         How Many Positions to Fill <span aria-hidden="true">*</span>
         <select name="positions_to_fill" defaultValue="" required>
           <option value="" disabled>Select positions</option>

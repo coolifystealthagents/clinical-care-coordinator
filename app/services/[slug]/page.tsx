@@ -1,8 +1,18 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { site } from '@/lib/site';
 import { serviceBySlug } from '@/lib/content';
+
+const serviceVisuals: Record<string, { src: string; alt: string; position?: string }> = {
+  'patient-scheduling': { src: '/service-heroes/scheduling.webp', alt: 'A healthcare receptionist checks a tablet at an unoccupied clinic reception desk', position: 'center 44%' },
+  'referral-coordination': { src: '/editorial/services-care-coordination.webp', alt: 'Two administrative coordinators reviewing a handoff at a workstation', position: 'center 48%' },
+  'care-gap-outreach': { src: '/service-heroes/outreach.webp', alt: 'A healthcare worker sits at a computer workstation in a clinic', position: 'center 48%' },
+  'records-coordination': { src: '/service-heroes/records.webp', alt: 'A person uses a stylus to review charts on a tablet at a desk', position: 'center 50%' },
+  'patient-communication': { src: '/service-heroes/communication.webp', alt: 'A healthcare office worker types at a desktop computer', position: 'center 48%' },
+  'care-team-administration': { src: '/service-heroes/team-admin.webp', alt: 'Two healthcare professionals reviewing paperwork together in a clinic office', position: 'center 48%' },
+};
 
 export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
 
@@ -25,6 +35,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const service = serviceBySlug(slug);
   if (!service) notFound();
+  const visual = serviceVisuals[service.slug];
   const url = `https://${site.domain}/services/${service.slug}`;
   const schema = {
     '@context': 'https://schema.org',
@@ -42,8 +53,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   return <main id="main-content">
     <section className={`service-hero service-hero-${service.theme}`}>
       <div className="hero-copy"><nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/services">Services</Link><span aria-hidden="true">/</span><span>{service.name}</span></nav><p className="eyebrow">Focused administrative role</p><h1>{service.name}</h1><p className="hero-body">{service.scope}</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this workflow</Link><a className="quiet-link" href="#scope">Inspect the scope</a></div></div>
-      <aside className="scope-note"><p className="eyebrow">Role boundary</p><p><strong>Administrative preparation supports the path.</strong></p><p>{service.licensed[0]}, {service.licensed[1].toLowerCase()}, and other protected decisions stay with licensed or authorized staff.</p></aside>
+      <figure className="service-hero-media"><Image src={visual.src} alt={visual.alt} fill priority sizes="(max-width: 950px) 92vw, 48vw" style={{ objectPosition: visual.position }} /></figure>
     </section>
+
+    <section className="service-boundary-strip" aria-label="Administrative role boundary"><p className="eyebrow">Role boundary</p><p><strong>Administrative preparation supports the path; it does not transfer clinical authority.</strong></p><p>{service.licensed[0]}, {service.licensed[1].toLowerCase()}, and other protected decisions stay with licensed or authorized staff.</p></section>
 
     <section id="scope" className="section service-intro"><div><p className="eyebrow">Role brief</p><h2>One queue, explicit authority, visible evidence.</h2></div><p>{service.short} The role works from your approved procedure and records what happened, what supports the status, and who owns the next action. Scope changes return to your accountable manager for approval.</p></section>
 
