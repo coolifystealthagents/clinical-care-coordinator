@@ -75,6 +75,31 @@ const services = read('lib/site.ts');
 check((services.match(/slug: '/g) || []).length === 6, 'Exactly six service records are required');
 const servicePage = read('app/services/[slug]/page.tsx');
 check(!/['"]provider['"]?\s*:/.test(servicePage), 'Unsupported Service provider relationship returned');
+const servicesIndex = read('app/services/page.tsx');
+const workflowItems = [
+  ['InboxIcon', 'Receive', 'A referral arrives through an approved channel and is entered with its source and current status.'],
+  ['ClipboardCheckIcon', 'Check', 'The coordinator checks the defined receipt signal and marks only the listed missing items.'],
+  ['RouteIcon', 'Route', 'A stalled transfer or unclear destination pauses for the named team owner, with the source context intact.'],
+  ['CircleCheckIcon', 'Close', 'The record shows the receipt evidence or the owner who accepted the unresolved next action.'],
+];
+let workflowPosition = servicesIndex.indexOf('const workflow = [');
+check(workflowPosition >= 0, 'Referral workflow configuration missing');
+check(servicesIndex.includes('<ol className="workflow-example-list">'), 'Referral workflow must remain a semantic ordered list');
+for (const [icon, title, copy] of workflowItems) {
+  const nextPosition = servicesIndex.indexOf(`icon: ${icon}, title: '${title}', copy: '${copy}'`, workflowPosition);
+  check(nextPosition > workflowPosition, `Referral workflow item changed or reordered: ${title}`);
+  workflowPosition = nextPosition;
+}
+check((servicesIndex.match(/<li key=\{title\}>/g) || []).length === 1, 'Referral workflow list item owner changed');
+check(!servicesIndex.includes('0{index + 1}'), 'Referral workflow numeric labels returned');
+check(servicesIndex.includes('<Icon />'), 'Referral workflow icons missing');
+check(servicesIndex.includes('Explore referral coordination'), 'Referral workflow CTA copy changed');
+check(servicesIndex.includes('href="/services/referral-coordination"'), 'Referral workflow CTA destination changed');
+const icons = read('components/Icons.tsx');
+for (const [icon] of workflowItems) {
+  check(icons.includes(`export function ${icon}()`), `Missing referral workflow icon: ${icon}`);
+}
+check((icons.match(/aria-hidden="true" focusable="false"/g) || []).length >= 4, 'Referral workflow icons must be decorative and unfocusable');
 
 const reviews = JSON.parse(read('app/data/review-provenance.json'));
 check(reviews.records.length === 10, 'Exactly ten sourced reviews are required');

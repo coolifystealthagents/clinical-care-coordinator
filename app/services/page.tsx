@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { CircleCheckIcon, ClipboardCheckIcon, InboxIcon, RouteIcon } from '@/components/Icons';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -61,10 +62,10 @@ const comparison = [
 ];
 
 const workflow = [
-  ['Receive', 'A referral arrives through an approved channel and is entered with its source and current status.'],
-  ['Check', 'The coordinator checks the defined receipt signal and marks only the listed missing items.'],
-  ['Route', 'A stalled transfer or unclear destination pauses for the named team owner, with the source context intact.'],
-  ['Close', 'The record shows the receipt evidence or the owner who accepted the unresolved next action.'],
+  { icon: InboxIcon, title: 'Receive', copy: 'A referral arrives through an approved channel and is entered with its source and current status.' },
+  { icon: ClipboardCheckIcon, title: 'Check', copy: 'The coordinator checks the defined receipt signal and marks only the listed missing items.' },
+  { icon: RouteIcon, title: 'Route', copy: 'A stalled transfer or unclear destination pauses for the named team owner, with the source context intact.' },
+  { icon: CircleCheckIcon, title: 'Close', copy: 'The record shows the receipt evidence or the owner who accepted the unresolved next action.' },
 ];
 
 export default function ServicesPage() {
@@ -94,7 +95,7 @@ export default function ServicesPage() {
 
     <section className="section service-workflow-example">
       <div className="workflow-example-copy"><p className="eyebrow">A concrete workflow</p><h2>What a referral handoff can look like.</h2><p>For example, a team can define how a routine referral enters its queue, what counts as receipt, and who owns an exception. The coordinator follows those administrative steps and records the evidence; the care team retains destination and priority decisions.</p><Link className="quiet-link" href="/services/referral-coordination">Explore referral coordination</Link></div>
-      <ol className="workflow-example-list">{workflow.map(([title, copy], index) => <li key={title}><span aria-hidden="true">0{index + 1}</span><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol>
+      <ol className="workflow-example-list">{workflow.map(({ icon: Icon, title, copy }) => <li key={title}><span className="workflow-example-icon" aria-hidden="true"><Icon /></span><div className="workflow-example-text"><h3>{title}</h3><p>{copy}</p></div></li>)}</ol>
     </section>
 
     <section className="section service-card-collection" id="service-collection">

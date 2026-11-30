@@ -87,8 +87,10 @@
 .workflow-example-copy{max-width:38rem}
 .workflow-example-copy h2{font-size:clamp(2rem,3.5vw,3.25rem)}
 .workflow-example-list{margin:0;padding:0;list-style:none;border-top:1px solid #9fb1a7}
-.workflow-example-list li{display:grid;grid-template-columns:2.8rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid #9fb1a7}
-.workflow-example-list li>span{color:var(--clay);font-weight:800}
+.workflow-example-list li{display:grid;grid-template-columns:2.8rem minmax(0,1fr);align-items:start;gap:1rem;padding:1rem 0;border-bottom:1px solid #9fb1a7}
+.workflow-example-icon{width:2.25rem;height:2.25rem;display:inline-grid;place-items:center;color:var(--clay);border:1px solid currentColor;border-radius:50%}
+.workflow-example-icon svg{width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.workflow-example-text{min-width:0}
 .workflow-example-list h3{margin-bottom:.3rem;font-size:1.2rem}
 .workflow-example-list p{margin:0;font-size:.94rem}
 .service-card-collection{padding-top:clamp(3rem,5vw,5rem);padding-bottom:clamp(3rem,5vw,5rem)}
