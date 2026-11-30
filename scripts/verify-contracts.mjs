@@ -12,9 +12,37 @@ const headerNav = [...nav.matchAll(/\{ href: '([^']+)', label: '([^']+)' \}/g)].
 check(JSON.stringify(headerNav) === JSON.stringify([['/', 'Home'], ['/services', 'Services'], ['/contact-us', 'Contact Us']]), 'Primary navigation contract changed');
 
 const siteChrome = read('components/SiteChrome.tsx');
-check((siteChrome.match(/<Attribution/g) || []).length === 2, 'Header and footer attribution must both remain present');
+check((siteChrome.match(/<Attribution/g) || []).length === 1, 'Header attribution must remain present');
 check(siteChrome.includes('Skip to main content'), 'Skip link missing');
 check(!siteChrome.includes('brand-compact') && !siteChrome.includes('>CCC<'), 'Header must retain the full identity at mobile widths');
+
+const footerExplore = [
+  ['/', 'Home'], ['/services', 'Services'], ['/contact-us', 'Contact Us'], ['/about', 'About'],
+  ['/blog', 'Blog'], ['/research', 'Research'], ['/privacy', 'Privacy'], ['/terms', 'Terms'],
+];
+check(siteChrome.includes('<footer data-site-footer="true">'), 'Shared footer owner changed');
+check(siteChrome.includes('className="footer-primary"'), 'Footer primary column layout missing');
+check(siteChrome.includes('className="footer-brand"'), 'Footer brand column missing');
+check(siteChrome.includes('Administrative support for clearer care team handoffs.'), 'Footer administrative support description changed');
+check(siteChrome.includes('site.services.map((service)'), 'Footer Services column must use the canonical service registry');
+check(siteChrome.includes('href={`/services/${service.slug}`}'), 'Footer service detail destinations changed');
+for (const [href, label] of footerExplore) {
+  check(siteChrome.includes(`href: '${href}', label: '${label}'`), `Footer Explore destination changed: ${label}`);
+}
+check(siteChrome.includes('aria-label="Footer navigation"'), 'Footer navigation label missing');
+check(siteChrome.includes('aria-label="Service navigation"'), 'Footer service navigation label missing');
+check(siteChrome.includes('src="/stealthagents-parent-logo.png"'), 'Approved Stealth Agents footer logo missing');
+check(siteChrome.includes('StealthAgents recruits and supports the remote professionals behind our services, from matching and onboarding to ongoing team support.'), 'Verified parent-company disclosure changed');
+check(siteChrome.includes('href="https://stealthagents.com/"'), 'Parent-company destination changed');
+const parentLogo = fs.readFileSync(path.join(root, 'public/stealthagents-parent-logo.png'));
+check(crypto.createHash('sha256').update(parentLogo).digest('hex') === 'bc5b225c1bf37d71ab282bc6d59b519e717263a8ecddd2423225a56d47416e45', 'Approved Stealth Agents footer logo bytes changed');
+const chromeStyles = read('app/site-chrome-fixes.css');
+check(chromeStyles.includes('[data-site-footer] .footer-primary') && chromeStyles.includes('grid-template-columns: minmax(18rem,1.45fr) minmax(13rem,1fr) minmax(9rem,.7fr)'), 'Footer desktop column layout changed');
+check(chromeStyles.includes('[data-site-footer] .footer-links { display: block; }'), 'Footer Explore heading and links must share one column');
+check(chromeStyles.includes('[data-site-footer] .footer-shell') && chromeStyles.includes('border-top: 1px solid rgba(246,247,243,.32)'), 'Footer top rule missing');
+check(chromeStyles.includes('[data-site-footer] a:focus-visible') && chromeStyles.includes('outline: 3px solid var(--focus)'), 'Footer keyboard focus treatment missing');
+check(chromeStyles.includes('@media(max-width:600px)') && chromeStyles.includes('grid-template-columns: minmax(0,1fr)'), 'Footer mobile stack missing');
+check(chromeStyles.includes('background: #f1f3ee') && chromeStyles.includes('.site-parent-logo'), 'Parent logo light plate missing');
 
 const approvedMark = fs.readFileSync(path.join(root, 'public/logo.svg'));
 const appIcon = fs.readFileSync(path.join(root, 'app/icon.svg'));
