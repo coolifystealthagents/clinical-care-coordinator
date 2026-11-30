@@ -80,6 +80,10 @@ check(form.includes('if (!tracker?.trackLead)') && form.includes('return;'), 'Fo
 check(form.includes("result.status !== 'validated'"), 'Client must require successful first-party validation');
 check(form.includes('tracker.flush()'), 'Tracker flush after validation missing');
 check(form.includes("fetch('/api/submit-lead'"), 'First-party validation endpoint missing');
+check(form.includes('Optional workflow preparation note'), 'Workflow note delivery limitation must be visible at the field');
+check(form.includes('This site cannot confirm external receipt.'), 'Form must not overstate external lead receipt');
+check(form.includes('The full submission is sent to this site for transient checks.'), 'Form must disclose first-party receipt of every submitted field');
+check(form.includes('not included in that subsequent tracker payload or forwarded to an inquiry inbox'), 'Untracked fields must be described accurately');
 
 const config = read('public/acr-config.js');
 check(config.includes("siteId: 'clinical-care-coordinator'"), 'ACR site ID changed');
@@ -112,6 +116,8 @@ check(!contactPage.includes('faq-section"><div className="contact-container narr
 check(contactPage.includes('<p className="eyebrow">Before you submit</p><h2>Contact questions.</h2>'), 'Contact questions heading changed');
 for (const question of contactFaqQuestions) check(contactPage.includes(`['${question}'`), `Contact FAQ question changed: ${question}`);
 check(contactPage.includes('<details key={q}><summary>{q}</summary><p>{a}</p></details>'), 'Contact FAQ native accordion semantics changed');
+check(contactPage.includes('The full submission is sent to this site for transient checks'), 'Contact introduction must disclose first-party receipt');
+check(contactPage.includes('selected contact and organization fields are passed to lead attribution'), 'Contact form framing must explain actual field use');
 check(contactStyles.includes('.contact-page .faq-section{max-width:none;width:100%}'), 'Contact FAQ outer section must span the viewport container');
 check(contactStyles.includes('.contact-faq-container{width:min(840px,90vw);margin-inline:auto}'), 'Contact FAQ container must have equal responsive gutters');
 check(contactStyles.includes('.contact-faq-container .section-heading{text-align:center;margin-inline:auto}'), 'Contact FAQ heading owner must be centered');
@@ -119,33 +125,55 @@ check(contactStyles.includes('.contact-faq-container details{text-align:left;min
 
 const services = read('lib/site.ts');
 check((services.match(/slug: '/g) || []).length === 6, 'Exactly six service records are required');
+for (const field of ['image:', 'preview:', 'fit:', 'workflow:', 'completedHandoff:', 'escalationOwner:']) {
+  check((services.match(new RegExp(field, 'g')) || []).length === 6, `Every service must define ${field}`);
+}
+for (const asset of [
+  '/service-heroes/scheduling.webp',
+  '/editorial/services-care-coordination.webp',
+  '/service-heroes/outreach.webp',
+  '/service-heroes/records.webp',
+  '/service-heroes/communication.webp',
+  '/service-heroes/team-admin.webp',
+]) check(services.includes(`src: '${asset}'`), `Canonical service image missing: ${asset}`);
 const servicePage = read('app/services/[slug]/page.tsx');
 check(!/['"]provider['"]?\s*:/.test(servicePage), 'Unsupported Service provider relationship returned');
+check(servicePage.includes('src={service.image.src}') && servicePage.includes('alt={service.image.alt}'), 'Service hero must use canonical image data');
+check(servicePage.includes('<ol className="service-workflow-steps">'), 'Service detail must expose an ordered workflow');
+for (const marker of ['Completed handoff', 'Checks before completion', 'When work returns to your team']) check(servicePage.includes(marker), `Service workflow marker missing: ${marker}`);
+check(servicePage.indexOf('service-workflow-detail') < servicePage.indexOf('id="scope"'), 'Service workflow must appear before the long scope detail');
+const marketing = read('components/Marketing.tsx');
+check(marketing.includes('service-card service-preview-card'), 'Homepage service previews missing');
+check(marketing.includes('src={service.image.src}') && marketing.includes('alt=""') && marketing.includes('{service.preview}'), 'Homepage previews must use canonical decorative image and summary data');
 const servicesIndex = read('app/services/page.tsx');
-const workflowItems = [
-  ['InboxIcon', 'Receive', 'A referral arrives through an approved channel and is entered with its source and current status.'],
-  ['ClipboardCheckIcon', 'Check', 'The coordinator checks the defined receipt signal and marks only the listed missing items.'],
-  ['RouteIcon', 'Route', 'A stalled transfer or unclear destination pauses for the named team owner, with the source context intact.'],
-  ['CircleCheckIcon', 'Close', 'The record shows the receipt evidence or the owner who accepted the unresolved next action.'],
-];
-let workflowPosition = servicesIndex.indexOf('const workflow = [');
-check(workflowPosition >= 0, 'Referral workflow configuration missing');
+check(servicesIndex.includes('service-comparison service-image-card-grid'), 'Services index image card grid missing');
+check(servicesIndex.includes('src={service.image.src}') && servicesIndex.includes('{service.preview}'), 'Services cards must use canonical images and concise summaries');
+check(!servicesIndex.includes('service-card-collection'), 'Duplicate long Services card collection returned');
 check(servicesIndex.includes('<ol className="workflow-example-list">'), 'Referral workflow must remain a semantic ordered list');
-for (const [icon, title, copy] of workflowItems) {
-  const nextPosition = servicesIndex.indexOf(`icon: ${icon}, title: '${title}', copy: '${copy}'`, workflowPosition);
-  check(nextPosition > workflowPosition, `Referral workflow item changed or reordered: ${title}`);
-  workflowPosition = nextPosition;
-}
-check((servicesIndex.match(/<li key=\{title\}>/g) || []).length === 1, 'Referral workflow list item owner changed');
-check(!servicesIndex.includes('0{index + 1}'), 'Referral workflow numeric labels returned');
-check(servicesIndex.includes('<Icon />'), 'Referral workflow icons missing');
+check(servicesIndex.includes('site.services[1].workflow.map'), 'Referral example must use canonical workflow steps');
 check(servicesIndex.includes('Explore referral coordination'), 'Referral workflow CTA copy changed');
 check(servicesIndex.includes('href="/services/referral-coordination"'), 'Referral workflow CTA destination changed');
+const workflowIcons = ['InboxIcon', 'ClipboardCheckIcon', 'RouteIcon', 'CircleCheckIcon'];
+check(servicesIndex.includes('const workflowIcons = [InboxIcon, ClipboardCheckIcon, RouteIcon, CircleCheckIcon]'), 'Referral workflow icon order changed');
 const icons = read('components/Icons.tsx');
-for (const [icon] of workflowItems) {
-  check(icons.includes(`export function ${icon}()`), `Missing referral workflow icon: ${icon}`);
-}
+for (const icon of workflowIcons) check(icons.includes(`export function ${icon}()`), `Missing referral workflow icon: ${icon}`);
 check((icons.match(/aria-hidden="true" focusable="false"/g) || []).length >= 4, 'Referral workflow icons must be decorative and unfocusable');
+
+const editorialCollection = read('components/EditorialCollection.tsx');
+check(editorialCollection.includes('const PAGE_SIZE = 12'), 'Editorial page size must stay at twelve');
+check((editorialCollection.match(/value: '/g) || []).length === 6, 'Editorial libraries must expose six primary topics');
+check(editorialCollection.includes('const haystack = `${item.topic} ${item.title}`.toLowerCase()'), 'Primary-topic classification must use the editor topic and title, not repeated archive boilerplate');
+check(editorialCollection.indexOf("value: 'operations'") < editorialCollection.indexOf("value: 'coordination'"), 'Specific team-operations signals must be evaluated before broad coordination language');
+check(editorialCollection.includes("/^\\d+$/.test(pageParam)"), 'Editorial page parameters must be parsed strictly');
+for (const param of ['searchParams.q', 'searchParams.topic', 'searchParams.page']) check(editorialCollection.includes(param), `Editorial URL parameter missing: ${param}`);
+check(editorialCollection.includes('role="search"') && editorialCollection.includes('name="q"'), 'Editorial search form semantics missing');
+check(editorialCollection.includes('className="editorial-pagination"') && editorialCollection.includes("aria-current={pageNumber === page ? 'page' : undefined}"), 'Visible accessible pagination missing');
+check(editorialCollection.includes('filtered.slice(firstItem, firstItem + PAGE_SIZE)'), 'Editorial cards must be paginated before rendering');
+check(!editorialCollection.includes("'use client'") && !editorialCollection.includes('useSearchParams'), 'Editorial library must remain server rendered');
+for (const file of ['app/blog/page.tsx', 'app/research/page.tsx']) {
+  const page = read(file);
+  check(page.includes('searchParams: Promise<EditorialSearchParams>') && page.includes('await searchParams'), `${file} must resolve shareable search state on the server`);
+}
 
 const reviews = JSON.parse(read('app/data/review-provenance.json'));
 check(reviews.records.length === 10, 'Exactly ten sourced reviews are required');
@@ -170,7 +198,7 @@ const layout = read('app/layout.tsx');
 check(layout.includes('acrtracking.stealthagents.us/v1/tracker.js'), 'Central tracker script missing');
 check(!/modal|popup/i.test(siteChrome + read('components/Marketing.tsx')), 'Timed modal or popup marker returned');
 
-const marketing = read('components/Marketing.tsx');
+// Marketing source is loaded above for service preview and controlled launch contracts.
 const controlledLaunchCopy = [
   'A controlled launch',
   'Start narrow. Learn from the record.',

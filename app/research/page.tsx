@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { DocumentaryHero } from '@/components/Editorial';
-import { EditorialCollection } from '@/components/EditorialCollection';
+import { EditorialCollection, type EditorialSearchParams } from '@/components/EditorialCollection';
 import { indexableResearchPosts } from '@/lib/content';
 import { site } from '@/lib/site';
 
@@ -11,7 +11,8 @@ export const metadata: Metadata = {
   alternates: { canonical: `https://${site.domain}/research` },
 };
 
-export default function ResearchPage() {
+export default async function ResearchPage({ searchParams }: { searchParams: Promise<EditorialSearchParams> }) {
+  const resolvedSearchParams = await searchParams;
   const items = indexableResearchPosts.map((post) => ({
     slug: post.slug,
     title: post.title,
@@ -32,7 +33,7 @@ export default function ResearchPage() {
       source="https://www.pexels.com/photo/20142114/"
       tone="research"
     ><div className="hero-actions"><a className="button primary" href="#research-library-title">Browse research topics</a><Link className="quiet-link" href="/blog">Read implementation guides</Link></div></DocumentaryHero>
-    <EditorialCollection kind="research" items={items} />
+    <EditorialCollection kind="research" items={items} searchParams={resolvedSearchParams} />
     <section className="collection-context research-context"><div><p className="eyebrow">Evidence policy</p><h2>Administrative findings stay administrative.</h2></div><p>The library does not present workflow completion, routing, acknowledgment, or elapsed time as proof of clinical quality, safety, urgency, appropriateness, compliance, or patient outcomes. Sources retain their original scope, and qualified owners must assess local applicability.</p></section>
     <section className="collection-conversion"><div><p className="eyebrow">From method to operating routine</p><h2>Build a review process your team can reproduce.</h2><p>Start with one defined population, source inventory, status model, and accountable reviewer.</p></div><Link className="button primary" href="/contact-us">Discuss your workflow</Link></section>
   </main>;

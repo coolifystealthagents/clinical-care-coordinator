@@ -37,7 +37,7 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
 
     const tracker = window.acrTracker;
     if (!tracker?.trackLead) {
-      setError('The inquiry service is temporarily unavailable. Your information was not accepted. Please try again later.');
+      setError('Lead attribution is temporarily unavailable. The selected fields were not passed to the tracker. Please try again later.');
       return;
     }
 
@@ -53,7 +53,7 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
       });
       const result = await response.json();
       if (!response.ok || !result.ok || result.status !== 'validated') {
-        setError(result.message || 'We could not deliver your request right now. Your information was not accepted. Please try again later.');
+        setError(result.message || 'We could not validate your request right now. No lead attribution was requested. Please try again later.');
         setBusy(false);
         return;
       }
@@ -73,7 +73,7 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
         });
         tracker.flush();
       } catch {
-        setError('The inquiry service is temporarily unavailable. Your information was not accepted. Please try again later.');
+        setError('Lead attribution or its flush request did not complete on this page. External receipt was not confirmed. Please try again later.');
         setBusy(false);
         return;
       }
@@ -158,8 +158,8 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
       </label>
       <p className="form-warning form-wide">Do not include patient names, diagnoses, appointment details, or other protected health information.</p>
       <label className="form-wide">
-        Administrative workflow only
-        <textarea name="message" rows={4} maxLength={800} placeholder="Describe the administrative queue, current owner, and handoff challenge." />
+        Optional workflow preparation note
+        <textarea name="message" rows={4} maxLength={800} placeholder="Prepare an administrative queue, current owner, and handoff challenge for a later conversation. This note is checked by this site but not forwarded to an inquiry inbox." />
       </label>
       <input type="hidden" name="source" value={source} />
       <label className="honeypot" aria-hidden="true">
@@ -167,9 +167,9 @@ export function LeadForm({ source = 'contact-page-consultation' }: { source?: st
       </label>
       {error && <p className="form-error form-wide" role="alert">{error}</p>}
       <button className="button primary form-wide" disabled={busy} type="button" onClick={(event) => void submit(event.currentTarget.form!)}>
-        {busy ? 'Sending request…' : 'Request a free consultation'}
+        {busy ? 'Processing request…' : 'Request a free consultation'}
       </button>
-      <p className="form-privacy form-wide">After validation, contact and organization fields are sent through our lead attribution service so we may contact you. The workflow description is excluded from browser analytics and is not currently delivered to an external inquiry inbox. Do not send patient information or rely on this form to transmit operational detail.</p>
+      <p className="form-privacy form-wide">The full submission is sent to this site for transient checks. We then pass your name, business email, phone, company, company size, positions to fill, and referral source, plus form and source identifiers, to our lead attribution tracker and request a flush. This site cannot confirm external receipt. The Website / URL and optional workflow note values are not included in that subsequent tracker payload or forwarded to an inquiry inbox. Do not send patient information or rely on this form to transmit operational detail.</p>
     </form>
   );
 }

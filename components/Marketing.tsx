@@ -37,9 +37,14 @@ export function HomePage() {
         <div className="section-heading"><p className="eyebrow">Focused service lines</p><h2>Choose the queue that needs continuity.</h2></div>
         <div className="service-grid">
           {site.services.map((service) => (
-            <Link className="service-card" href={`/services/${service.slug}`} key={service.slug}>
-              <span className={`service-symbol symbol-${service.theme}`} aria-hidden="true" />
-              <h3>{service.name}</h3><p>{service.short}</p><span className="text-link">Inspect the service scope</span>
+            <Link className="service-card service-preview-card" href={`/services/${service.slug}`} key={service.slug}>
+              <figure className="service-card-media">
+                <Image src={service.image.src} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: service.image.position }} />
+              </figure>
+              <div className="service-card-content">
+                <span className={`service-symbol symbol-${service.theme}`} aria-hidden="true" />
+                <h3>{service.name}</h3><p>{service.preview}</p><span className="text-link">Inspect the service scope</span>
+              </div>
             </Link>
           ))}
         </div>

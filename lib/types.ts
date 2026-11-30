@@ -4,7 +4,13 @@ export type Service = {
   name: string;
   short: string;
   theme: string;
+  image: { src: string; alt: string; position?: string };
+  preview: string;
+  fit: string;
   scope: string;
+  workflow: { title: string; detail: string }[];
+  completedHandoff: string;
+  escalationOwner: string;
   tasks: string[];
   licensed: string[];
   inputs: string[];
