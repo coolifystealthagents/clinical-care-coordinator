@@ -34,7 +34,7 @@ export default function ContactPage() {
 
     <section className="contact-section"><div className="contact-container"><div className="section-heading"><p className="eyebrow">Focused scopes</p><h2>Review a likely starting point.</h2></div><div className="path-grid">{site.services.map((service) => <Link href={`/services/${service.slug}`} key={service.slug}><h3>{service.name}</h3><p>{service.short}</p><span className="text-link">View this scope</span></Link>)}</div></div></section>
 
-    <section className="contact-section faq-section"><div className="contact-container narrow"><div className="section-heading"><p className="eyebrow">Before you submit</p><h2>Contact questions.</h2></div>{faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
+    <section className="contact-section faq-section"><div className="contact-faq-container"><div className="section-heading"><p className="eyebrow">Before you submit</p><h2>Contact questions.</h2></div>{faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
   </main>;
 }

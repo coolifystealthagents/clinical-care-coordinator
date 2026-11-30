@@ -99,6 +99,24 @@ check(leadApi.includes("x-requested-with") && leadApi.includes('isSameOrigin'), 
 check(leadApi.includes("status: 'validated'"), 'Lead endpoint must report validation without claiming undocumented server delivery');
 check(!leadApi.includes('sendLeadFallbackToMattermost'), 'Unconfigured fallback must not replace the existing ACR integration');
 
+const contactPage = read('app/contact-us/page.tsx');
+const contactStyles = read('app/contact-us/contact.css');
+const contactFaqQuestions = [
+  'What should I put in the form?',
+  'What can a remote coordinator support?',
+  'Can a coordinator give clinical advice?',
+  'Does submitting the form guarantee a placement?',
+];
+check(contactPage.includes('<section className="contact-section faq-section"><div className="contact-faq-container">'), 'Contact questions must use its dedicated centered container');
+check(!contactPage.includes('faq-section"><div className="contact-container narrow"'), 'Contact questions must not reconnect to the legacy container');
+check(contactPage.includes('<p className="eyebrow">Before you submit</p><h2>Contact questions.</h2>'), 'Contact questions heading changed');
+for (const question of contactFaqQuestions) check(contactPage.includes(`['${question}'`), `Contact FAQ question changed: ${question}`);
+check(contactPage.includes('<details key={q}><summary>{q}</summary><p>{a}</p></details>'), 'Contact FAQ native accordion semantics changed');
+check(contactStyles.includes('.contact-page .faq-section{max-width:none;width:100%}'), 'Contact FAQ outer section must span the viewport container');
+check(contactStyles.includes('.contact-faq-container{width:min(840px,90vw);margin-inline:auto}'), 'Contact FAQ container must have equal responsive gutters');
+check(contactStyles.includes('.contact-faq-container .section-heading{text-align:center;margin-inline:auto}'), 'Contact FAQ heading owner must be centered');
+check(contactStyles.includes('.contact-faq-container details{text-align:left;min-width:0}'), 'Contact FAQ rows must stay readable and left aligned');
+
 const services = read('lib/site.ts');
 check((services.match(/slug: '/g) || []).length === 6, 'Exactly six service records are required');
 const servicePage = read('app/services/[slug]/page.tsx');
