@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const root = process.cwd();
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
@@ -97,5 +98,38 @@ check(nextConfig.includes('https://cloudflareinsights.com'), 'CSP must allow the
 const layout = read('app/layout.tsx');
 check(layout.includes('acrtracking.stealthagents.us/v1/tracker.js'), 'Central tracker script missing');
 check(!/modal|popup/i.test(siteChrome + read('components/Marketing.tsx')), 'Timed modal or popup marker returned');
+
+const marketing = read('components/Marketing.tsx');
+const controlledLaunchCopy = [
+  'A controlled launch',
+  'Start narrow. Learn from the record.',
+  'Select one recurring queue. Define accepted inputs, completion evidence, the licensed boundary, and named escalation owners. Review a small sample before the scope grows.',
+  'Owner',
+  'Who accepts the next action',
+  'Evidence',
+  'What supports the current status',
+  'Exception',
+  'When work pauses and transfers',
+  'Map the first workflow',
+];
+for (const copy of controlledLaunchCopy) check(marketing.includes(copy), `Controlled launch copy changed: ${copy}`);
+const removedControlledLaunchChecklist = [
+  'handoff-checkpoints',
+  'Confirm the source',
+  'Keep the original request and current rule visible.',
+  'Name the next owner',
+  'Transfer context without transferring clinical judgment.',
+  'Record acknowledgment',
+  'Close only when the approved evidence is present.',
+];
+for (const removed of removedControlledLaunchChecklist) check(!marketing.includes(removed), `Removed Controlled launch checklist content returned: ${removed}`);
+check(marketing.includes('src="/editorial/controlled-launch-handoff.webp"'), 'Controlled launch photograph missing');
+check(marketing.includes('alt="Two clinic team members reviewing an administrative handoff document at a desk"'), 'Controlled launch photograph alt text changed');
+check(marketing.includes('href="/contact-us">Map the first workflow</Link>'), 'Controlled launch CTA contract changed');
+const controlledLaunchPhoto = fs.readFileSync(path.join(root, 'public/editorial/controlled-launch-handoff.webp'));
+check(crypto.createHash('sha256').update(controlledLaunchPhoto).digest('hex') === 'bc96ee1d9a342ff8157c17714096d26dde0dcc84946a748ae88a425f3c6ea197', 'Controlled launch photograph bytes changed');
+const globalStyles = read('app/globals.css');
+check(globalStyles.includes('.handoff-photo') && globalStyles.includes('aspect-ratio:3/2'), 'Controlled launch photograph geometry missing');
+check(!globalStyles.includes('.handoff-evidence'), 'Removed Controlled launch checklist wrapper styles returned');
 
 console.log(JSON.stringify({ status: 'passed', services: 6, reviews: 10, indexableArticles: 11, retainedLeadFields: expectedFields.length, onceHubRoute: onceHubFiles[0] }));

@@ -46,11 +46,15 @@ export function HomePage() {
       </section>
 
       <section className="section handoff-section">
-        <ol className="handoff-checkpoints" aria-label="A handoff that can be checked">
-          <li><span>01</span><strong>Confirm the source</strong><small>Keep the original request and current rule visible.</small></li>
-          <li><span>02</span><strong>Name the next owner</strong><small>Transfer context without transferring clinical judgment.</small></li>
-          <li><span>03</span><strong>Record acknowledgment</strong><small>Close only when the approved evidence is present.</small></li>
-        </ol>
+        <figure className="handoff-photo">
+          <Image
+            src="/editorial/controlled-launch-handoff.webp"
+            alt="Two clinic team members reviewing an administrative handoff document at a desk"
+            width={1200}
+            height={800}
+            sizes="(max-width: 950px) 90vw, 43vw"
+          />
+        </figure>
         <div><p className="eyebrow">A controlled launch</p><h2>Start narrow. Learn from the record.</h2><p>Select one recurring queue. Define accepted inputs, completion evidence, the licensed boundary, and named escalation owners. Review a small sample before the scope grows.</p><dl className="ledger-list"><div><dt>Owner</dt><dd>Who accepts the next action</dd></div><div><dt>Evidence</dt><dd>What supports the current status</dd></div><div><dt>Exception</dt><dd>When work pauses and transfers</dd></div></dl><Link className="button primary" href="/contact-us">Map the first workflow</Link></div>
       </section>
 

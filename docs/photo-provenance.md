@@ -13,5 +13,6 @@ The Home, Blog, and Research photographs are used under the [Pexels license](htt
 | Records coordination service hero | [Pexels photo 20142114](https://www.pexels.com/photo/20142114/) | Jakub Zerdzicki | `public/service-heroes/records.webp` |
 | Patient communication service hero | [Pexels photo 7108405](https://www.pexels.com/photo/woman-working-on-a-computer-in-a-hospital-7108405/) | Pavel Danilyuk | `public/service-heroes/communication.webp` |
 | Care team administration service hero | [Pexels photo 7800532](https://www.pexels.com/photo/medical-professionals-in-a-clinic-7800532/) | Nadezhda Moryak | `public/service-heroes/team-admin.webp` |
+| Home controlled launch handoff | [Pexels photo 7800532](https://www.pexels.com/photo/medical-professionals-in-a-clinic-7800532/) | Nadezhda Moryak | `public/editorial/controlled-launch-handoff.webp` |
 
-The Pexels WebP derivatives are locally optimized responsive images. The generated Services derivative is 1536 × 1024 and was crop-reviewed at 1:1 for responsive use. No patient is depicted as a subject, and no readable patient record is shown in the rendered crops.
+The Pexels WebP derivatives are locally optimized responsive images. The generated Services derivative is 1536 × 1024 and was crop-reviewed at 1:1 for responsive use. The Home controlled launch derivative is a 1200 × 800 crop of the approved care team administration source, focused on the document handoff and desk interaction. No patient is depicted as a subject, and no readable patient record is shown in the rendered crops.
