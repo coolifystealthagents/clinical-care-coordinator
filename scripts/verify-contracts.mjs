@@ -129,12 +129,12 @@ for (const field of ['image:', 'preview:', 'fit:', 'workflow:', 'completedHandof
   check((services.match(new RegExp(field, 'g')) || []).length === 6, `Every service must define ${field}`);
 }
 for (const asset of [
-  '/service-heroes/scheduling.webp',
-  '/editorial/services-care-coordination.webp',
-  '/service-heroes/outreach.webp',
-  '/service-heroes/records.webp',
-  '/service-heroes/communication.webp',
-  '/service-heroes/team-admin.webp',
+  '/specialist-studio/patient-scheduling.webp',
+  '/specialist-studio/referral-coordination.webp',
+  '/specialist-studio/care-gap-outreach.webp',
+  '/specialist-studio/records-coordination.webp',
+  '/specialist-studio/patient-communication.webp',
+  '/specialist-studio/care-team-administration.webp',
 ]) check(services.includes(`src: '${asset}'`), `Canonical service image missing: ${asset}`);
 const servicePage = read('app/services/[slug]/page.tsx');
 check(!/['"]provider['"]?\s*:/.test(servicePage), 'Unsupported Service provider relationship returned');
