@@ -1,3 +1,4 @@
+import { WorkflowExample } from './WorkflowExample';
 import Image from 'next/image';
 import Link from 'next/link';
 import { indexableBlogPosts } from '@/lib/content';
@@ -12,10 +13,8 @@ export function HomePage() {
         eyebrow={site.eyebrow}
         title={<>Give every care handoff <em>an owner and evidence.</em></>}
         lede={site.heroBody}
-        image="/editorial/clinical-care-coordination-team.webp"
-        alt="Two clinical team members coordinating information together at a laptop"
-        credit="Pexels contributor"
-        source="https://www.pexels.com/photo/5327649/"
+        image="/specialist-studio/cover.webp"
+        alt="Two clinic coordinators working at a reception desk"
       >
           <div className="hero-actions">
             <Link id="cta-home-hero-contact" className="button primary" href="/contact-us">Start a workflow conversation</Link>
@@ -42,13 +41,13 @@ export function HomePage() {
                 <Image src={service.image.src} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: service.image.position }} />
               </figure>
               <div className="service-card-content">
-                <span className={`service-symbol symbol-${service.theme}`} aria-hidden="true" />
                 <h3>{service.name}</h3><p>{service.preview}</p><span className="text-link">Inspect the service scope</span>
               </div>
             </Link>
           ))}
         </div>
       </section>
+    <WorkflowExample />
 
       <section className="section handoff-section">
         <figure className="handoff-photo">

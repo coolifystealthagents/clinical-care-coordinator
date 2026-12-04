@@ -41,6 +41,11 @@ export default function ServicesPage() {
       </div>
       <p className="comparison-note">All work depends on written procedures, approved access, supervision, and local escalation rules. A coordinator does not provide clinical care or make clinical decisions.</p>
     </section>
+    <section className="selection-guide" aria-label="Find the right administrative queue">
+      <h2>Find the right administrative queue</h2>
+      <div><h3>Appointment or referral?</h3><p>A visit with a confirmed provider belongs in scheduling. A request awaiting a destination or supporting document belongs in referral coordination.</p></div>
+      <div><h3>Message or record?</h3><p>Log an incoming question in patient communication. Send document requests to records coordination under the practice’s access rules.</p></div>
+    </section>
 
     <section className="section service-workflow-example">
       <div className="workflow-example-copy"><p className="eyebrow">A concrete workflow</p><h2>What a referral handoff can look like.</h2><p>For example, a team can define how a routine referral enters its queue, what counts as receipt, and who owns an exception. The coordinator follows those administrative steps and records the evidence; the care team retains destination and priority decisions.</p><Link className="quiet-link" href="/services/referral-coordination">Explore referral coordination</Link></div>

@@ -7,8 +7,8 @@ type DocumentaryHeroProps = {
   lede: string;
   image: string;
   alt: string;
-  credit: string;
-  source: string;
+  credit?: string;
+  source?: string;
   tone?: 'home' | 'blog' | 'research';
   children?: ReactNode;
 };
@@ -24,7 +24,7 @@ export function DocumentaryHero({ eyebrow, title, lede, image, alt, credit, sour
       </div>
       <figure className="documentary-media">
         <Image src={image} alt={alt} fill priority sizes="(max-width: 950px) 90vw, 52vw" />
-        <figcaption>Photo by <a href={source} rel="noopener noreferrer">{credit}</a> on Pexels.</figcaption>
+        {source && credit && <figcaption>Photo by <a href={source} rel="noopener noreferrer">{credit}</a> on Pexels.</figcaption>}
       </figure>
     </header>
   );

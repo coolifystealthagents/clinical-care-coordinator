@@ -4,7 +4,7 @@ export const services: Service[] = [
   {
     slug: 'patient-scheduling', name: 'Patient scheduling support', theme: 'calendar',
     short: 'Coordinate routine appointment details from approved scheduling rules.',
-    image: { src: '/service-heroes/scheduling.webp', alt: 'A healthcare receptionist checks a tablet at an unoccupied clinic reception desk', position: 'center 44%' },
+    image: { src: '/specialist-studio/patient-scheduling.webp', alt: 'Calendar and telephone on a reception desk', position: 'center 44%' },
     preview: 'Keep requests, permitted appointment options, confirmations, and exceptions connected in one visible administrative path.',
     fit: 'Appointment requests, confirmations, or reminders are accumulating across approved channels.',
     scope: 'A scheduling coordinator keeps administrative appointment work visible across request, preparation, confirmation, and exception routing.',
@@ -33,7 +33,7 @@ export const services: Service[] = [
   {
     slug: 'referral-coordination', name: 'Referral coordination support', theme: 'referral',
     short: 'Keep referral records, receipt checks, and handoffs visible.',
-    image: { src: '/editorial/services-care-coordination.webp', alt: 'Two administrative coordinators reviewing a handoff at a workstation', position: 'center 48%' },
+    image: { src: '/specialist-studio/referral-coordination.webp', alt: 'Referral folder passed between clinic coordinators', position: 'center 48%' },
     preview: 'Connect the referral source, required documents, receipt evidence, and next owner without making destination or priority decisions.',
     fit: 'Referrals stall while teams wait on receipt confirmation or listed documents.',
     scope: 'A referral coordinator reconciles administrative evidence so the receiving and sending teams can see ownership, missing material, and next action.',
@@ -62,7 +62,7 @@ export const services: Service[] = [
   {
     slug: 'care-gap-outreach', name: 'Care gap outreach support', theme: 'outreach',
     short: 'Prepare and document routine outreach under approved guidance.',
-    image: { src: '/service-heroes/outreach.webp', alt: 'A healthcare worker sits at a computer workstation in a clinic', position: 'center 48%' },
+    image: { src: '/specialist-studio/care-gap-outreach.webp', alt: 'Headset and outreach checklist', position: 'center 48%' },
     preview: 'Work an authorized outreach list with approved scripts while preserving preferences, response states, and questions for transfer.',
     fit: 'An authorized outreach list needs consistent, approved administrative follow-up.',
     scope: 'An outreach coordinator works from an authorized population and script, records delivery states, and transfers questions instead of interpreting care needs.',
@@ -91,7 +91,7 @@ export const services: Service[] = [
   {
     slug: 'records-coordination', name: 'Records coordination', theme: 'records',
     short: 'Organize document requests and receipts without interpreting clinical content.',
-    image: { src: '/service-heroes/records.webp', alt: 'A person uses a stylus to review charts on a tablet at a desk', position: 'center 50%' },
+    image: { src: '/specialist-studio/records-coordination.webp', alt: 'Clinic record folders beside a document scanner', position: 'center 50%' },
     preview: 'Maintain authorization checkpoints, request dates, receipt inventories, and unresolved gaps without treating receipt as clinical review.',
     fit: 'Requests, authorizations, receipts, and missing documents need a shared status trail.',
     scope: 'A records coordinator tracks authorization, request, receipt, and reconciliation evidence while content review remains with authorized professionals.',
@@ -120,7 +120,7 @@ export const services: Service[] = [
   {
     slug: 'patient-communication', name: 'Patient communication support', theme: 'message',
     short: 'Handle routine nonclinical messages with explicit routing rules.',
-    image: { src: '/service-heroes/communication.webp', alt: 'A healthcare office worker types at a desktop computer', position: 'center 48%' },
+    image: { src: '/specialist-studio/patient-communication.webp', alt: 'Clinic receptionist on the telephone', position: 'center 48%' },
     preview: 'Acknowledge routine administrative topics and preserve original patient wording through a traceable transfer to the right owner.',
     fit: 'Routine nonclinical messages need acknowledgment and reliable routing.',
     scope: 'A communication coordinator acknowledges and routes administrative messages, preserving patient wording and ownership across every transfer.',
@@ -149,7 +149,7 @@ export const services: Service[] = [
   {
     slug: 'care-team-administration', name: 'Care team administration', theme: 'team',
     short: 'Prepare meeting, action, and work queue records for care teams.',
-    image: { src: '/service-heroes/team-admin.webp', alt: 'Two healthcare professionals reviewing paperwork together in a clinic office', position: 'center 48%' },
+    image: { src: '/specialist-studio/care-team-administration.webp', alt: 'Administrative staff meeting in a clinic', position: 'center 48%' },
     preview: 'Turn approved meeting inputs into clear agendas and action records while professional decisions remain with the care team.',
     fit: 'Meeting preparation and follow through are taking time away from team operations.',
     scope: 'A care team administrator turns approved discussions into accountable action records without converting notes into clinical direction.',
