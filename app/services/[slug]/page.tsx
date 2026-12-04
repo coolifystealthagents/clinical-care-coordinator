@@ -40,7 +40,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     ],
   };
 
-  return <main id="main-content">
+  return <main id="main-content" className="care-pathway">
     <section className={`service-hero service-hero-${service.theme}`}>
       <div className="hero-copy"><nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/services">Services</Link><span aria-hidden="true">/</span><span>{service.name}</span></nav><p className="eyebrow">Focused administrative role</p><h1>{service.name}</h1><p className="hero-body">{service.scope}</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this workflow</Link><a className="quiet-link" href="#scope">Inspect the scope</a></div></div>
       <figure className="service-hero-media"><Image src={service.image.src} alt={service.image.alt} fill priority sizes="(max-width: 950px) 92vw, 48vw" style={{ objectPosition: service.image.position }} /></figure>
