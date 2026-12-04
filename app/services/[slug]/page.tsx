@@ -71,7 +71,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className="rg-head"><p className="rg-cap">Role brief</p><h2>Where this role fits</h2></div><div><p>{service.scope}</p></div>
     </section>
     <section id="workflow" className="rg-band rg-dark service-workflow-detail ">
-      <div className="rg-wrap"><div className="rg-head"><p className="rg-cap">Working sequence</p><h2>From intake to care-team handoff</h2></div><ol className="service-workflow-steps">{service.workflow.map(step => <li key={step.title}><h3>{step.title}</h3><p>{step.detail}</p></li>)}</ol></div>
+      <div className="rg-wrap"><div className="rg-head"><p className="rg-cap">Working sequence</p><h2>From intake to care-team handoff</h2></div><ol className="service-workflow-steps">{service.workflow.map((step, index) => (
+        <li key={step.title}>
+          <span className="step-number" aria-hidden="true">{index + 1}</span>
+          <h3>{step.title}</h3>
+          <p>{step.detail}</p>
+        </li>
+      ))}</ol></div>
     </section>
     <section id="scope" className="rg-wrap rg-band ">
       <div className="rg-head"><p className="rg-cap">Administrative scope</p><h2>What the work includes</h2></div><div className="rg-panels">
