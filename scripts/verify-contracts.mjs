@@ -145,9 +145,12 @@ check(servicePage.indexOf('service-workflow-detail') < servicePage.indexOf('id="
 const marketing = read('components/Marketing.tsx');
 check(marketing.includes('service-card service-preview-card'), 'Homepage service previews missing');
 check(marketing.includes('src={service.image.src}') && marketing.includes('alt=""') && marketing.includes('{service.preview}'), 'Homepage previews must use canonical decorative image and summary data');
+for (const [, slug] of services.matchAll(/slug: '([^']+)'/g)) {
+  check(fs.existsSync(path.join(root, 'public/specialist-studio/catalog', slug + '.webp')), 'Missing catalog thumbnail for ' + slug);
+}
 const servicesIndex = read('app/services/page.tsx');
 check(servicesIndex.includes('service-comparison service-image-card-grid'), 'Services index image card grid missing');
-check(servicesIndex.includes('src={service.image.src}') && servicesIndex.includes('{service.preview}'), 'Services cards must use canonical images and concise summaries');
+check(servicesIndex.includes('src={`/specialist-studio/catalog/${service.slug}.webp`}') && servicesIndex.includes('{service.preview}'), 'Catalog cards must use dedicated thumbnails and concise summaries');
 check(!servicesIndex.includes('service-card-collection'), 'Duplicate long Services card collection returned');
 check(servicesIndex.includes('<ol className="workflow-example-list">'), 'Referral workflow must remain a semantic ordered list');
 check(servicesIndex.includes('site.services[1].workflow.map'), 'Referral example must use canonical workflow steps');

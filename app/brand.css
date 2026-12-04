@@ -1,0 +1,33 @@
+@font-face {
+  font-family: 'literata';
+  src: url('/specialist-studio/type/literata.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'source-sans';
+  src: url('/specialist-studio/type/source-sans-3.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 3;
+  font-display: swap;
+}
+:root { --brand-reading:'source-sans-3',Arial,sans-serif; --brand-heading:'literata',Georgia,serif; }
+body { --body:var(--brand-reading)!important; --display:var(--brand-heading)!important; font-family:var(--brand-reading)!important }
+body :is(p,li,dt,dd,label,a,button,input,select,textarea,summary,figcaption,small,th,td,blockquote) { font-family:var(--brand-reading)!important }
+body :is(h1,h2,h3,h4,h5,h6),body :is(h1,h2,h3,h4,h5,h6) :is(a,span,em,strong) { font-family:var(--brand-heading)!important }
+body :is(h1,h2,h3) {text-wrap:balance}
+body main h1 {letter-spacing:-.035em!important}
+body main :is(.section,.contact-section,.mortgage-section,.service-system) {padding-block:clamp(32px,4.25vw,64px)}
+body main :is(.closing,.mortgage-closing) {padding-block:clamp(42px,5vw,76px);min-height:0}
+body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,3.5vw,54px)}
+
+/* Broad care pathways keep each service's fit and scope alongside its image. */
+.documentary-hero-home .documentary-media{border-radius:34px 6px}
+.service-index-hero .services-hero-media,.documentary-hero:not(.documentary-hero-home) .documentary-media {min-height:clamp(220px,26vw,380px)}
+@media(min-width:960px){
+ .service-comparison-section .service-image-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+ .service-comparison-section .service-image-card{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);border-radius:4px 20px 4px 4px;overflow:hidden}
+ .service-comparison-section .service-card-media{height:100%;min-height:0;aspect-ratio:auto;margin:0}
+ .service-comparison-section .service-card-content{padding:1.2rem}
+}

@@ -29,7 +29,7 @@ export default function ServicesPage() {
       <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Find the closest operational fit.</h2><p>Start with the queue that needs a clearer administrative path. Each full service brief defines the evidence, protected decisions, and transfer owner.</p></div>
       <div className="service-comparison service-image-card-grid" role="list" aria-label="Compare care coordination service lines">
         {site.services.map((service) => <article className="comparison-card service-image-card" role="listitem" key={service.slug}>
-          <figure className="service-card-media"><Image src={service.image.src} alt={service.image.alt} fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: service.image.position }} /></figure>
+          <figure className="service-card-media"><Image src={`/specialist-studio/catalog/${service.slug}.webp`} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: "center" }} /></figure>
           <div className="service-card-content">
             <p className="card-kicker">{service.theme === 'message' ? 'Communication queue' : `${service.theme} workflow`}</p>
             <h3><Link href={`/services/${service.slug}`}>{service.name}</Link></h3>
