@@ -1,3 +1,4 @@
+import './role-guide.css';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -18,9 +19,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-function ListBlock({ title, intro, items, className = '' }: { title: string; intro?: string; items: string[]; className?: string }) {
-  return <article className={`service-block ${className}`}><h2>{title}</h2>{intro && <p>{intro}</p>}<ul className="check-list">{items.map((item) => <li key={item}>{item}</li>)}</ul></article>;
-}
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -40,41 +38,58 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     ],
   };
 
-  return <main id="main-content" className="care-pathway">
-    <section className={`service-hero service-hero-${service.theme}`}>
-      <div className="hero-copy"><nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/services">Services</Link><span aria-hidden="true">/</span><span>{service.name}</span></nav><p className="eyebrow">Focused administrative role</p><h1>{service.name}</h1><p className="hero-body">{service.scope}</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this workflow</Link><a className="quiet-link" href="#scope">Inspect the scope</a></div></div>
-      <figure className="service-hero-media"><Image src={service.image.src} alt={service.image.alt} fill priority sizes="(max-width: 950px) 92vw, 48vw" style={{ objectPosition: service.image.position }} /></figure>
+
+  const related = site.services.filter(item => item.slug !== service.slug).slice(0, 3);
+  return <main id="main-content" className="role-guide">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
+    <div className="rg-top">
+      <header className="rg-wrap rg-intro">
+        <div className="rg-copy">
+          <p className="rg-cap">Care coordination</p>
+          <h1>{service.name}</h1>
+          <p>{service.short}</p>
+          <div className="rg-actions"><Link id={`cta-services-${service.slug}-bookcall`} className="rg-action" href="/contact-us">Discuss this workflow ↗</Link><Link className="rg-text-link" href="/services">Compare services</Link></div>
+        </div>
+        <figure className="rg-preview">
+          <div className="rg-photo"><Image src={service.image.src} alt={service.image.alt} fill priority sizes="(max-width: 800px) 100vw, 46vw" style={{ objectPosition: service.image.position }} /></div>
+          <figcaption><small>Completed handoff</small><strong>{service.completedHandoff}</strong></figcaption>
+        </figure>
+      </header>
+      <dl className="rg-wrap rg-facts">
+        <div><dt>Best fit</dt><dd>Clinical administration teams</dd></div>
+        <div><dt>Starting input</dt><dd>{service.inputs[0]}</dd></div>
+        <div><dt>First output</dt><dd>{service.outputs[0]}</dd></div>
+        <div><dt>Review owner</dt><dd>Licensed care team</dd></div>
+      </dl>
+    </div>
+    <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a><a href="#faq">Questions</a><a href="#related">Related</a>
+    </div></nav>
+    <section id="overview" className="rg-wrap rg-band rg-lead">
+      <div className="rg-head"><p className="rg-cap">Role brief</p><h2>Where this role fits</h2></div><div><p>{service.scope}</p></div>
     </section>
-
-    <section className="service-boundary-strip" aria-label="Administrative role boundary"><p className="eyebrow">Role boundary</p><p><strong>Administrative preparation supports the path; it does not transfer clinical authority.</strong></p><p>{service.licensed[0]}, {service.licensed[1].toLowerCase()}, and other protected decisions stay with licensed or authorized staff.</p></section>
-
-    <section className="section service-workflow-detail" aria-labelledby="service-workflow-heading">
-      <div className="service-workflow-heading"><p className="eyebrow">Working sequence</p><h2 id="service-workflow-heading">How this handoff moves.</h2><p>The coordinator follows these ordered administrative steps. A trigger stops the standard path rather than expanding the role.</p></div>
-      <ol className="service-workflow-steps">{service.workflow.map((step) => <li key={step.title}><div className="workflow-step-content"><h3>{step.title}</h3><p>{step.detail}</p></div></li>)}</ol>
-      <div className="service-workflow-acceptance">
-        <article className="completed-handoff"><p className="card-kicker">Completed handoff</p><p>{service.completedHandoff}</p></article>
-        <article className="workflow-quality-checks"><p className="card-kicker">Checks before completion</p><ul className="check-list">{service.checks.map((check) => <li key={check}>{check}</li>)}</ul></article>
-        <article className="escalation-owner"><p className="card-kicker">When work returns to your team</p><p>{service.escalationOwner}</p></article>
+    <section id="workflow" className="rg-band rg-dark service-workflow-detail ">
+      <div className="rg-wrap"><div className="rg-head"><p className="rg-cap">Working sequence</p><h2>From intake to care-team handoff</h2></div><ol className="service-workflow-steps">{service.workflow.map(step => <li key={step.title}><h3>{step.title}</h3><p>{step.detail}</p></li>)}</ol></div>
+    </section>
+    <section id="scope" className="rg-wrap rg-band ">
+      <div className="rg-head"><p className="rg-cap">Administrative scope</p><h2>What the work includes</h2></div><div className="rg-panels">
+        <article className="rg-panel"><h3>What your team provides</h3><ul className="rg-list">{service.inputs.map(item => <li key={item}>{item}</li>)}</ul></article>
+        <article className="rg-panel"><h3>Coordinator responsibilities</h3><ul className="rg-list">{service.tasks.map(item => <li key={item}>{item}</li>)}</ul></article>
+        <article className="rg-panel"><h3>What your team receives</h3><ul className="rg-list">{service.outputs.map(item => <li key={item}>{item}</li>)}</ul></article>
       </div>
     </section>
-
-    <section id="scope" className="section service-intro"><div><p className="eyebrow">Role brief</p><h2>One queue, explicit authority, visible evidence.</h2></div><p>{service.short} The role works from your approved procedure and records what happened, what supports the status, and who owns the next action. Scope changes return to your accountable manager for approval.</p></section>
-
-    <section className="section service-layout">
-      <ListBlock title="Administrative work in scope" intro="These tasks can be prepared or coordinated when your written rules, access, and review path are in place." items={service.tasks}/>
-      <ListBlock title="What stays with licensed or authorized staff" intro="These decisions are not delegated to the remote coordinator." items={service.licensed} className="boundary-block"/>
-      <ListBlock title="Inputs the role needs" intro="The queue should not begin until the current sources and instructions are available." items={service.inputs}/>
-      <ListBlock title="Outputs your team can inspect" intro="Each completed item should leave useful evidence rather than an unsupported status." items={service.outputs}/>
-      <ListBlock title="Escalation triggers" intro="The coordinator pauses the standard path and transfers the original context when any trigger appears." items={service.triggers} className="escalation-block"/>
+    <section id="controls" className="rg-wrap rg-band ">
+      <div className="rg-head"><p className="rg-cap">Quality controls</p><h2>How the work is checked</h2></div><div className="rg-two"><article><h3>Checks before completion</h3><ul className="rg-list">{service.checks.map(item => <li key={item}>{item}</li>)}</ul></article><article><h3>Decision boundaries</h3><ul className="rg-list">{service.licensed.map(item => <li key={item}>{item}</li>)}</ul></article></div>
     </section>
-
-    <section className="section launch-detail"><div><p className="eyebrow">Controlled launch</p><h2>Build the first working version.</h2><p>The initial scope should be narrow enough to observe. Your team remains responsible for system configuration, access approval, supervision, and every professional decision.</p></div><div className="launch-list">{service.launch.map((item) => <article key={item}><span className="launch-dot" aria-hidden="true"/><h3>{item}</h3><p>Document the rule, responsible owner, evidence, and transfer point for this part of the launch.</p></article>)}</div></section>
-
-    <section className="section related-reading"><div className="section-heading"><p className="eyebrow">Related reading</p><h2>Go deeper on this workflow.</h2></div><div className="reading-grid">{service.reading.map((item) => <Link key={item.href} href={item.href}><span>Field note</span><h3>{item.label}</h3><span className="text-link">Read the guidance</span></Link>)}</div></section>
-
-    <section className="section faq-section"><div className="section-heading"><p className="eyebrow">Role questions</p><h2>Questions to settle before launch.</h2></div>{service.faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
-
-    <section className="closing"><p className="eyebrow">A practical first conversation</p><h2>Bring the {service.name.toLowerCase()} queue, not patient details.</h2><p>We will discuss its administrative inputs, output, reviewer, and escalation path.</p><Link className="button light" href="/contact-us">Discuss this service</Link></section>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
+    <section id="exceptions" className="rg-wrap rg-band ">
+      <div className="rg-head"><p className="rg-cap">Escalation</p><h2>When work returns to your team</h2></div><p>{service.escalationOwner}</p><div className="rg-two"><div><h3>Escalation triggers</h3><ul className="rg-list">{service.triggers.map(item => <li key={item}>{item}</li>)}</ul></div><div><h3>Launch checklist</h3><ul className="rg-list">{service.launch.map(item => <li key={item}>{item}</li>)}</ul></div></div>
+    </section>
+    <section id="faq" className="rg-wrap rg-band rg-lead">
+      <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
+    </section>
+    <section id="related" className="rg-wrap rg-band ">
+      <div className="rg-head"><p className="rg-cap">Related services</p><h2>Adjacent services</h2></div><div className="rg-related">{related.map(item => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name} ↗</strong><span>{item.short}</span></Link>)}</div><div className="rg-reading">{service.reading.map(item => <Link className="rg-text-link" key={item.href} href={item.href}>{item.label} ↗</Link>)}</div>
+    </section>
+<section className="rg-end"><div className="rg-wrap"><h2>Which administrative handoff needs support?</h2><Link className="rg-action" id={`cta-services-${service.slug}-consultation`} href="/contact-us">Discuss this service ↗</Link></div></section>
   </main>;
 }
