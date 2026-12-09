@@ -28,7 +28,7 @@ export const services: Service[] = [
       { q: 'Which scheduling rules should be documented first?', a: 'Start with approved visit types, permitted calendars, request sources, identity checks, message templates, and the cases that require review.' },
       { q: 'How is a scheduling exception closed?', a: 'The record should show the original request, attempts made, the reason the standard path stopped, and the owner who accepted the next action.' },
     ],
-    reading: [{ label: 'Scheduling rule version control', href: '/blog/patient-scheduling-rule-version-control' }, { label: 'Scheduling workflow boundary review', href: '/research/patient-scheduling-workflow-boundary-review-1' }],
+    reading: [ ],
   },
   {
     slug: 'referral-coordination', name: 'Referral coordination support', theme: 'referral',
@@ -57,7 +57,7 @@ export const services: Service[] = [
       { q: 'What counts as referral receipt evidence?', a: 'Your procedure should define it. Examples may include a destination acknowledgment, accepted portal status, or another recorded confirmation your organization approves.' },
       { q: 'How should missing referral documents be handled?', a: 'Keep each missing item visible, record the request and response, and transfer unresolved or conflicting requirements to the named owner.' },
     ],
-    reading: [{ label: 'Referral receipt reconciliation', href: '/blog/referral-document-receipt-reconciliation' }, { label: 'Referral queue aging methods', href: '/research/referral-queue-aging-methods' }],
+    reading: [ ],
   },
   {
     slug: 'care-gap-outreach', name: 'Care gap outreach support', theme: 'outreach',
@@ -86,7 +86,7 @@ export const services: Service[] = [
       { q: 'What happens when a patient asks a clinical question?', a: "The coordinator preserves the question in the patient's own wording and follows the approved transfer path without offering advice." },
       { q: 'How are contact preferences protected?', a: 'The current approved preference record, channel rules, attempt limits, and opt out procedure should be checked before and during outreach.' },
     ],
-    reading: [{ label: 'Outreach denominator design', href: '/research/patient-outreach-denominator-design' }, { label: 'Outreach script change control', href: '/blog/patient-outreach-script-change-control' }],
+    reading: [ ],
   },
   {
     slug: 'records-coordination', name: 'Records coordination', theme: 'records',
@@ -115,7 +115,7 @@ export const services: Service[] = [
       { q: 'Can the coordinator approve a disclosure?', a: "Only routine steps expressly covered by the organization's written procedure may be supported. Legal, privacy, and out of scope disclosure decisions transfer to authorized staff." },
       { q: 'What should a records ledger preserve?', a: 'It should preserve the request source, authorization checkpoint, dates, expected items, received items, corrections, and unresolved exceptions.' },
     ],
-    reading: [{ label: 'Authorization checkpoints', href: '/blog/records-request-authorization-checkpoints' }, { label: 'Record provenance controls', href: '/research/care-coordination-record-provenance' }],
+    reading: [ ],
   },
   {
     slug: 'patient-communication', name: 'Patient communication support', theme: 'message',
@@ -144,7 +144,7 @@ export const services: Service[] = [
       { q: 'Why preserve the original patient wording?', a: 'Preserving the original message reduces meaning loss and lets the authorized recipient evaluate the source rather than an administrative paraphrase.' },
       { q: 'When is a message handoff complete?', a: 'Completion should require the evidence your organization defines, such as an accepted transfer or acknowledgment by the named receiving owner.' },
     ],
-    reading: [{ label: 'Message routing reliability', href: '/research/patient-message-routing-reliability' }, { label: 'Communication preference reconciliation', href: '/blog/patient-communication-preference-reconciliation' }],
+    reading: [ ],
   },
   {
     slug: 'care-team-administration', name: 'Care team administration', theme: 'team',
@@ -173,7 +173,7 @@ export const services: Service[] = [
       { q: 'What makes an action register useful?', a: 'Each action should distinguish the decision from the task and show the authorized owner, due point, source meeting, current status, and blocker.' },
       { q: 'How should sensitive meeting content be handled?', a: 'Use only the approved record and access path. Content outside that scope should pause for guidance from the authorized owner.' },
     ],
-    reading: [{ label: 'Care team action register', href: '/blog/care-team-meeting-action-register' }, { label: 'Handoff completeness measurement', href: '/research/care-handoff-completeness-measurement' }],
+    reading: [ ],
   },
 ];
 

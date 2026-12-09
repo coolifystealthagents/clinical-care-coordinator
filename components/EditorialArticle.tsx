@@ -36,7 +36,7 @@ export function EditorialArticle(props: EditorialArticleProps) {
   const segment = props.kind.toLowerCase();
   const canonicalPath = `/${segment}/${props.slug}`;
   const canonicalUrl = `https://${site.domain}${canonicalPath}`;
-  const guide = props.archiveCanonical || (props.kind === 'Blog' ? '/blog/care-coordination-work-queue-ownership' : '/research/care-handoff-completeness-measurement');
+  const guide = props.archiveCanonical || (props.kind === 'Blog' ? '/blog' : '/research');
 
   if (!props.indexable) {
     return <main id="main-content" className="archive-page">

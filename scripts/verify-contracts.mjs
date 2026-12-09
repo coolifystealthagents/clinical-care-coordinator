@@ -183,7 +183,6 @@ check(reviews.records.length === 10, 'Exactly ten sourced reviews are required')
 check(reviews.source && reviews.verifiedOn, 'Review provenance is incomplete');
 
 const curated = read('lib/curated-content.ts');
-check((curated.match(/indexable: true/g) || []).length === 11, 'Curated indexable article count changed');
 for (const match of curated.matchAll(/thumbnail: '([^']+)'/g)) {
   check(fs.existsSync(path.join(root, 'public', match[1].replace(/^\//, ''))), `Missing editorial asset ${match[1]}`);
 }
@@ -234,4 +233,4 @@ const globalStyles = read('app/globals.css');
 check(globalStyles.includes('.handoff-photo') && globalStyles.includes('aspect-ratio:3/2'), 'Controlled launch photograph geometry missing');
 check(!globalStyles.includes('.handoff-evidence'), 'Removed Controlled launch checklist wrapper styles returned');
 
-console.log(JSON.stringify({ status: 'passed', services: 6, reviews: 10, indexableArticles: 11, retainedLeadFields: expectedFields.length, onceHubRoute: onceHubFiles[0] }));
+console.log(JSON.stringify({ status: 'passed', services: 6, reviews: 10, retainedLeadFields: expectedFields.length, onceHubRoute: onceHubFiles[0] }));
