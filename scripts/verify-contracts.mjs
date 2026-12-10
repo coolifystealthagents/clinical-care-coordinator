@@ -150,7 +150,7 @@ for (const [, slug] of services.matchAll(/slug: '([^']+)'/g)) {
 }
 const servicesIndex = read('app/services/page.tsx');
 check(servicesIndex.includes('service-comparison service-image-card-grid'), 'Services index image card grid missing');
-check(servicesIndex.includes('src={`/specialist-studio/catalog/${service.slug}.webp`}') && servicesIndex.includes('{service.preview}'), 'Catalog cards must use dedicated thumbnails and concise summaries');
+check(servicesIndex.includes('src={service.image.src}') && servicesIndex.includes('{service.preview}'), 'Catalog cards must use dedicated thumbnails and concise summaries');
 check(!servicesIndex.includes('service-card-collection'), 'Duplicate long Services card collection returned');
 check(servicesIndex.includes('<ol className="workflow-example-list">'), 'Referral workflow must remain a semantic ordered list');
 check(servicesIndex.includes('site.services[1].workflow.map'), 'Referral example must use canonical workflow steps');

@@ -1,3 +1,4 @@
+import { ownerHandoffs } from '../owner-handoffs';
 import { handoffExamples } from "./handoff-examples";
 import './role-guide.css';
 import type { Metadata } from 'next';
@@ -17,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${service.name} for care teams`,
     description: `${service.short} Review the tasks, inputs, outputs, escalation triggers, launch steps, and licensed boundaries for this remote support role.`,
     alternates: { canonical: `/services/${service.slug}` },
+    openGraph: { images: [{ url: service.image.src, alt: service.image.alt }] },
   };
 }
 
@@ -25,6 +27,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const service = serviceBySlug(slug);
   if (!service) notFound();
+  const handoff = ownerHandoffs[slug];
   const url = `https://${site.domain}/services/${service.slug}`;
   const schema = {
     '@context': 'https://schema.org',
@@ -65,7 +68,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </dl>
     </div>
     <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
-      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{example && <a href="#example">Example handoff</a>}<a href="#faq">Questions</a><a href="#related">Related</a>
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#faq">Questions</a><a href="#related">Related</a>
     </div></nav>
     <section id="overview" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Role brief</p><h2>Where this role fits</h2></div><div><p>{service.scope}</p></div>
@@ -112,6 +115,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
     </>}
+    {handoff && <section id="owner-handoff" className="rg-wrap rg-band rg-lead">
+      <div className="rg-head"><h2>{handoff[0]}</h2></div><p>{handoff[1]}</p>
+    </section>}
     <section id="faq" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
     </section>

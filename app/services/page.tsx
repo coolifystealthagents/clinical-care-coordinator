@@ -1,3 +1,4 @@
+import './directory.css';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -18,6 +19,33 @@ const model = [
 
 const workflowIcons = [InboxIcon, ClipboardCheckIcon, RouteIcon, CircleCheckIcon];
 
+const serviceGroups = [
+  [
+    "access",
+    "Access and referrals",
+    [
+      "patient-scheduling",
+      "referral-coordination"
+    ]
+  ],
+  [
+    "follow-up",
+    "Outreach and communication",
+    [
+      "care-gap-outreach",
+      "patient-communication"
+    ]
+  ],
+  [
+    "operations",
+    "Records and care operations",
+    [
+      "records-coordination",
+      "care-team-administration"
+    ]
+  ]
+] as const;
+
 export default function ServicesPage() {
   return <main id="main-content">
     <section className="service-index-hero services-photo-hero">
@@ -27,18 +55,24 @@ export default function ServicesPage() {
 
     <section id="service-collection" className="section ruled-section service-comparison-section">
       <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Find the closest operational fit.</h2><p>Start with the queue that needs a clearer administrative path. Each full service brief defines the evidence, protected decisions, and transfer owner.</p></div>
-      <div className="service-comparison service-image-card-grid" role="list" aria-label="Compare care coordination service lines">
-        {site.services.map((service) => <article className="comparison-card service-image-card" role="listitem" key={service.slug}>
-          <figure className="service-card-media"><Image src={`/specialist-studio/catalog/${service.slug}.webp`} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: "center" }} /></figure>
+      <nav className="clinical-directory-jumps" aria-label="Service categories">
+        {serviceGroups.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
+      </nav>
+      {serviceGroups.map(([id, name, slugs]) => <section className="clinical-directory-group" key={id} id={id} aria-labelledby={`${id}-title`}>
+        <h3 id={`${id}-title`}>{name}</h3>
+        <div className="service-comparison service-image-card-grid" role="list">
+          {site.services.filter(({ slug }) => slugs.some((value) => value === slug)).map((service) => <article className="comparison-card service-image-card" role="listitem" key={service.slug}>
+          <figure className="service-card-media"><Image src={service.image.src} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: service.image.position }} /></figure>
           <div className="service-card-content">
             <p className="card-kicker">{service.theme === 'message' ? 'Communication queue' : `${service.theme} workflow`}</p>
-            <h3><Link href={`/services/${service.slug}`}>{service.name}</Link></h3>
+            <h4><Link href={`/services/${service.slug}`}>{service.name}</Link></h4>
             <p>{service.preview}</p>
-            <div className="service-fit"><h4>Good fit when</h4><p>{service.fit}</p></div>
+            <div className="service-fit"><strong>Good fit when</strong><p>{service.fit}</p></div>
             <Link className="text-link" href={`/services/${service.slug}`}>Review scope and workflow</Link>
           </div>
         </article>)}
-      </div>
+        </div>
+      </section>)}
       <p className="comparison-note">All work depends on written procedures, approved access, supervision, and local escalation rules. A coordinator does not provide clinical care or make clinical decisions.</p>
     </section>
     <section className="selection-guide" aria-label="Find the right administrative queue">

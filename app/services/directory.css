@@ -1,0 +1,9 @@
+.clinical-directory-jumps { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin-bottom: 1.25rem; }
+.clinical-directory-jumps a { color: inherit; text-decoration: underline; text-underline-offset: .22em; }
+.clinical-directory-group { border-top: 1px solid currentColor; padding-block: clamp(1.25rem, 3vw, 2.5rem); }
+.clinical-directory-group > h3 { font-size: clamp(1.4rem, 3vw, 2.2rem); margin: 0 0 1rem; }
+.clinical-directory-group .service-image-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.clinical-directory-group .service-card-content h4 { margin-block: .3rem .65rem; font-size: 1.25rem; }
+.role-guide #faq .rg-head { text-align: center; }
+.role-guide #faq .rg-questions { width: min(100%, 51rem); margin-inline: auto; }
+@media (max-width: 720px) { .clinical-directory-group .service-image-card-grid { grid-template-columns: minmax(0, 1fr); } }
