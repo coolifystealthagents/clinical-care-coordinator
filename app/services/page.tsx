@@ -1,3 +1,4 @@
+import { ConfirmedDirectory } from './confirmed-offerings';
 import './directory.css';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -75,6 +76,7 @@ export default function ServicesPage() {
       </section>)}
       <p className="comparison-note">All work depends on written procedures, approved access, supervision, and local escalation rules. A coordinator does not provide clinical care or make clinical decisions.</p>
     </section>
+    <ConfirmedDirectory />
     <section className="selection-guide" aria-label="Find the right administrative queue">
       <h2>Find the right administrative queue</h2>
       <div><h3>Appointment or referral?</h3><p>A visit with a confirmed provider belongs in scheduling. A request awaiting a destination or supporting document belongs in referral coordination.</p></div>

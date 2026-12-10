@@ -1,0 +1,366 @@
+{
+  "telehealth-visit-coordination": {
+    "title": "Telehealth Visit Coordination Support",
+    "group": "access",
+    "workflow": [
+      "Telehealth scheduling and patient set-up steps",
+      "Pre-visit reminders and post-visit follow-up",
+      "Handoff to clinical staff"
+    ],
+    "example": "A patient has a confirmed video visit but cannot access the link. Validate the appointment record, send the approved access instructions and route unresolved technical issues to the practice.",
+    "deliverable": "A visit readiness checklist with confirmations, technical follow-up and assigned support owner.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/confirmed-services/telehealth-visit-coordination.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "hospital-discharge-follow-up-service": {
+    "title": "Post-Discharge Follow-Up Coordination",
+    "group": "follow-up",
+    "workflow": [
+      "Post-discharge check-in call scheduling and documentation",
+      "Follow-up appointment and referral coordination",
+      "Escalation of reported concerns to the care team for clinical review"
+    ],
+    "example": "A recently discharged patient asks a question about their medication list. Record the caller’s contact preference and route the question to the designated clinician under the discharge protocol.",
+    "deliverable": "A follow-up log with outreach attempts, reported administrative barriers and clinical escalations.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/confirmed-services/hospital-discharge-follow-up-service.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "hyperlinked-medical-chart-preparation": {
+    "title": "Hyperlinked Chart Preparation for Review and Litigation",
+    "group": "records",
+    "workflow": [
+      "Encounter-to-order-to-documentation hyperlink structure",
+      "Use cases: claims, utilization review, litigation",
+      "Review-time reduction approach"
+    ],
+    "example": "A transferred chart has two files from the same date. Index each source separately and flag potential duplication without interpreting the underlying encounter.",
+    "deliverable": "An indexed chart packet with links to each original file, dates and a missing-records register.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/hyperlinked-medical-chart-preparation.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "clinical-audit-coordination": {
+    "title": "Multidisciplinary Clinical Audit Coordination Support",
+    "group": "records",
+    "workflow": [
+      "Audit scheduling and stakeholder coordination across care pathway departments",
+      "Documentation and records gathering for audit review",
+      "Follow-up tracking of audit findings and corrective action assignments"
+    ],
+    "example": "An audit review has records from two periods but the owner expected one. Record the discrepancy and gather a refreshed inventory for the designated audit lead.",
+    "deliverable": "A records intake tracker, review schedule and assigned action register.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/clinical-audit-coordination.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "patient-insurance-verification": {
+    "title": "Patient Insurance Eligibility Verification for Scheduled Appointments",
+    "group": "payer",
+    "workflow": [
+      "Pre-Visit Eligibility Checks and Coverage Confirmation",
+      "Payer Portal and Phone Verification Workflow",
+      "Front-Desk Handoff of Verified Benefits and Patient Responsibility"
+    ],
+    "example": "The payer portal returns conflicting plan dates for an upcoming appointment. Save the reference and route eligibility interpretation to the billing owner before quoting any amount.",
+    "deliverable": "A dated insurance verification summary with payer references and unresolved fields.",
+    "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
+    "photo": "/confirmed-services/patient-insurance-verification.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "patient-transportation-scheduling-service": {
+    "title": "Patient Transportation Scheduling & Ride Confirmation Support",
+    "group": "access",
+    "workflow": [
+      "Transport Request Intake: collecting appointment details, pickup information, and patient needs to submit ride requests through the practice's chosen transportation arrangement",
+      "Booking & Confirmation: coordinating scheduled rides with the transport provider and confirming details with the patient before the appointment",
+      "Confirmation Logs & Exception Handling: maintaining a booking log and flagging missed pickups or changes to the care team"
+    ],
+    "example": "A clinic appointment is moved earlier after a pickup was booked. Use the approved transport channel to check availability and log the revised confirmation or escalation.",
+    "deliverable": "A transport confirmation log with pickup details, status and contact handoff.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/confirmed-services/patient-transportation-scheduling-service.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "outsourced-patient-demographic-data-cleanup-services": {
+    "title": "Outsourced Patient Demographic Data Cleanup Support",
+    "group": "records",
+    "workflow": [
+      "Duplicate record identification and merge-request preparation",
+      "Address, phone, and insurance field standardization",
+      "Error flagging and exception reporting for staff review"
+    ],
+    "example": "Two demographic records share a similar name but have conflicting dates. Flag the candidate pair for review and leave both in place.",
+    "deliverable": "A restricted change proposal with source references, duplicate candidates and review status.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/outsourced-patient-demographic-data-cleanup-services.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "multichannel-appointment-booking": {
+    "title": "Omnichannel Appointment Scheduling Support",
+    "group": "access",
+    "workflow": [
+      "Supported Scheduling Channels",
+      "Channel Staffing and Response Times",
+      "Patient Experience Handling Protocols"
+    ],
+    "example": "A patient requests the same appointment through phone and the portal. Link both requests, verify the accepted booking and avoid creating an extra slot.",
+    "deliverable": "A channel disposition register with linked requests, confirmations and exceptions.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/confirmed-services/multichannel-appointment-booking.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "healthcare-provider-credentialing-service": {
+    "title": "Provider Credentialing Documentation & Renewal Tracking Support",
+    "group": "payer",
+    "workflow": [
+      "Application Document Collection & Packet Prep",
+      "Payer Enrollment Status Follow-Up",
+      "Renewal & Expiration Date Tracking"
+    ],
+    "example": "A credentialing packet is missing a document with a renewal deadline. Record the source checklist requirement and route it to the provider’s credentialing owner.",
+    "deliverable": "A credentialing document tracker with submission, follow-up and renewal status.",
+    "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
+    "photo": "/confirmed-services/healthcare-provider-credentialing-service.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "personalized-care-plan-development": {
+    "title": "Care plan documentation and coordination",
+    "group": "follow-up",
+    "workflow": [
+      "Care plan creation process",
+      "Condition-specific plan examples",
+      "Proactive health monitoring touchpoints"
+    ],
+    "example": "A clinician updates a care plan and asks operations to coordinate its appointments. Record the approved version, open scheduling tasks and owners. Direct any treatment questions back to the clinician.",
+    "deliverable": "A versioned care-plan administration tracker with clinician-assigned actions and deadlines.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/confirmed-services/personalized-care-plan-development.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "monthly-ccm-patient-check-ins": {
+    "title": "Monthly Patient Check-In and Outreach Support",
+    "group": "follow-up",
+    "workflow": [
+      "Monthly check-in process",
+      "Care team staffing model",
+      "Patient retention and engagement metrics"
+    ],
+    "example": "A routine monthly check-in reaches a patient who raises a new symptom. Record the message and follow your organization’s clinical escalation procedure.",
+    "deliverable": "An administrative check-in log with the approved outreach disposition and handoff time.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/confirmed-services/monthly-ccm-patient-check-ins.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "virtual-assistant-for-prior-authorization-status-follow-up": {
+    "title": "Prior Authorization Status Follow-Up Support for Care Teams",
+    "group": "payer",
+    "workflow": [
+      "Payer portal and phone status checks on pending authorizations",
+      "Documentation of reference numbers, approval dates, and denial reasons",
+      "Escalation of stalled or denied requests to clinical staff"
+    ],
+    "example": "A payer requests clarification on an open authorization. Record the request and due date and route any clinical information requirement to the clinical owner.",
+    "deliverable": "A prior authorization status register with payer references, next actions and administrative holds.",
+    "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
+    "photo": "/confirmed-services/virtual-assistant-for-prior-authorization-status-follow-up.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "insurance-disability-claim-summaries": {
+    "title": "Insurance and Disability Claim Record Summaries",
+    "group": "records",
+    "workflow": [
+      "Insurance Claim Support",
+      "Disability Claim Timelines",
+      "Structured Summary Deliverables"
+    ],
+    "example": "A case packet includes two different effective dates. Cite both documents and flag the conflict for the claims reviewer.",
+    "deliverable": "A source-linked factual record summary with document dates and unresolved discrepancies.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/insurance-disability-claim-summaries.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "data-deduplication-services": {
+    "title": "Data Deduplication Services",
+    "group": "records",
+    "workflow": [
+      "Duplicate Identification",
+      "Record Merging",
+      "Single Customer Profile"
+    ],
+    "example": "Two records share an address but their identifiers differ. Keep them separate and send the candidate match to the data steward.",
+    "deliverable": "A candidate duplicate log with match signals, exceptions and reviewer disposition.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/data-deduplication-services.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "data-enrichment-services": {
+    "title": "Data Enrichment Services",
+    "group": "records",
+    "workflow": [
+      "Missing Data Fill",
+      "Verified Information Updates",
+      "Data Completeness Gains"
+    ],
+    "example": "A record lacks a contact preference. Ask the approved source owner to confirm and mark the field as unknown until there is valid evidence.",
+    "deliverable": "A field-completion register listing original source, proposed update and unresolved data gaps.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/data-enrichment-services.jpg",
+    "alt": "A check before sending something out"
+  },
+  "medical-narrative-summary": {
+    "title": "Medical record chronology and summary support",
+    "group": "records",
+    "workflow": [
+      "Workers' Compensation Use Case",
+      "Narrative Format and Structure",
+      "Sample Summary Deliverable"
+    ],
+    "example": "A multi-provider file uses different names for the same facility. Preserve the source labels and attach references so the reviewer can confirm the timeline.",
+    "deliverable": "A factual document chronology with source links and items for clinician or legal review.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/confirmed-services/medical-narrative-summary.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "outsourced-behavioral-health-intake-scheduling-services": {
+    "title": "Outsourced Behavioral Health Intake and Scheduling Support",
+    "group": "access",
+    "workflow": [
+      "Intake coordination and admissions follow-up",
+      "Appointment scheduling, rescheduling and reminder outreach",
+      "Secure handoff of intake information to clinical teams"
+    ],
+    "example": "An intake request falls outside a documented booking category. Record the caller’s request and send the unresolved classification to the designated practice owner.",
+    "deliverable": "An intake disposition and scheduling record with handoff status under the practice protocol.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/confirmed-services/outsourced-behavioral-health-intake-scheduling-services.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "healthcare-claims-follow-up": {
+    "title": "Insurance Claims Follow-Up and Denial Tracking Support",
+    "group": "payer",
+    "workflow": [
+      "Open Claim Status Tracking and Payer Outreach",
+      "Denial Documentation and Resubmission Coordination",
+      "Aging Report Updates and Escalation to Billing Staff"
+    ],
+    "example": "A claim is pending and the payer requests another form. Log the call reference, request and follow-up date and route preparation to billing.",
+    "deliverable": "A claims follow-up register with payer status, outstanding items and assigned owner.",
+    "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
+    "photo": "/confirmed-services/healthcare-claims-follow-up.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "emergency-department-follow-up-service": {
+    "title": "Post-ED Visit Patient Outreach & Follow-Up Care Coordination",
+    "group": "follow-up",
+    "workflow": [
+      "Post-Visit Outreach: contacting patients after an emergency department visit to check on status and reinforce discharge instructions",
+      "Follow-Up Appointment Coordination: helping patients schedule recommended follow-up visits and addressing administrative barriers to attending",
+      "Outreach Documentation & Reporting: recording contact attempts, outcomes, and follow-up completion for the care team"
+    ],
+    "example": "An administrative follow-up reaches a person asking about the next scheduled visit. Record the request, verify the approved scheduling information and route care questions to clinical staff.",
+    "deliverable": "A restricted follow-up log with outreach attempts and escalations under the practice’s procedure.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/confirmed-services/emergency-department-follow-up-service.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "scheduling-performance-reporting": {
+    "title": "Scheduling Performance Reporting and Visibility",
+    "group": "access",
+    "workflow": [
+      "Reporting Dashboard Metrics",
+      "Provider Utilization and Access Analysis",
+      "Review Cadence and Governance"
+    ],
+    "example": "A weekly export counts reschedules as cancellations. Record the definition difference and send the affected report to the access owner for review.",
+    "deliverable": "A scheduling performance summary with defined status categories and source refresh times.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/confirmed-services/scheduling-performance-reporting.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "outsourced-patient-inbound-call-handling-services": {
+    "title": "Outsourced Patient Inbound Call Handling for Medical Practices",
+    "group": "access",
+    "workflow": [
+      "Inbound Call Intake and Overflow Coverage",
+      "Call Disposition and Escalation Rules",
+      "Reporting and Handoff to Care Team"
+    ],
+    "example": "A caller needs a visit confirmation and also asks a clinical question. Complete the permitted administrative lookup and route the clinical message to the responsible team.",
+    "deliverable": "A call disposition report with open messages, scheduling outcomes and named owners.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/service-heroes/scheduling.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  },
+  "medical-record-scanning-and-digitization": {
+    "title": "Medical Records Scanning and Digitization Coordination Support",
+    "group": "records",
+    "workflow": [
+      "Scope of Records Conversion: paper charts, forms and correspondence prepared for digital capture",
+      "Indexing and Chart Organization: naming conventions, patient matching and filing into the practice's records system",
+      "Quality Checks and Handoff: legibility review, completeness checks and secure delivery to the care team"
+    ],
+    "example": "An indexed scan batch has an unreadable page. Mark the file as incomplete, note the page and request the original again through the approved custody process.",
+    "deliverable": "A digitization index and quality log showing source custody and unresolved pages.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/service-heroes/outreach.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  },
+  "outsourced-care-handoff-coordination-administrative-services": {
+    "title": "Outsourced Administrative Care Handoff Coordination Services",
+    "group": "follow-up",
+    "workflow": [
+      "Referral intake and tracking",
+      "Discharge and transition-of-care scheduling support",
+      "Care team task routing and follow-up"
+    ],
+    "example": "A destination team has not acknowledged a completed packet. Log the status, confirm the approved recipient and route the delay to the accountable care coordinator.",
+    "deliverable": "An administrative transfer log with packet status, receiving acknowledgment and escalation trail.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/service-heroes/records.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  },
+  "virtual-assistant-administrative-support": {
+    "title": "Virtual Assistant Administrative Support",
+    "group": "follow-up",
+    "workflow": [
+      "VA role definition",
+      "Task delegation process",
+      "Reporting and supervision model"
+    ],
+    "example": "The practice has recurring follow-ups without a consistent reporting owner. Define the permitted queue and send the practice manager a sample status brief for approval.",
+    "deliverable": "A bounded administrative role brief and queue activity view.",
+    "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
+    "photo": "/service-heroes/communication.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  },
+  "after-hours-patient-scheduling": {
+    "title": "After-Hours and Overflow Scheduling Coverage",
+    "group": "access",
+    "workflow": [
+      "After-Hours Coverage Hours",
+      "Peak Demand and Staff Shortage Overflow Support",
+      "Call Handling Escalation Rules"
+    ],
+    "example": "An after-hours voicemail requests an appointment change the next morning. Record the request and route it to the documented coverage queue without promising availability.",
+    "deliverable": "An after-hours disposition register with pending requests, booking status and escalations.",
+    "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
+    "photo": "/service-heroes/team-admin.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  },
+  "medical-record-retrieval-for-law-firms": {
+    "title": "Houston Medical Record Retrieval for Law Firms",
+    "group": "records",
+    "workflow": [
+      "Legal Case Record Requests",
+      "Expedited Records for Litigation",
+      "Compliance with Legal Requirements"
+    ],
+    "example": "A requester asks for records across two encounters but the authorization covers only one. Route the discrepancy for approval and record only the permitted delivery.",
+    "deliverable": "A retrieval log with request scope, authorization references, custody and delivery confirmation.",
+    "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
+    "photo": "/editorial/controlled-launch-handoff.webp",
+    "alt": "Administrative staff and records in a clinical office"
+  }
+}
