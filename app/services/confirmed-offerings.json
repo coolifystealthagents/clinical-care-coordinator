@@ -109,7 +109,42 @@
     "deliverable": "A channel disposition register with linked requests, confirmations and exceptions.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/confirmed-services/multichannel-appointment-booking.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Use the same appointment rules across channels",
+          "paragraphs": [
+            "The practice determines which phone, portal, and messaging queues may be supported. Give the coordinator provider schedules, appointment types, eligibility criteria, and scripts for each channel. Define what information can be collected, how identity is checked, and where the approved workflow routes clinical questions.",
+            "A request may arrive by phone and through a portal. Use a single record reference and keep channel history visible so the second contact does not create a duplicate booking. Record the availability offered and whether the appointment is held, confirmed, pending practice review, or awaiting a reply."
+          ]
+        },
+        {
+          "heading": "Confirm scheduling details and return exceptions with context",
+          "paragraphs": [
+            "Check approved provider, facility, visit length, and any booking prerequisites. Confirm the patient’s authorized callback method and send only approved appointment information through it. Document changes and cancellations in the scheduling system so other channels can see the current status.",
+            "Route questions about urgency, visit type exceptions, or clinical suitability to the practice’s named reviewer. The administrative handoff should show the patient’s request, the verified information, any options offered, and the date or owner of the next action. Use only the details approved for the receiving channel."
+          ]
+        },
+        {
+          "heading": "Example of a follow-up request arriving twice",
+          "paragraphs": [
+            "A patient submits a portal request and calls before the practice has answered it. The coordinator locates the open request under the approved verification procedure. The needed visit type is unclear. The coordinator records both contacts, sends the classification question to the practice owner, and identifies when the patient should expect an approved update.",
+            "The practice can review open and confirmed requests by channel and compare time of receipt, last response, next action, and any exceptions. Decide which tasks need staffed coverage and which can queue for a later response."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How are after-hours requests handled?",
+          "answer": "Agree which channels and hours are staffed, how to acknowledge requests, and when to use the practice’s escalation path. The clinical team owns decisions about urgency and treatment."
+        },
+        {
+          "question": "How can we prevent duplicate appointments?",
+          "answer": "Check existing appointments and pending requests before booking. Use the same scheduling record across channels and log the change where subsequent staff can see it."
+        }
+      ]
+    }
   },
   "healthcare-provider-credentialing-service": {
     "title": "Provider Credentialing Documentation & Renewal Tracking Support",
@@ -193,7 +228,42 @@
     "deliverable": "A candidate duplicate log with match signals, exceptions and reviewer disposition.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/data-deduplication-services.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Start with a classification of potential duplicates",
+          "paragraphs": [
+            "Agree which administrative fields can be compared and which system controls the master record. Establish the approved identity rules and who may inspect detailed records. Use authorized identifiers and dated source references. Similar names, telephone numbers, or addresses are useful clues, but shared household details or stale contact information can create false matches.",
+            "Keep potential duplicate detection separate from merging. Define what your organization requires to identify a likely match, what needs manual review, and which record types or conditions must stay outside the initial queue. Use approved access and work inside the designated system."
+          ]
+        },
+        {
+          "heading": "Preserve a review trail before any record changes",
+          "paragraphs": [
+            "Capture the candidate pair, relevant source fields, contradictions, and why the records were flagged. Show current and former identifiers separately where the system supports that view. Keep a protected list of pending decisions and include the owner and date of the last action, with reports using only the information approved for that audience.",
+            "The authorized records owner decides whether to keep both records, resolve a conflict or approve a merge. Confirm which record survives, how linked appointments or communications are handled, and how the decision is recorded. After authorized changes, compare representative records against the expected result and flag anything that did not carry over."
+          ]
+        },
+        {
+          "heading": "Example of possible siblings with overlapping fields",
+          "paragraphs": [
+            "Two scheduling records share a surname, address, and telephone number. One identifier differs. The coordinator records the candidate and stops before changing it. A records steward reviews the approved sources and determines whether the records represent separate individuals. The handoff preserves the fact that the two records were reviewed and clears the case only under the clinic’s process.",
+            "A review packet includes the authorized source references, candidate count, disposition, reviewer, and any remaining follow-up. A summary can distinguish cases confirmed as duplicates, cases kept separate, and cases pending verification."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the coordinator merge records?",
+          "answer": "The records owner sets access and approves the disposition. The coordinator organizes evidence and performs only the administrative actions the practice has authorized within that workflow."
+        },
+        {
+          "question": "How should the team measure progress?",
+          "answer": "Track reviewed candidates, confirmed outcomes, unresolved conflicts, and any rework separately. A lower record count alone does not demonstrate that matches were correct."
+        }
+      ]
+    }
   },
   "data-enrichment-services": {
     "title": "Data Enrichment Services",
