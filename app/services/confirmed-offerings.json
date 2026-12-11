@@ -226,7 +226,8 @@
           "question": "Who reviews clinical questions or changes to care instructions?",
           "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
         }
-      ]
+      ],
+      "heading": "Patient Insurance Eligibility Verification"
     }
   },
   "patient-transportation-scheduling-service": {
