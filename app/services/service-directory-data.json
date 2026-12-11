@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/after-hours-patient-scheduling",
+        "title": "After-Hours and Overflow Scheduling Coverage",
+        "image": "/service-heroes/team-admin.webp"
+      },
+      {
+        "path": "/services/healthcare-claims-follow-up",
+        "title": "Insurance Claims Follow-Up and Denial Tracking Support",
+        "image": "/confirmed-services/healthcare-claims-follow-up.jpg"
+      },
+      {
+        "path": "/services/multichannel-appointment-booking",
+        "title": "Omnichannel Appointment Scheduling Support",
+        "image": "/confirmed-services/multichannel-appointment-booking.jpg"
+      },
+      {
+        "path": "/services/outsourced-behavioral-health-intake-scheduling-services",
+        "title": "Outsourced Behavioral Health Intake and Scheduling Support",
+        "image": "/confirmed-services/outsourced-behavioral-health-intake-scheduling-services.jpg"
+      },
+      {
+        "path": "/services/hospital-discharge-follow-up-service",
+        "title": "Post-Discharge Follow-Up Coordination",
+        "image": "/confirmed-services/hospital-discharge-follow-up-service.jpg"
+      },
+      {
+        "path": "/services/virtual-assistant-for-prior-authorization-status-follow-up",
+        "title": "Prior Authorization Status Follow-Up Support for Care Teams",
+        "image": "/confirmed-services/virtual-assistant-for-prior-authorization-status-follow-up.jpg"
+      },
+      {
+        "path": "/services/scheduling-performance-reporting",
+        "title": "Scheduling Performance Reporting and Visibility",
+        "image": "/confirmed-services/scheduling-performance-reporting.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/care-gap-outreach",
+        "title": "Care gap outreach support",
+        "image": "/specialist-studio/care-gap-outreach.webp"
+      },
+      {
+        "path": "/services/monthly-ccm-patient-check-ins",
+        "title": "Monthly Patient Check-In and Outreach Support",
+        "image": "/confirmed-services/monthly-ccm-patient-check-ins.jpg"
+      },
+      {
+        "path": "/services/outsourced-patient-demographic-data-cleanup-services",
+        "title": "Outsourced Patient Demographic Data Cleanup Support",
+        "image": "/confirmed-services/outsourced-patient-demographic-data-cleanup-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-patient-inbound-call-handling-services",
+        "title": "Outsourced Patient Inbound Call Handling for Medical Practices",
+        "image": "/service-heroes/scheduling.webp"
+      },
+      {
+        "path": "/services/patient-communication",
+        "title": "Patient communication support",
+        "image": "/specialist-studio/patient-communication.webp"
+      },
+      {
+        "path": "/services/patient-insurance-verification",
+        "title": "Patient Insurance Eligibility Verification for Scheduled Appointments",
+        "image": "/confirmed-services/patient-insurance-verification.jpg"
+      },
+      {
+        "path": "/services/patient-scheduling",
+        "title": "Patient scheduling support",
+        "image": "/specialist-studio/patient-scheduling.webp"
+      },
+      {
+        "path": "/services/patient-transportation-scheduling-service",
+        "title": "Patient Transportation Scheduling & Ride Confirmation Support",
+        "image": "/confirmed-services/patient-transportation-scheduling-service.jpg"
+      },
+      {
+        "path": "/services/emergency-department-follow-up-service",
+        "title": "Post-ED Visit Patient Outreach & Follow-Up Care Coordination",
+        "image": "/confirmed-services/emergency-department-follow-up-service.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/care-team-administration",
+        "title": "Care team administration",
+        "image": "/specialist-studio/care-team-administration.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/personalized-care-plan-development",
+        "title": "Care plan documentation and coordination",
+        "image": "/confirmed-services/personalized-care-plan-development.jpg"
+      },
+      {
+        "path": "/services/medical-record-retrieval-for-law-firms",
+        "title": "Houston Medical Record Retrieval for Law Firms",
+        "image": "/editorial/controlled-launch-handoff.webp"
+      },
+      {
+        "path": "/services/insurance-disability-claim-summaries",
+        "title": "Insurance and Disability Claim Record Summaries",
+        "image": "/confirmed-services/insurance-disability-claim-summaries.jpg"
+      },
+      {
+        "path": "/services/medical-narrative-summary",
+        "title": "Medical record chronology and summary support",
+        "image": "/confirmed-services/medical-narrative-summary.jpg"
+      },
+      {
+        "path": "/services/medical-record-scanning-and-digitization",
+        "title": "Medical Records Scanning and Digitization Coordination Support",
+        "image": "/service-heroes/outreach.webp"
+      },
+      {
+        "path": "/services/clinical-audit-coordination",
+        "title": "Multidisciplinary Clinical Audit Coordination Support",
+        "image": "/confirmed-services/clinical-audit-coordination.jpg"
+      },
+      {
+        "path": "/services/healthcare-provider-credentialing-service",
+        "title": "Provider Credentialing Documentation & Renewal Tracking Support",
+        "image": "/confirmed-services/healthcare-provider-credentialing-service.jpg"
+      },
+      {
+        "path": "/services/records-coordination",
+        "title": "Records coordination",
+        "image": "/specialist-studio/records-coordination.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/data-deduplication-services",
+        "title": "Data Deduplication Services",
+        "image": "/confirmed-services/data-deduplication-services.jpg"
+      },
+      {
+        "path": "/services/data-enrichment-services",
+        "title": "Data Enrichment Services",
+        "image": "/confirmed-services/data-enrichment-services.jpg"
+      },
+      {
+        "path": "/services/hyperlinked-medical-chart-preparation",
+        "title": "Hyperlinked Chart Preparation for Review and Litigation",
+        "image": "/confirmed-services/hyperlinked-medical-chart-preparation.jpg"
+      },
+      {
+        "path": "/services/outsourced-care-handoff-coordination-administrative-services",
+        "title": "Outsourced Administrative Care Handoff Coordination Services",
+        "image": "/service-heroes/records.webp"
+      },
+      {
+        "path": "/services/referral-coordination",
+        "title": "Referral coordination support",
+        "image": "/specialist-studio/referral-coordination.webp"
+      },
+      {
+        "path": "/services/telehealth-visit-coordination",
+        "title": "Telehealth Visit Coordination Support",
+        "image": "/confirmed-services/telehealth-visit-coordination.jpg"
+      },
+      {
+        "path": "/services/virtual-assistant-administrative-support",
+        "title": "Virtual Assistant Administrative Support",
+        "image": "/service-heroes/communication.webp"
+      }
+    ]
+  }
+]

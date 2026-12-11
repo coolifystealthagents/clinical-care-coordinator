@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { ConfirmedDirectory } from './confirmed-offerings';
 import './directory.css';
 import type { Metadata } from 'next';
@@ -54,29 +56,8 @@ export default function ServicesPage() {
       <figure className="services-hero-media"><Image src="/editorial/services-care-coordination.webp" alt="Two care coordinators reviewing an administrative handoff together at a workstation" fill priority sizes="(max-width: 950px) 90vw, 48vw"/></figure>
     </section>
 
-    <section id="service-collection" className="section ruled-section service-comparison-section">
-      <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Find the closest operational fit.</h2><p>Start with the queue that needs a clearer administrative path. Each full service brief defines the evidence, protected decisions, and transfer owner.</p></div>
-      <nav className="clinical-directory-jumps" aria-label="Service categories">
-        {serviceGroups.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
-      </nav>
-      {serviceGroups.map(([id, name, slugs]) => <section className="clinical-directory-group" key={id} id={id} aria-labelledby={`${id}-title`}>
-        <h3 id={`${id}-title`}>{name}</h3>
-        <div className="service-comparison service-image-card-grid" role="list">
-          {site.services.filter(({ slug }) => slugs.some((value) => value === slug)).map((service) => <article className="comparison-card service-image-card" role="listitem" key={service.slug}>
-          <figure className="service-card-media"><Image src={service.image.src} alt="" fill sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw" style={{ objectPosition: service.image.position }} /></figure>
-          <div className="service-card-content">
-            <p className="card-kicker">{service.theme === 'message' ? 'Communication queue' : `${service.theme} workflow`}</p>
-            <h4><Link href={`/services/${service.slug}`}>{service.name}</Link></h4>
-            <p>{service.preview}</p>
-            <div className="service-fit"><strong>Good fit when</strong><p>{service.fit}</p></div>
-            <Link className="text-link" href={`/services/${service.slug}`}>Review scope and workflow</Link>
-          </div>
-        </article>)}
-        </div>
-      </section>)}
-      <p className="comparison-note">All work depends on written procedures, approved access, supervision, and local escalation rules. A coordinator does not provide clinical care or make clinical decisions.</p>
-    </section>
-    <ConfirmedDirectory />
+    <UnifiedServicesDirectory/>
+    <></>
     <section className="selection-guide" aria-label="Find the right administrative queue">
       <h2>Find the right administrative queue</h2>
       <div><h3>Appointment or referral?</h3><p>A visit with a confirmed provider belongs in scheduling. A request awaiting a destination or supporting document belongs in referral coordination.</p></div>
