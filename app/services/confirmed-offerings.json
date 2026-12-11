@@ -11,7 +11,39 @@
     "deliverable": "A visit readiness checklist with confirmations, technical follow-up and assigned support owner.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/confirmed-services/telehealth-visit-coordination.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Confirm visit type, clinician schedule, patient contact preference and the practice's approved access instructions. Include a fallback for a failed connection.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Keep visit readiness, message status and technical follow-ups visible to the practice.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A patient opens the wrong meeting link from an earlier invitation. Verify the current appointment and send the approved instructions through the authorized channel.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "hospital-discharge-follow-up-service": {
     "title": "Post-Discharge Follow-Up Coordination",
@@ -25,7 +57,39 @@
     "deliverable": "A follow-up log with outreach attempts, reported administrative barriers and clinical escalations.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/confirmed-services/hospital-discharge-follow-up-service.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Work from the approved discharge outreach list, next appointment instructions and routing contacts. Record whether a patient was reached and what information is still needed.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return an outreach log with confirmed appointments, missed contacts and referrals to clinical staff.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A patient cannot confirm which office should schedule a follow-up. Preserve the question and ask the discharge owner to clarify before giving scheduling instructions.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "hyperlinked-medical-chart-preparation": {
     "title": "Hyperlinked Chart Preparation for Review and Litigation",
@@ -39,7 +103,39 @@
     "deliverable": "An indexed chart packet with links to each original file, dates and a missing-records register.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/hyperlinked-medical-chart-preparation.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the authorized file set, target index and preferred naming convention. Link to source notes and preserve dates and document versions.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a link-tested index with page or section references, missing documents and gaps for reviewer attention.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A signed report and an unsigned draft share the same filename. Record both versions and ask the record owner which belongs in the index.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "clinical-audit-coordination": {
     "title": "Multidisciplinary Clinical Audit Coordination Support",
@@ -53,7 +149,39 @@
     "deliverable": "A records intake tracker, review schedule and assigned action register.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/clinical-audit-coordination.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Gather the auditor's approved checklist, sample list and evidence permissions. Record sources and assign a reviewer for each missing item.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Give the auditor an evidence register with outstanding responses, owner and status. Audit findings remain with the designated reviewer.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "One requested record was filed under a different encounter date. Link the candidate evidence and route the discrepancy to the audit owner for confirmation.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "patient-insurance-verification": {
     "title": "Patient Insurance Eligibility Verification for Scheduled Appointments",
@@ -67,7 +195,39 @@
     "deliverable": "A dated insurance verification summary with payer references and unresolved fields.",
     "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
     "photo": "/confirmed-services/patient-insurance-verification.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the practice's approved payer inquiry steps and verify patient identifiers through authorized systems. Record the source and date of each response.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Record the source and time of payer responses. An administrative status can support follow-up while the payer or authorized team decides interpretation, eligibility and approved next steps."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return the verified information and open questions. The payer and practice determine benefits and financial responsibilities.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "The payer portal and an earlier note show different coverage dates. Pass the dated evidence to the billing owner before confirming the status to the patient.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "patient-transportation-scheduling-service": {
     "title": "Patient Transportation Scheduling & Ride Confirmation Support",
@@ -81,7 +241,39 @@
     "deliverable": "A transport confirmation log with pickup details, status and contact handoff.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/confirmed-services/patient-transportation-scheduling-service.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Collect the appointment time, authorized pickup details, accessibility needs relayed by the practice and approved transport options. Confirm who can amend a ride.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Track confirmation, updated pickup details and outstanding questions separately from the appointment status.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A clinic changes the visit time after transport is confirmed. Link the appointment and ride references and request the approved change from the transport owner.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "outsourced-patient-demographic-data-cleanup-services": {
     "title": "Outsourced Patient Demographic Data Cleanup Support",
@@ -95,7 +287,39 @@
     "deliverable": "A restricted change proposal with source references, duplicate candidates and review status.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/outsourced-patient-demographic-data-cleanup-services.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use an approved export and the practice's field definitions, identifier checks and source precedence. Set separate rules for simple formatting and potential record merges.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a restricted change and exception log that supports reviewer approval and tracing to source.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "Two patients share a surname and date of birth but have different record identifiers. Retain the separate records and route the possible match for manual review.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "multichannel-appointment-booking": {
     "title": "Omnichannel Appointment Scheduling Support",
@@ -158,7 +382,39 @@
     "deliverable": "A credentialing document tracker with submission, follow-up and renewal status.",
     "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
     "photo": "/confirmed-services/healthcare-provider-credentialing-service.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the practice's approved checklist of required documents, attestation dates and payer or facility ownership. Track missing fields in a restricted register.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Record the source and time of payer responses. An administrative status can support follow-up while the payer or authorized team decides interpretation, eligibility and approved next steps."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Provide a credentialing status log with evidence, document gaps and assigned next actions. Authorized entities determine eligibility or approval.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A submitted certificate expires during review. Record the new document version and inform the authorized credentialing owner before any resubmission.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "personalized-care-plan-development": {
     "title": "Care plan documentation and coordination",
@@ -172,7 +428,39 @@
     "deliverable": "A versioned care-plan administration tracker with clinician-assigned actions and deadlines.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/confirmed-services/personalized-care-plan-development.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Organize clinician-provided goals, approved instructions, contacts and follow-up milestones into the authorized plan template. Record version and approval state.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a versioned draft with missing decisions identified. Licensed staff own clinical goals and approve the final plan.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "Two care team notes suggest different target dates. Preserve the source notes and ask the clinician to reconcile the plan before sharing an update.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "monthly-ccm-patient-check-ins": {
     "title": "Monthly Patient Check-In and Outreach Support",
@@ -186,7 +474,39 @@
     "deliverable": "An administrative check-in log with the approved outreach disposition and handoff time.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/confirmed-services/monthly-ccm-patient-check-ins.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the clinician-approved patient list, approved questions and secure logging system. Schedule routine outreach and record what needs a licensed review.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return contact status and assigned follow-up. Clinical staff assess and act on symptoms and treatment questions.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "During a routine check-in, a patient raises a new symptom. Record the concern using the approved process and route it immediately according to the practice's instructions.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "virtual-assistant-for-prior-authorization-status-follow-up": {
     "title": "Prior Authorization Status Follow-Up Support for Care Teams",
@@ -200,7 +520,39 @@
     "deliverable": "A prior authorization status register with payer references, next actions and administrative holds.",
     "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
     "photo": "/confirmed-services/virtual-assistant-for-prior-authorization-status-follow-up.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Record payer, submission reference, request date, relevant status codes and the next check time. Limit access and communications to approved systems.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Record the source and time of payer responses. An administrative status can support follow-up while the payer or authorized team decides interpretation, eligibility and approved next steps."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Maintain status history and outstanding evidence requests. The payer and clinical owners determine coverage and medical justification.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A payer asks for records that the original submission did not identify. Record the request and route it to the clinician or authorization owner for review.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "insurance-disability-claim-summaries": {
     "title": "Insurance and Disability Claim Record Summaries",
@@ -214,7 +566,39 @@
     "deliverable": "A source-linked factual record summary with document dates and unresolved discrepancies.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/insurance-disability-claim-summaries.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use authorized records and the reviewing team's fields, date range and citation format. Arrange events chronologically and preserve source identifiers.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Deliver an indexed chronology and source gaps. The designated reviewer decides interpretation and claim outcome.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "Two records describe a work limitation with different wording. Quote the relevant details only in the authorized file and flag the difference for review.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "data-deduplication-services": {
     "title": "Data Deduplication Services",
@@ -277,7 +661,39 @@
     "deliverable": "A field-completion register listing original source, proposed update and unresolved data gaps.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/data-enrichment-services.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Define the records, allowed source fields and what may be added or corrected. Identify how new values will be verified and reviewed in the approved system.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return an enrichment file with source references, changes and uncertain matches clearly flagged.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A source entry supplies a phone number for one of two similar records. Hold the proposed update until the person responsible verifies the match.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "medical-narrative-summary": {
     "title": "Medical record chronology and summary support",
@@ -291,7 +707,39 @@
     "deliverable": "A factual document chronology with source links and items for clinician or legal review.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/confirmed-services/medical-narrative-summary.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Collect the authorized record set, assigned date range and source index. Summarize accurately in chronological order with precise links to the original documents.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a fact-based chronology with missing or unclear evidence. Clinical interpretation remains with qualified staff.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "An earlier history entry conflicts with a later visit note. Present both records with dates and flag the difference for the clinical reviewer.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "outsourced-behavioral-health-intake-scheduling-services": {
     "title": "Outsourced Behavioral Health Intake and Scheduling Support",
@@ -305,7 +753,39 @@
     "deliverable": "An intake disposition and scheduling record with handoff status under the practice protocol.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/confirmed-services/outsourced-behavioral-health-intake-scheduling-services.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the center's approved scheduling criteria, contact preferences and escalation rules. Keep the minimum necessary intake information in the authorized system.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return intake, booking and follow-up status with confidential details restricted to authorized owners.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "Someone seeking an appointment raises an urgent safety concern. Follow the center's approved escalation instructions and connect the case with the designated professional.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "healthcare-claims-follow-up": {
     "title": "Insurance Claims Follow-Up and Denial Tracking Support",
@@ -319,7 +799,39 @@
     "deliverable": "A claims follow-up register with payer status, outstanding items and assigned owner.",
     "owner": "The practice or payer owner decides eligibility, coverage, credentialing and claim interpretation. Staff prepare records and track status.",
     "photo": "/confirmed-services/healthcare-claims-follow-up.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Collect the approved claim identifiers, submission dates, payer acknowledgments and open requests. Capture the time and source of each status update.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Record the source and time of payer responses. An administrative status can support follow-up while the payer or authorized team decides interpretation, eligibility and approved next steps."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a status log and assigned action list. Billing decisions and corrections remain with the authorized team.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "The claim appears rejected in one system and pending in another. Preserve both statuses and route the inconsistency to the billing owner before taking action.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "emergency-department-follow-up-service": {
     "title": "Post-ED Visit Patient Outreach & Follow-Up Care Coordination",
@@ -333,7 +845,39 @@
     "deliverable": "A restricted follow-up log with outreach attempts and escalations under the practice’s procedure.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/confirmed-services/emergency-department-follow-up-service.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the approved discharge list and follow-up instructions from the practice. Define who receives questions from the outreach team and which scheduling details can be confirmed.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return contact outcomes, scheduled or pending visits and acknowledged handoffs to the designated staff.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A patient reports something new while arranging a visit. Route the concern according to the practice's approved instructions and leave scheduling status distinct.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "scheduling-performance-reporting": {
     "title": "Scheduling Performance Reporting and Visibility",
@@ -347,7 +891,39 @@
     "deliverable": "A scheduling performance summary with defined status categories and source refresh times.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/confirmed-services/scheduling-performance-reporting.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Set appointment status definitions, reporting cutoff, clinic filters and data sources. Distinguish canceled, rescheduled, no-show and practice-initiated changes.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a dated report with definitions, source totals and unresolved differences for the scheduling owner.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "One appointment is rescheduled twice and appears as multiple records. Document the counting rule and tie the events to the original appointment.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "outsourced-patient-inbound-call-handling-services": {
     "title": "Outsourced Patient Inbound Call Handling for Medical Practices",
@@ -361,7 +937,39 @@
     "deliverable": "A call disposition report with open messages, scheduling outcomes and named owners.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/service-heroes/scheduling.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the practice's approved call intake fields, identity rules, schedule access and escalation instructions. Confirm message routing by shift.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a call note with disposition, owner and next contact. Staff responsible for care handle medical guidance.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A patient calls the wrong office about a specialist referral. Record the request and coordinate the approved transfer without disclosing restricted information.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "medical-record-scanning-and-digitization": {
     "title": "Medical Records Scanning and Digitization Coordination Support",
@@ -375,7 +983,39 @@
     "deliverable": "A digitization index and quality log showing source custody and unresolved pages.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/service-heroes/outreach.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Agree which physical records, indexing fields, naming rules and secure destinations apply. Define legibility and file-order checks before scanning batches.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return an indexed batch with page counts, readability checks and an exception log for the record owner.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A double-sided form has a faint notation on the back. Flag the page and confirm exactly how the approved process preserves the notation.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "outsourced-care-handoff-coordination-administrative-services": {
     "title": "Outsourced Administrative Care Handoff Coordination Services",
@@ -389,7 +1029,39 @@
     "deliverable": "An administrative transfer log with packet status, receiving acknowledgment and escalation trail.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/service-heroes/records.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Collect the authorized handoff details, care team contacts, follow-up dates and outstanding information. Name the person who can accept the receiving assignment.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Provide a traceable handoff, acknowledgement status and named owner. Qualified staff manage clinical decisions.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "One department receives the summary but denies ownership of the follow-up. Keep the case open and route the assignment question to the originating team.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "virtual-assistant-administrative-support": {
     "title": "Virtual Assistant Administrative Support",
@@ -403,7 +1075,39 @@
     "deliverable": "A bounded administrative role brief and queue activity view.",
     "owner": "The clinical team decides urgency, treatment and any care-plan change. A coordinator records the administrative action under approved protocols.",
     "photo": "/service-heroes/communication.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Identify the calendars, inboxes, records and routine documentation tasks an assistant can handle. Set permissions and who reviews communications that mention patient information.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Treat outreach, a confirmed next visit and a clinician callback as separate states. The practice should be able to see the most recent attempt, whether contact occurred and when the next check is due."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return an administrative task record with dates, open questions and next owner in the approved system.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A request to send documentation omits the authorized recipient. Hold it in the correct queue and ask the record owner to confirm the route.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "after-hours-patient-scheduling": {
     "title": "After-Hours and Overflow Scheduling Coverage",
@@ -417,7 +1121,39 @@
     "deliverable": "An after-hours disposition register with pending requests, booking status and escalations.",
     "owner": "The practice sets appointment rules and approves changes. Licensed staff own clinical urgency and symptom-related questions.",
     "photo": "/service-heroes/team-admin.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Agree on eligible appointment types, overnight coverage, next-day handoff and the practice's approved escalation rules. Make authority to change bookings explicit.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Start from scheduling categories and the authorized contact preference. Give booking and information requests different outcomes when the responsible professional needs to review an issue before confirmation."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return the booking state and contact history so daytime staff can resume the request.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "No slot meets the patient's request and the instructions require clinician input. Capture the request and hand it over according to the approved procedure.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   },
   "medical-record-retrieval-for-law-firms": {
     "title": "Houston Medical Record Retrieval for Law Firms",
@@ -431,6 +1167,38 @@
     "deliverable": "A retrieval log with request scope, authorization references, custody and delivery confirmation.",
     "owner": "The records or privacy owner approves disclosure, merges and changes. Keep patient information in the designated restricted system.",
     "photo": "/editorial/controlled-launch-handoff.webp",
-    "alt": "Administrative staff and records in a clinical office"
+    "alt": "Administrative staff and records in a clinical office",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up the administrative workflow",
+          "paragraphs": [
+            "Use the authorized request packet, custodian list, agreed date range and secure tracking system. Confirm release requirements with the responsible legal or records owner.",
+            "Begin with the practice's current checklist and approved systems. Work with a representative example of a clean request and a request that needs review. Decide which details staff can confirm directly, which information should remain in the restricted record and who accepts administrative or clinical escalations during coverage hours.",
+            "Keep document IDs, dates and versions in the working index. Use the smallest practical access scope and flag uncertain readings or missing parts for the record owner."
+          ]
+        },
+        {
+          "heading": "Give the practice a traceable record",
+          "paragraphs": [
+            "Return a retrieval register with received files, outstanding dates and source confirmation. Counsel or authorized staff decide legal relevance.",
+            "Document what took place with a date, source and review status in the practice's system. The person receiving the record should be able to identify the original request, completed work and unconfirmed items. Keep outreach or processing status separate from a clinical or payer decision so colleagues know what still needs an authorized determination."
+          ]
+        },
+        {
+          "heading": "Handle an exception within the approved scope",
+          "paragraphs": [
+            "A custodian sends only part of the requested date range. Index what arrived and keep the missing documents open for the authorized requester.",
+            "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who reviews clinical questions or changes to care instructions?",
+          "answer": "The practice assigns a licensed or authorized professional. Administrative assistance can document and route the question and continue scheduling or records work within the practice's approved procedure."
+        }
+      ]
+    }
   }
 }
