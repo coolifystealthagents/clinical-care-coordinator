@@ -35,6 +35,13 @@
             "A patient opens the wrong meeting link from an earlier invitation. Verify the current appointment and send the approved instructions through the authorized channel.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Verify a rescheduled visit has the current access details",
+          "paragraphs": [
+            "A virtual appointment shifts after the original invitation was sent. Check the authorized schedule, updated platform information and approved communication channel.",
+            "Record the confirmed time, invitation status and assistance contact. Escalate any clinical or access-policy question under the practice’s rules."
+          ]
         }
       ],
       "questions": [
@@ -80,6 +87,13 @@
           "paragraphs": [
             "A patient cannot confirm which office should schedule a follow-up. Preserve the question and ask the discharge owner to clarify before giving scheduling instructions.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Reconcile an appointment outcome in the discharge handoff",
+          "paragraphs": [
+            "A follow-up appointment appears in the scheduling system but is missing from the administrative handoff. Confirm its current status and route discrepancies to the responsible coordination lead.",
+            "Record the next agreed contact and unresolved administrative steps. Follow practice instructions for escalation and leave care decisions with licensed staff."
           ]
         }
       ],
@@ -127,6 +141,13 @@
             "A signed report and an unsigned draft share the same filename. Record both versions and ask the record owner which belongs in the index.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Check a linked chart entry against the underlying record",
+          "paragraphs": [
+            "A document appears twice in a chart with two different upload dates. Verify the approved identifiers and label each version in the index for the requester.",
+            "Give the reviewer links to the source records, indexed dates and the item needing confirmation. The authorized professional decides which version to use in their review."
+          ]
         }
       ],
       "questions": [
@@ -173,6 +194,13 @@
             "One requested record was filed under a different encounter date. Link the candidate evidence and route the discrepancy to the audit owner for confirmation.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Keep audit evidence connected to the request list",
+          "paragraphs": [
+            "An audit reviewer asks for support from two teams over different time windows. Record the approved request, owner and period for each evidence item before building the review index.",
+            "Give the coordinator and reviewer the versioned file list and the remaining items. Clinical and compliance owners interpret evidence and approve findings."
+          ]
         }
       ],
       "questions": [
@@ -218,6 +246,13 @@
           "paragraphs": [
             "The payer portal and an earlier note show different coverage dates. Pass the dated evidence to the billing owner before confirming the status to the patient.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Track which coverage record was checked for the visit",
+          "paragraphs": [
+            "The scheduling record names a payer while the authorized eligibility record shows a different effective period. Record both source dates and forward the discrepancy to the billing owner.",
+            "Return the verified administrative status and next check. The authorized team determines billing treatment and communicates any decision under its policy."
           ]
         }
       ],
@@ -266,6 +301,13 @@
             "A clinic changes the visit time after transport is confirmed. Link the appointment and ride references and request the approved change from the transport owner.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Reconcile pickup details with an updated appointment",
+          "paragraphs": [
+            "A clinic moves a visit after transportation has been booked. Check the authorized ride reference and revised time before asking the transportation coordinator to confirm availability.",
+            "Record the confirmed pickup status, pending items and person handling the next update. Route special instructions through the practice’s approved workflow."
+          ]
         }
       ],
       "questions": [
@@ -312,6 +354,13 @@
             "Two patients share a surname and date of birth but have different record identifiers. Retain the separate records and route the possible match for manual review.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Isolate a proposed update that conflicts with another verified record",
+          "paragraphs": [
+            "A returned message provides a different address from the existing patient record. Capture the transaction reference and date in the approved review queue.",
+            "Prepare a field comparison and let the designated owner confirm the change. Track which authorized records were updated after the decision is documented."
+          ]
         }
       ],
       "questions": [
@@ -356,6 +405,13 @@
           "paragraphs": [
             "A patient submits a portal request and calls before the practice has answered it. The coordinator locates the open request under the approved verification procedure. The needed visit type is unclear. The coordinator records both contacts, sends the classification question to the practice owner, and identifies when the patient should expect an approved update.",
             "The practice can review open and confirmed requests by channel and compare time of receipt, last response, next action, and any exceptions. Decide which tasks need staffed coverage and which can queue for a later response."
+          ]
+        },
+        {
+          "heading": "Reconcile one booking request across channels",
+          "paragraphs": [
+            "A patient submits a portal request and calls the scheduling desk for the same visit. Use approved identifiers to connect the requests before confirming a slot.",
+            "Record the reservation, authorized confirmation channel and any required follow-up. The scheduling lead can see which duplicate request was linked."
           ]
         }
       ],
@@ -407,6 +463,13 @@
             "A submitted certificate expires during review. Record the new document version and inform the authorized credentialing owner before any resubmission.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Check attachments across parallel renewals",
+          "paragraphs": [
+            "A provider has renewals for multiple organizations with different requested documents. Track each requirement in its own entry and retain the approved references in the restricted workspace.",
+            "Give the credentialing lead the submission and acknowledgment dates, missing items and next check. The authorized owner confirms eligibility and final submission."
+          ]
         }
       ],
       "questions": [
@@ -452,6 +515,13 @@
           "paragraphs": [
             "Two care team notes suggest different target dates. Preserve the source notes and ask the clinician to reconcile the plan before sharing an update.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Keep approved care-plan versions identifiable",
+          "paragraphs": [
+            "A clinician submits a documentation update after the previous version was shared internally. Check the document version and date and ask the owner which copy is authorized.",
+            "Return a revision index and the list of administrative updates still due. The licensed team owns all clinical decisions and instructions."
           ]
         }
       ],
@@ -499,6 +569,13 @@
             "During a routine check-in, a patient raises a new symptom. Record the concern using the approved process and route it immediately according to the practice's instructions.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Route an administrative check-in to the right owner",
+          "paragraphs": [
+            "A patient reports a contact preference change and asks to speak with the care team. Record the permitted preference update and route the clinical request through the approved workflow.",
+            "Give the practice team a dated outreach status and next action. Licensed staff determine any care implications or urgency."
+          ]
         }
       ],
       "questions": [
@@ -544,6 +621,13 @@
           "paragraphs": [
             "A payer asks for records that the original submission did not identify. Record the request and route it to the clinician or authorization owner for review.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Record the latest administrative status by request reference",
+          "paragraphs": [
+            "A payer updates a status after the practice has prepared a follow-up message. Compare the authorized reference and timestamp before routing the new request to the designated queue.",
+            "Return the recorded status, missing administrative item and next review date. The practice’s professionals decide clinical evidence and approval-related actions."
           ]
         }
       ],
@@ -591,6 +675,13 @@
             "Two records describe a work limitation with different wording. Quote the relevant details only in the authorized file and flag the difference for review.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Separate a source date from the date an event occurred",
+          "paragraphs": [
+            "A claim packet includes a late-entered note about an earlier appointment. Record both dates and cite the approved source in the administrative chronology.",
+            "Return the dated summary with gaps flagged for the reviewer. The qualified professional interprets the records and decides how they apply to the claim."
+          ]
         }
       ],
       "questions": [
@@ -635,6 +726,13 @@
           "paragraphs": [
             "Two scheduling records share a surname, address, and telephone number. One identifier differs. The coordinator records the candidate and stops before changing it. A records steward reviews the approved sources and determines whether the records represent separate individuals. The handoff preserves the fact that the two records were reviewed and clears the case only under the clinic’s process.",
             "A review packet includes the authorized source references, candidate count, disposition, reviewer, and any remaining follow-up. A summary can distinguish cases confirmed as duplicates, cases kept separate, and cases pending verification."
+          ]
+        },
+        {
+          "heading": "Keep possible matches available for a reviewer",
+          "paragraphs": [
+            "Two records share demographic fields but a stable identifier differs. Capture the authorized source references and the reason for the proposed match without merging the records.",
+            "Give the designated owner a match review list and preserve the original IDs. Record the authorized disposition and the affected systems after review."
           ]
         }
       ],
@@ -686,6 +784,13 @@
             "A source entry supplies a phone number for one of two similar records. Hold the proposed update until the person responsible verifies the match.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Track a proposed field back to its approved source",
+          "paragraphs": [
+            "A new source offers an updated contact field that differs from the current record. Document the source date and verification status before a reviewer chooses the applicable value.",
+            "Return a staged set of verified entries and exceptions. The data owner approves the update rules and reviews a sample of accepted records."
+          ]
         }
       ],
       "questions": [
@@ -731,6 +836,13 @@
           "paragraphs": [
             "An earlier history entry conflicts with a later visit note. Present both records with dates and flag the difference for the clinical reviewer.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Give the reviewer a traceable chronology",
+          "paragraphs": [
+            "An encounter date differs between a cover sheet and an attached record. Retain both references and identify the discrepancy in the summary for review.",
+            "Give the authorized reviewer a chronological index with source and page references for each statement. Leave clinical, legal and eligibility decisions to the appropriate professional."
           ]
         }
       ],
@@ -778,6 +890,13 @@
             "Someone seeking an appointment raises an urgent safety concern. Follow the center's approved escalation instructions and connect the case with the designated professional.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Make intake readiness visible to the authorized team",
+          "paragraphs": [
+            "A new inquiry has scheduling availability but a required administrative item remains pending. Log the approved fields, the item needed and who should check its status.",
+            "Send the designated scheduler a concise handoff in the authorized system. Route any care or eligibility question to the practice team under its protocol."
+          ]
         }
       ],
       "questions": [
@@ -823,6 +942,13 @@
           "paragraphs": [
             "The claim appears rejected in one system and pending in another. Preserve both statuses and route the inconsistency to the billing owner before taking action.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Route a claim status that requests more information",
+          "paragraphs": [
+            "A payer’s status shows an open documentation request. Confirm the claim reference and response deadline in the approved system, then assign the request to the named owner.",
+            "Return a dated queue showing acknowledged, pending and escalated cases. The billing or compliance team determines the response and any appeal."
           ]
         }
       ],
@@ -870,6 +996,13 @@
             "A patient reports something new while arranging a visit. Route the concern according to the practice's approved instructions and leave scheduling status distinct.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Keep the outreach outcome and clinical routing separate",
+          "paragraphs": [
+            "An approved post-visit outreach list includes a patient who asks a clinical question during scheduling. Log the administrative request and route the question through the practice’s clinical protocol.",
+            "Record the receiving team and next follow-up status in the designated system. Clinical staff decide the response, urgency and care instructions."
+          ]
         }
       ],
       "questions": [
@@ -915,6 +1048,13 @@
           "paragraphs": [
             "One appointment is rescheduled twice and appears as multiple records. Document the counting rule and tie the events to the original appointment.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Explain a booking variance with consistent windows",
+          "paragraphs": [
+            "Report booking and cancellation events over the same period and state which status changes count in each total. Check whether a late import affects the most recent cut.",
+            "Give the practice lead the dated filters, source counts and a list of unresolved data questions. Keep the workflow explanation focused on administrative events."
           ]
         }
       ],
@@ -962,6 +1102,13 @@
             "A patient calls the wrong office about a specialist referral. Record the request and coordinate the approved transfer without disclosing restricted information.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Transfer a caller with the administrative context intact",
+          "paragraphs": [
+            "A caller starts with scheduling and then raises a question the scheduling team cannot answer. Complete the approved intake and record the responsible team for each request.",
+            "Give the next team the authorized summary, time and accepted callback instructions. Do not send restricted information outside designated workflows."
+          ]
         }
       ],
       "questions": [
@@ -1007,6 +1154,13 @@
           "paragraphs": [
             "A double-sided form has a faint notation on the back. Flag the page and confirm exactly how the approved process preserves the notation.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Review a batch with an incomplete page sequence",
+          "paragraphs": [
+            "A scanned packet skips a page number from its source index. Record the document reference, page range and missing item through the approved quality review process.",
+            "Keep the staged file and approved originals traceable until the reviewer clears the discrepancy. Report which packets were indexed and which are still pending."
           ]
         }
       ],
@@ -1054,6 +1208,13 @@
             "One department receives the summary but denies ownership of the follow-up. Keep the case open and route the assignment question to the originating team.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Confirm that the receiving queue accepted the task",
+          "paragraphs": [
+            "An administrative task is sent to another practice team, but its acceptance is unclear. Verify the reference, receiving queue and date of the most recent status.",
+            "Give the coordination lead a dated status, responsible team and next check. Treat a sent task and an acknowledged task as separate events."
+          ]
         }
       ],
       "questions": [
@@ -1099,6 +1260,13 @@
           "paragraphs": [
             "A request to send documentation omits the authorized recipient. Hold it in the correct queue and ask the record owner to confirm the route.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Give the practice one auditable administrative queue",
+          "paragraphs": [
+            "An intake request triggers a document follow-up and a separate scheduling task. Record both outcomes with the approved references and identify who can accept each handoff.",
+            "Give the lead a current summary of pending assignments and review times. Keep restricted records within the practice’s authorized workspace."
           ]
         }
       ],
@@ -1146,6 +1314,13 @@
             "No slot meets the patient's request and the instructions require clinician input. Capture the request and hand it over according to the approved procedure.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
           ]
+        },
+        {
+          "heading": "Give the morning scheduler a clear call-back queue",
+          "paragraphs": [
+            "When an overnight request arrives without the information needed to book, record the approved reason, contact instructions and missing prerequisite.",
+            "Group the morning handoff by confirmed appointment, follow-up needed and routed exception. The practice owner confirms priorities and any clinical question goes through the approved route."
+          ]
         }
       ],
       "questions": [
@@ -1191,6 +1366,13 @@
           "paragraphs": [
             "A custodian sends only part of the requested date range. Index what arrived and keep the missing documents open for the authorized requester.",
             "When information conflicts, keep both sources and mark the question for a qualified reviewer. Preserve the relationship between the original case and any new message, and record the response when the receiving team accepts the handoff. Use the practice's approved channels and access settings for case-specific details."
+          ]
+        },
+        {
+          "heading": "Track separate record requests against the same matter",
+          "paragraphs": [
+            "A legal team requests records from two facilities under one authorized matter. Record the facility, reference, approved route and what remains outstanding for each request.",
+            "Give counsel an index with receipt dates and incomplete items. The supervising legal team confirms the authority and scope of any further request."
           ]
         }
       ],
