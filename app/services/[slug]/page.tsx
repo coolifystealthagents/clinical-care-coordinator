@@ -55,9 +55,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
     <div className="rg-top">
       <header className="rg-wrap rg-intro">
-        <div className="rg-copy">
+        <div className="service-layout-title">
           <p className="rg-cap">Care coordination</p>
-          <h1>{service.name}</h1>
+          <h1>{service.name}</h1></div><div className="rg-copy">
           <p>{service.short}</p>
           <div className="rg-actions"><Link id={`cta-services-${service.slug}-bookcall`} className="rg-action" href="/contact-us">Discuss this workflow ↗</Link><Link className="rg-text-link" href="/services">Compare services</Link></div>
         </div>
@@ -74,7 +74,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </dl>
     </div>
     <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
-      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#faq">Questions</a><a href="#related">Related</a>
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#working-example">Worked example</a><a href="#faq">Questions</a><a href="#related">Related</a>
     </div></nav>
     <section id="overview" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Role brief</p><h2>Where this role fits</h2></div><div><p>{service.scope}</p></div>
