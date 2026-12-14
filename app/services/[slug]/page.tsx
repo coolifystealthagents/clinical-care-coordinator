@@ -55,7 +55,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
     <div className="rg-top">
       <header className="rg-wrap rg-intro">
-        <div className="service-layout-title">
+        <div className="service-layout-title" data-service-masthead="image-first">
           <p className="rg-cap">Care coordination</p>
           <h1>{service.name}</h1></div><div className="rg-copy">
           <p>{service.short}</p>
