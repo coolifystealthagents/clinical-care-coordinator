@@ -308,3 +308,103 @@ main :is(.role-guide .rg-menu, .confirmed-jumps) a:focus-visible {
     padding: .65rem .8rem;
   }
 }
+
+#review-packet {
+  margin-block: clamp(1.5rem, 4vw, 3.5rem);
+  scroll-margin-top: 8rem;
+}
+
+.care-review-packet {
+  --review-ink: #153b2e;
+  --review-wash: #eef5ee;
+  --review-line: #ceddd0;
+  min-width: 0;
+  border: 1px solid var(--review-line);
+  border-radius: 1rem;
+  color: var(--review-ink);
+  background: #fcfdfb;
+}
+
+.care-review-setup {
+  padding: clamp(1.15rem, 4vw, 3.4rem);
+  border-radius: .9rem .9rem 0 0;
+  border-block-start: .35rem solid #acd6c2;
+  background: var(--review-wash);
+}
+
+.care-review-label {
+  margin: 0 0 .45rem;
+  font-size: .82rem;
+  font-weight: 800;
+}
+
+.care-review-setup h2 {
+  max-width: 26ch;
+  margin: 0 0 .85rem;
+  font-size: clamp(1.75rem, 3vw, 3.2rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.care-review-setup > p:last-child,
+.care-review-reviewer p {
+  max-width: 65ch;
+  margin: 0;
+  line-height: 1.65;
+}
+
+.care-review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.care-review-checklist,
+.care-review-reviewer {
+  min-width: 0;
+  padding: clamp(1rem, 3.2vw, 2.65rem);
+}
+
+.care-review-reviewer {
+  border-inline-start: 1px solid var(--review-line);
+}
+
+.care-review-grid h3 {
+  margin: 0 0 .65rem;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+}
+
+.care-review-checklist ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+}
+
+.care-review-checklist li + li {
+  margin-top: .3rem;
+}
+
+@media (max-width: 760px) {
+  .care-review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .care-review-reviewer {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--review-line);
+  }
+}
+
+@media (max-width: 1050px) {
+  .role-guide .rg-menu {
+    position: static;
+  }
+
+  .role-guide .rg-menu .rg-wrap {
+    flex-wrap: wrap;
+    gap: .1rem .85rem;
+    overflow: visible;
+  }
+
+  .role-guide .rg-menu a {
+    padding-block: .35rem;
+  }
+}

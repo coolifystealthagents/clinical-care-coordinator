@@ -1,3 +1,4 @@
+import { ServiceReviewPacket, ServiceReviewQuestion } from '../service-review-packet';
 import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { ownerHandoffs } from '../owner-handoffs';
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const offering = confirmedOfferings[slug];
-  if (offering) return <main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} /></main>;
+  if (offering) return <main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} slug={slug} /></main>;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const handoff = ownerHandoffs[slug];
@@ -74,7 +75,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </dl>
     </div>
     <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
-      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#working-example">Worked example</a><a href="#faq">Questions</a><a href="#related">Related</a>
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#working-example">Worked example</a><a href="#review-packet">Review checklist</a><a href="#faq">Questions</a><a href="#related">Related</a>
     </div></nav>
     <section id="overview" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Role brief</p><h2>Where this role fits</h2></div><div><p>{service.scope}</p></div>
@@ -125,8 +126,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className="rg-head"><h2>{handoff[0]}</h2></div><p>{handoff[1]}</p>
     </section>}
     <OperatingNotes slug={slug} className="rg-wrap rg-band" />
+    <ServiceReviewPacket slug={slug} className="rg-wrap" />
     <section id="faq" className="rg-wrap rg-band rg-lead">
-      <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
+      <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}<ServiceReviewQuestion slug={slug} /></div>
     </section>
     <section id="related" className="rg-wrap rg-band ">
       <div className="rg-head"><p className="rg-cap">Related services</p><h2>Adjacent services</h2></div><div className="rg-related">{related.map(item => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name} ↗</strong><span>{item.short}</span></Link>)}</div><div className="rg-reading">{service.reading.map(item => <Link className="rg-text-link" key={item.href} href={item.href}>{item.label} ↗</Link>)}</div>
