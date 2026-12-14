@@ -1,0 +1,56 @@
+{
+  "care-gap-outreach": {
+    "heading": "Keep outreach aligned when the tracking list changes",
+    "paragraphs": [
+      "A patient appears on an outreach list after an appointment is already booked. Check the approved scheduling and outreach records for the current status, record the source and date, and send any discrepancy about eligibility or clinical priority to the program owner.",
+      "The reviewed list should show completed contact attempts, scheduling outcomes, and records still awaiting a decision. Leave a named owner and next check date for each unresolved item. Use the program’s approved scripts and contact preferences throughout."
+    ],
+    "question": "Who decides whether outreach is still needed?",
+    "answer": "The authorized program lead confirms the action under its protocol. The coordinator records the supporting statuses and carries out the approved follow-up."
+  },
+  "care-team-administration": {
+    "heading": "Close the loop on an action from a team huddle",
+    "paragraphs": [
+      "A huddle ends with three tasks assigned to different departments and no update date for one. Convert the decisions into an approved task record with accountable owners and due dates, then ask the meeting lead to confirm the item that still needs a deadline.",
+      "At the next review, show what was resolved, which task has moved, and where a decision remains outstanding. Store any patient-specific detail in the approved system and keep general team notes focused on owners and actions."
+    ],
+    "question": "What happens when a task crosses teams?",
+    "answer": "Record the originating owner and receiving owner, and check that the receiving team has accepted the assignment before marking the handoff complete."
+  },
+  "patient-communication": {
+    "heading": "Route a new concern raised during a routine callback",
+    "paragraphs": [
+      "While confirming a routine administrative question, a patient raises a concern that requires a licensed team member. Capture the information the approved protocol calls for and route it to the designated clinical queue using its stated escalation process.",
+      "Keep the administrative callback and the clinical handoff traceable in the authorized record. Record the time, receiving team, and agreed follow-up status. Confirm that the task reached the intended queue so the next coordinator can see where it stands."
+    ],
+    "question": "What should a coordinator say when asked for clinical advice?",
+    "answer": "Use the practice’s approved response and route the question to the designated clinical team. Record the routing outcome in the authorized system."
+  },
+  "patient-scheduling": {
+    "heading": "Coordinate appointments that depend on another booking",
+    "paragraphs": [
+      "A patient needs two visits and the clinic has specified an order for booking them. Verify the approved scheduling instructions, available slots, and any required referral paperwork. Send exceptions to the clinic owner when the stated timing or prerequisites cannot be met.",
+      "Record the confirmed slots and approved preparation messages along with any open items. If the first visit moves, check the dependent booking, update the relevant owners, and confirm the revised timing through the permitted contact channel."
+    ],
+    "question": "What happens when the requested appointment type is unclear?",
+    "answer": "Route the request to the designated clinic team for classification, then use the confirmed visit type to complete the booking."
+  },
+  "records-coordination": {
+    "heading": "Work a records request that arrives in installments",
+    "paragraphs": [
+      "An outside office sends the cover letter and two attachments, but a document listed on the index is missing. Check the approved patient and request identifiers, log each received document, and send the authorized request owner an itemized note about the gap.",
+      "Keep the packet status visible until the final expected item or confirmed disposition is recorded. The receiving team should see which source was used, when each file came in, and who owns the remaining follow-up. Use authorized channels for any exchange."
+    ],
+    "question": "Who decides whether the packet can proceed?",
+    "answer": "The designated reviewer confirms whether the available records satisfy the request. The coordinator records the decision and updates the status."
+  },
+  "referral-coordination": {
+    "heading": "Reconcile a referral that was sent without an acknowledgment",
+    "paragraphs": [
+      "A referral leaves the sending queue, but the receiving practice has yet to confirm receipt. Check the permitted transmission history and request reference, then follow the agreed contact schedule. Flag any mismatch in destination or missing paperwork to the referral owner.",
+      "The status log should distinguish sent, acknowledged, scheduled, and pending review. Keep the latest confirmed event with a date and next follow-up owner. Return a concise status update to the referring team through the approved route."
+    ],
+    "question": "When should an unresolved referral be escalated?",
+    "answer": "Follow the practice’s approved timing and routing rules. Give the receiving owner the latest confirmed status and prior contact attempts."
+  }
+}
