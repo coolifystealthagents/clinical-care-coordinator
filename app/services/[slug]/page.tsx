@@ -124,7 +124,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     {handoff && <section id="owner-handoff" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><h2>{handoff[0]}</h2></div><p>{handoff[1]}</p>
     </section>}
-    <OperatingNotes slug={slug} className="rg-wrap rg-band rg-lead" />
+    <OperatingNotes slug={slug} className="rg-wrap rg-band" />
     <section id="faq" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
     </section>

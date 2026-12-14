@@ -84,3 +84,17 @@
 }
 
 .role-guide #example .rg-panel p { margin-top: 12px; }
+
+.role-guide #working-example {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+.role-guide #working-example > p {
+  max-width: 70ch;
+}
+
+.role-guide #working-example > h3 {
+  margin-top: 8px;
+}
