@@ -98,3 +98,12 @@
 .role-guide #working-example > h3 {
   margin-top: 8px;
 }
+.role-guide .rg-legacy-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: calc(var(--menu-offset, 72px) + 65px);
+}
+
+.role-guide .care-review-reviewer [data-care-next-review] {
+  margin-block-start: .9rem;
+}

@@ -7,6 +7,8 @@ type CareReview = {
   review: string;
   question: string;
   answer: string;
+  nextReview: string;
+  nextQuestion: { question: string; answer: string };
 };
 
 const reviews: Readonly<Partial<Record<string, CareReview>>> = data;
@@ -33,6 +35,7 @@ export function ServiceReviewPacket({ slug, className }: { slug: string; classNa
           <div className="care-review-reviewer">
             <h3>How to review the handoff</h3>
             <p>{review.review}</p>
+            <p data-care-next-review="">{review.nextReview}</p>
           </div>
         </div>
       </div>
@@ -45,9 +48,15 @@ export function ServiceReviewQuestion({ slug }: { slug: string }) {
   if (!review) return null;
 
   return (
-    <details data-service-review-question="">
-      <summary>{review.question}</summary>
-      <p>{review.answer}</p>
-    </details>
+    <>
+      <details data-service-review-question="">
+        <summary>{review.question}</summary>
+        <p>{review.answer}</p>
+      </details>
+      <details data-care-next-question="">
+        <summary>{review.nextQuestion.question}</summary>
+        <p>{review.nextQuestion.answer}</p>
+      </details>
+    </>
   );
 }

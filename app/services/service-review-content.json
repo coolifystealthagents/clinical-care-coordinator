@@ -11,7 +11,12 @@
     ],
     "review": "Take one referral with an acknowledgment and one still waiting. Check that the status of each is backed by a dated entry and that the record shows who will follow up. Ask the care team to review any question about urgency or the appropriate referral destination under its procedure.",
     "question": "What if the receiving office has not confirmed receipt?",
-    "answer": "Keep the referral open at the last verified status. Log the follow-up through the approved channel, record the next review time, and route any unresolved issue to the referring team’s designated owner."
+    "answer": "Keep the referral open at the last verified status. Log the follow-up through the approved channel, record the next review time, and route any unresolved issue to the referring team’s designated owner.",
+    "nextReview": "At shift change, separate referrals awaiting a missing attachment from referrals already sent and waiting for acknowledgment. Record the last source check and the next owner for each queue. If a receiving office returns a packet, keep its stated reason beside the original delivery record so the referral team can decide how to follow up.",
+    "nextQuestion": {
+      "question": "How do you show that a referral was sent but has not been accepted?",
+      "answer": "Keep dispatch and receiving-office acknowledgment as separate statuses. Link the dispatch evidence and assign the next check to the office or team named in the workflow."
+    }
   },
   "patient-scheduling": {
     "title": "Test one appointment type from request to confirmation",
@@ -25,7 +30,12 @@
     ],
     "review": "Compare the disposition with the scheduling system and the patient-facing confirmation, where one was sent. Keep a tentative slot distinct from a confirmed appointment. Check that unresolved exceptions show who can act on them and what message, if any, has been approved for the patient.",
     "question": "Who decides whether a request can go into a restricted slot?",
-    "answer": "The practice’s scheduling owner approves exceptions to its calendar rules. Present the request and the available options through the agreed route, then record the owner’s decision."
+    "answer": "The practice’s scheduling owner approves exceptions to its calendar rules. Present the request and the available options through the agreed route, then record the owner’s decision.",
+    "nextReview": "When a requested visit needs a different appointment type, record the patient’s request and the available options under the clinic’s scheduling rules. Keep the time tentative until the authorized owner confirms the change. Write the approval and any revised instructions back to the approved scheduling system.",
+    "nextQuestion": {
+      "question": "How do you show a proposed appointment separately from a confirmed visit?",
+      "answer": "Use the status your clinic assigns to holds and confirmed appointments. Record the latest contact and next check for any appointment still awaiting a response."
+    }
   },
   "care-gap-outreach": {
     "title": "Start with an approved outreach list",
@@ -39,7 +49,12 @@
     ],
     "review": "Match a sample of outreach records to the list and the approved disposition labels. Show when someone was reached and when the record still needs another action. Keep questions about whether screening or follow-up is appropriate with the care team so the outreach log reflects only administrative progress.",
     "question": "What if a patient says they completed the visit elsewhere?",
-    "answer": "Record the patient’s statement using the practice’s approved process and route it for verification. The care team decides whether to update the underlying outreach status."
+    "answer": "Record the patient’s statement using the practice’s approved process and route it for verification. The care team decides whether to update the underlying outreach status.",
+    "nextReview": "When a patient on an approved outreach list reports that a service was completed elsewhere, record the response in the approved system and send the assigned reviewer the pending verification. Keep the original list status separate from the patient’s response until the team updates the source record.",
+    "nextQuestion": {
+      "question": "Can a response close an outreach task while the source item stays open?",
+      "answer": "Yes. Record the contact disposition separately and route the underlying item to the assigned reviewer for any change to the official record."
+    }
   },
   "records-coordination": {
     "title": "Define a request from intake through delivery confirmation",
@@ -53,7 +68,12 @@
     ],
     "review": "Review the request and packet together. Verify that the date range and requested sources match, then flag any missing item or incompatible file for the records owner. Keep a sent packet distinct from one that has been acknowledged on the receiving side.",
     "question": "Who reviews an authorization that is unclear or incomplete?",
-    "answer": "Send the request to the designated records or privacy owner using the practice’s process. Record what is pending and wait for the approved disposition before moving the request forward."
+    "answer": "Send the request to the designated records or privacy owner using the practice’s process. Record what is pending and wait for the approved disposition before moving the request forward.",
+    "nextReview": "During a records handoff, check that the requested date range and document types match the request owner’s instructions. A partial delivery can be logged with what arrived, what remains outstanding, and when the next check is due. Keep the recipient and approved storage reference with the delivery record.",
+    "nextQuestion": {
+      "question": "What if a records response contains only part of the requested period?",
+      "answer": "Record the received range and flag the gap with its source. Ask the assigned owner how to follow up before marking the overall request complete."
+    }
   },
   "patient-communication": {
     "title": "Agree how a message moves to the right team",
@@ -67,7 +87,12 @@
     ],
     "review": "Review a resolved office question and a forwarded patient message. Check that the record preserves the patient’s wording where useful, shows the route and time, and identifies who owns the response. Use the practice’s rules to review open messages at the shift handoff.",
     "question": "What if a message includes a question for a clinician?",
-    "answer": "Follow the practice’s routing procedure and preserve the relevant message context in the approved system. The receiving clinical team determines the response."
+    "answer": "Follow the practice’s routing procedure and preserve the relevant message context in the approved system. The receiving clinical team determines the response.",
+    "nextReview": "For a message that combines a scheduling question and a clinical question, record each action separately. Prepare the administrative response under the approved script and route clinical content to the designated care team. Keep both linked to the original message so the next shift can see who owns each follow-up.",
+    "nextQuestion": {
+      "question": "How does the team record a message routed for clinical review?",
+      "answer": "Use the approved routing status, assigned team, and sent time. Keep any scripted administrative reply distinct from the clinical response."
+    }
   },
   "care-team-administration": {
     "title": "Pick a queue and make its ownership visible",
@@ -81,7 +106,12 @@
     ],
     "review": "Walk through one completed item and an item still waiting for a decision. The record should make it clear where the work began, what was done, and who can move it forward. Check that the shift summary does not imply ownership of decisions reserved for the practice.",
     "question": "What belongs in the shift handoff?",
-    "answer": "List the outstanding tasks, their last verified status, and the owner of each next action. Include the source reference so the next coordinator can locate the current record."
+    "answer": "List the outstanding tasks, their last verified status, and the owner of each next action. Include the source reference so the next coordinator can locate the current record.",
+    "nextReview": "An administrative queue may include a file request, an appointment issue, and a team approval due on the same day. Group them by the next action and reviewer, then attach the approved source for each. Flag any dependency that could leave a task waiting after the shift handoff.",
+    "nextQuestion": {
+      "question": "Can one queue show tasks belonging to several teams?",
+      "answer": "Yes. Give each item an assigned owner and status and keep the governing source visible. The workflow owner decides which items should move to another team."
+    }
   },
   "telehealth-visit-coordination": {
     "title": "Rehearse the steps before a virtual visit",
@@ -95,7 +125,12 @@
     ],
     "review": "Compare the appointment record with the confirmation and identify any steps the patient still needs to complete. Record the technical issue in the approved system and show the next owner when the coordinator cannot resolve it. Use the practice’s rules to handle any scheduling exception.",
     "question": "What if someone cannot access the visit platform?",
-    "answer": "Record the reported access issue and follow the practice’s approved support route. The practice decides whether another visit arrangement is available."
+    "answer": "Record the reported access issue and follow the practice’s approved support route. The practice decides whether another visit arrangement is available.",
+    "nextReview": "If a participant reports that their visit link does not open, check the appointment reference and approved access instructions. Record whether the team sent a replacement link or routed the issue for another action. Keep the visit status separate from the technical check so the care team can review the outcome.",
+    "nextQuestion": {
+      "question": "How do you record an unresolved access issue?",
+      "answer": "Log the appointment reference, the administrative steps already taken, and the assigned reviewer. Follow the clinic’s instructions for any rescheduling or alternate channel."
+    }
   },
   "hospital-discharge-follow-up-service": {
     "title": "Make the first outreach and its disposition easy to review",
@@ -109,7 +144,12 @@
     ],
     "review": "Compare the log with the approved follow-up list and identify which records need another administrative action. Distinguish a successfully reached patient from a completed referral or booking. Record any care-team escalation as a handoff, including when it was sent and who owns the response.",
     "question": "Can a coordinator change the follow-up plan based on the call?",
-    "answer": "The care team owns follow-up plan decisions. The coordinator records the information received and uses the practice’s approved handoff procedure."
+    "answer": "The care team owns follow-up plan decisions. The coordinator records the information received and uses the practice’s approved handoff procedure.",
+    "nextReview": "Before handing the outreach queue to the next shift, show the last approved contact attempt, the response received, and the next action assigned by the discharge team. If a message includes a clinical concern, route it using the organization’s protocol and keep the administrative contact record distinct from the clinician’s assessment.",
+    "nextQuestion": {
+      "question": "What if the contact attempt reaches no one?",
+      "answer": "Record the approved disposition and time. Follow the organization’s instructions for another attempt or escalation and keep the next owner visible."
+    }
   },
   "hyperlinked-medical-chart-preparation": {
     "title": "Build an index a reviewer can trace back to the source",
@@ -123,7 +163,12 @@
     ],
     "review": "Ask a reviewer to open a few index links and match their titles and dates to the source files. Check that missing or restricted items are clearly identified and that the index does not imply a document was verified when it was unavailable. Leave disclosure decisions with the designated owner.",
     "question": "How should an illegible source page appear in the index?",
-    "answer": "Keep its place and source reference visible, mark it for review, and record the next action. The records owner decides whether a clearer copy is needed."
+    "answer": "Keep its place and source reference visible, mark it for review, and record the next action. The records owner decides whether a clearer copy is needed.",
+    "nextReview": "When compiling a chart index, open a sample of links under approved access and confirm they point to the intended record and date. Flag files stored elsewhere or links a reviewer cannot open. Keep the search and link references in the approved workspace so a reviewer can reproduce the check.",
+    "nextQuestion": {
+      "question": "Can the index flag records that are known but unavailable?",
+      "answer": "Yes. Add the approved reference and record the access or receipt issue. Give the unresolved request to the assigned records owner."
+    }
   },
   "clinical-audit-coordination": {
     "title": "Create a review tracker around one audit window",
@@ -137,7 +182,12 @@
     ],
     "review": "Compare the intake tracker with the audit owner’s request list. Confirm the record versions and date ranges are traceable, and show where a department has not responded. Keep audit findings and decisions separate from administrative collection and meeting coordination.",
     "question": "Who decides whether the audit material is sufficient?",
-    "answer": "The audit owner or assigned reviewer makes the determination. The tracker can show missing items and document versions to support that review."
+    "answer": "The audit owner or assigned reviewer makes the determination. The tracker can show missing items and document versions to support that review.",
+    "nextReview": "When an audit reviewer receives new documentation after the first pass, attach it to the existing observation and preserve the review date of the original finding. Keep receipt status and the reviewer’s decision separate. The next reviewer can tell which items changed and which still require interpretation.",
+    "nextQuestion": {
+      "question": "How do you document changes to an audit’s review criteria?",
+      "answer": "Record the approved criteria version and identify the affected rows. Keep earlier observations linked to their original review criteria."
+    }
   },
   "patient-insurance-verification": {
     "title": "Document a payer response without extending its meaning",
@@ -151,7 +201,12 @@
     ],
     "review": "A reviewer should be able to trace each recorded statement to what the payer communicated. Flag mismatches between the verification record and the scheduled visit instead of treating the response as a coverage determination. Keep any patient-facing statement within the practice’s approved language.",
     "question": "What if the payer cannot confirm a required field?",
-    "answer": "Leave the field unresolved and record the reference and question in the approved system. The practice owner decides what follow-up is appropriate."
+    "answer": "Leave the field unresolved and record the reference and question in the approved system. The practice owner decides what follow-up is appropriate.",
+    "nextReview": "If a payer response differs from a prior response, record each dated result and identify the field or service the difference affects. Provide those references to the office reviewer and leave the question open until the assigned owner confirms what can be communicated.",
+    "nextQuestion": {
+      "question": "How are verbal and portal responses kept distinct?",
+      "answer": "Record the source channel and date for each response. Route conflicting information to the authorized office reviewer and preserve their disposition."
+    }
   },
   "patient-transportation-scheduling-service": {
     "title": "Keep the appointment and ride records aligned",
@@ -165,7 +220,12 @@
     ],
     "review": "Compare the transport confirmation with the current appointment record. Check that a proposed ride is distinguishable from a confirmed one and that any timing change reached the person responsible for follow-up. Send questions outside the approved transport procedure to the practice owner.",
     "question": "What if a ride has been requested but the provider has not confirmed it?",
-    "answer": "Keep the ride status pending and record the next check with the provider. The practice owner decides how to handle the scheduling impact."
+    "answer": "Keep the ride status pending and record the next check with the provider. The practice owner decides how to handle the scheduling impact.",
+    "nextReview": "When a visit moves to a new time, check whether the approved transportation request still matches it. Keep the clinic’s confirmed change and the ride provider’s response in separate fields. Record which participant was notified and leave any unconfirmed transport arrangement with the designated scheduling owner.",
+    "nextQuestion": {
+      "question": "What if an appointment changes but the ride is still unconfirmed?",
+      "answer": "Record the updated visit and pending ride status separately. Route the remaining scheduling question through the clinic’s approved process."
+    }
   },
   "outsourced-patient-demographic-data-cleanup-services": {
     "title": "Record proposed corrections before a reviewer applies them",
@@ -179,7 +239,12 @@
     ],
     "review": "Sample corrections for source traceability and check that conflicting records remain visible in the change log. Confirm that an unresolved match has not been treated as a verified identity. The records owner decides whether a record should change or whether an identity discrepancy needs more review.",
     "question": "Can a duplicate candidate be merged during cleanup?",
-    "answer": "The designated records owner approves and carries out any merge through the practice’s process. Keep the proposed match and supporting evidence available for that review."
+    "answer": "The designated records owner approves and carries out any merge through the practice’s process. Keep the proposed match and supporting evidence available for that review.",
+    "nextReview": "During a sample review, compare each proposed correction with its approved source and identify where the source does not support a change. Keep competing values visible for the authorized reviewer. After review, record the approved outcome and preserve the source reference in the restricted worklist.",
+    "nextQuestion": {
+      "question": "What if two sources show different demographic values?",
+      "answer": "Record the two sources and dates within the approved workspace. Leave the change pending until the designated data owner confirms which value should be used."
+    }
   },
   "multichannel-appointment-booking": {
     "title": "Reconcile requests that arrive through more than one channel",
@@ -193,7 +258,12 @@
     ],
     "review": "Check for duplicate requests, appointments waiting for confirmation, and messages routed to another team. Keep a single current booking status and preserve the original source references. Review examples where the next action is assigned to a person rather than left in a shared inbox.",
     "question": "What if two channels contain conflicting appointment details?",
-    "answer": "Keep both source references and route the conflict to the scheduling owner. Confirm the final disposition before sending a patient-facing update under the practice’s procedure."
+    "answer": "Keep both source references and route the conflict to the scheduling owner. Confirm the final disposition before sending a patient-facing update under the practice’s procedure.",
+    "nextReview": "When the same request comes in by phone and online, check the approved identifier and relevant appointment details before linking the two requests. Record where a confirmation was already sent and which channel should carry the next follow-up. Route uncertain matches under the clinic’s workflow.",
+    "nextQuestion": {
+      "question": "How do you track a request already addressed through another channel?",
+      "answer": "Link both entries to the confirmed scheduling record. Record the channel that issued the confirmation and close only the duplicate work the clinic authorizes."
+    }
   },
   "healthcare-provider-credentialing-service": {
     "title": "Track one application and its outstanding evidence",
@@ -207,7 +277,12 @@
     ],
     "review": "Compare the tracker to the approved checklist and any payer or enrollment response. Keep collected documents separate from submitted items and approvals. Flag dates or requirements that need confirmation so a reviewer can act without guessing from an incomplete application record.",
     "question": "Who determines whether the provider has been credentialed?",
-    "answer": "The credentialing owner confirms the decision using the approved source. The coordinator tracks submissions, evidence requests, and follow-up status."
+    "answer": "The credentialing owner confirms the decision using the approved source. The coordinator tracks submissions, evidence requests, and follow-up status.",
+    "nextReview": "For an application with multiple outstanding items, track each requested document by issuing source and submission status. If the receiving organization replies to only part of the application, keep the other items open with their own review dates. Give the practice owner the latest acknowledgment and unresolved questions.",
+    "nextQuestion": {
+      "question": "How are expiring documents handled in a credentialing tracker?",
+      "answer": "Record the date from the approved source and flag the item for the practice owner. Capture any approved renewal or replacement instruction beside the application."
+    }
   },
   "personalized-care-plan-development": {
     "title": "Track version and ownership for clinician-assigned actions",
@@ -221,7 +296,12 @@
     ],
     "review": "Compare each administrative record with the active version and confirm which actions still need scheduling or acknowledgment. Keep earlier versions identifiable as background. Record conflicting instructions for the clinician responsible for the plan rather than editing the plan based on a coordination note.",
     "question": "Who decides what changes to a care plan are appropriate?",
-    "answer": "That decision stays with the treating team. The coordinator tracks assigned actions and records any request for clarification or review."
+    "answer": "That decision stays with the treating team. The coordinator tracks assigned actions and records any request for clarification or review.",
+    "nextReview": "A clinician may issue a revised plan with some actions carried forward and others reassigned. Record the approved version, the clinician who issued it, and administrative tasks with their current owners. Keep questions about the plan’s content with the care team while making follow-up status easy to find.",
+    "nextQuestion": {
+      "question": "Who confirms whether a plan action can be changed?",
+      "answer": "The assigned clinician or authorized care team makes that decision. Support records the approved instruction and updates the administrative tracking fields."
+    }
   },
   "monthly-ccm-patient-check-ins": {
     "title": "Document the approved check-in and its follow-up",
@@ -235,7 +315,12 @@
     ],
     "review": "Review a completed administrative contact and one that remains open. Check that the record distinguishes what the patient reported from what staff confirmed. Note where the next action is unclear and identify the person who can close the administrative item.",
     "question": "What if a check-in raises a care question?",
-    "answer": "Record the patient’s question at the level your practice permits and follow its approved clinical routing procedure. Licensed staff determine the response."
+    "answer": "Record the patient’s question at the level your practice permits and follow its approved clinical routing procedure. Licensed staff determine the response.",
+    "nextReview": "At the end of an approved check-in period, organize which contacts were attempted, which responses were documented, and which messages need an assigned clinical reviewer. Preserve timestamps and contact dispositions in the approved system. Keep clinical guidance and program determinations with the responsible team.",
+    "nextQuestion": {
+      "question": "What if a patient raises a question outside the check-in script?",
+      "answer": "Record the question as permitted and follow the organization’s routing instructions. Keep the follow-up open with the assigned care-team reviewer."
+    }
   },
   "virtual-assistant-for-prior-authorization-status-follow-up": {
     "title": "Track the payer status and the next authorized action",
@@ -249,7 +334,12 @@
     ],
     "review": "Trace a status entry to its payer reference and confirm the scheduled next check. Keep pending, resolved, and needs-review records distinguishable. If the payer asks for more documentation, route the request to the designated owner with the original message and record who will follow up.",
     "question": "Can a status update be treated as approval to proceed?",
-    "answer": "Ask the designated practice owner to interpret the payer response. The status register records what was received and flags any question about next steps."
+    "answer": "Ask the designated practice owner to interpret the payer response. The status register records what was received and flags any question about next steps.",
+    "nextReview": "In a status review, keep submission, payer acknowledgment, and payer disposition in separate fields. If the payer indicates that another document is needed, record the source and route the request to the assigned reviewer. Distinguish the outstanding request from what has already been received.",
+    "nextQuestion": {
+      "question": "Can a payer request for information be recorded before any determination?",
+      "answer": "Yes. Record the requested item, source, and next check. Keep the formal status as shown by the payer and assign the follow-up to the approved owner."
+    }
   },
   "insurance-disability-claim-summaries": {
     "title": "Define the record set and review purpose",
@@ -263,7 +353,12 @@
     ],
     "review": "Check a sample entry against the record it summarizes. Distinguish the date an event occurred from the date a document was issued. Keep unclear statements as review points and route interpretations about an application, an outcome, or a clinical conclusion to the authorized reviewer.",
     "question": "How should a conflicting date be shown?",
-    "answer": "List both sourced dates and explain which documents contain them. Leave the discrepancy open for the designated reviewer rather than choosing a date from unsupported context."
+    "answer": "List both sourced dates and explain which documents contain them. Leave the discrepancy open for the designated reviewer rather than choosing a date from unsupported context.",
+    "nextReview": "When organizing a claim packet, distinguish the dates on source records from the dates those records were received. Prepare a chronology with links to the approved file and flag gaps or conflicting events. Keep interpretation and eligibility determinations with the qualified reviewer.",
+    "nextQuestion": {
+      "question": "How are gaps in a claim chronology documented?",
+      "answer": "Identify the period or event that lacks an approved source, and keep the question visible for the assigned reviewer. Use dated references for the material that is available."
+    }
   },
   "data-deduplication-services": {
     "title": "Review duplicate candidates before making record changes",
@@ -277,7 +372,12 @@
     ],
     "review": "Make sure a reviewer can find the original candidate records and reproduce the match. Record any disagreement about identity or source quality. Keep the disposition of a reviewed pair separate from confirmation that a change was applied in the system.",
     "question": "What if the records look similar but contain different identifying information?",
-    "answer": "Mark the pair for review and preserve the conflicting evidence. The designated owner decides whether to confirm the match, decline it, or request another check."
+    "answer": "Mark the pair for review and preserve the conflicting evidence. The designated owner decides whether to confirm the match, decline it, or request another check.",
+    "nextReview": "In a sample batch, two entries may share a name while differing on an identifier the organization uses for review. Keep both records visible and capture the facts supporting a possible match. Route the row to the authorized data owner and record the outcome before any merge is applied.",
+    "nextQuestion": {
+      "question": "Can a suspected duplicate remain in the queue after review?",
+      "answer": "Yes. Record the owner’s disposition and any additional evidence needed. Keep the candidate status separate from an approved merge."
+    }
   },
   "data-enrichment-services": {
     "title": "Fill approved fields only when the source supports a proposal",
@@ -291,7 +391,12 @@
     ],
     "review": "Check that every proposed value can be traced to an approved source and that the original value is visible when required by the review process. Leave an open status when the evidence does not support an update, with a specific question for the owner.",
     "question": "Can a value be supplied from an informal note?",
-    "answer": "Use only the source rules agreed by the records owner. If the note cannot support an update, flag the gap and ask the owner what evidence is needed."
+    "answer": "Use only the source rules agreed by the records owner. If the note cannot support an update, flag the gap and ask the owner what evidence is needed.",
+    "nextReview": "For a group of records with missing fields, confirm which attributes can be proposed from the approved source. Keep the proposed value, source reference, and date together. Where the source is uncertain, leave the field pending and identify who will decide whether another source is allowed.",
+    "nextQuestion": {
+      "question": "Can different fields in one record have separate sources?",
+      "answer": "Yes. Record the lineage for each proposed value and apply the organization’s review rules. Keep unsupported fields visible in the exception queue."
+    }
   },
   "medical-narrative-summary": {
     "title": "Prepare a dated chronology the reviewer can corroborate",
@@ -305,7 +410,12 @@
     ],
     "review": "Pick a few entries and verify that the wording is supported by the linked record. Review the distinction between a reported statement and a documented observation. Route questions about medical or legal interpretation to the authorized reviewer while preserving the original evidence.",
     "question": "How are records handled when sources describe an event differently?",
-    "answer": "Present the relevant sourced versions by date and identify the difference for review. The designated reviewer determines how to address it."
+    "answer": "Present the relevant sourced versions by date and identify the difference for review. The designated reviewer determines how to address it.",
+    "nextReview": "During chronology review, distinguish the date of a documented event from the date the note was entered. Attach the approved source and flag conflicting dates for the qualified reviewer. A later correction can be added with its source and date while the original chronology remains traceable.",
+    "nextQuestion": {
+      "question": "How do you handle a record with no clear event date?",
+      "answer": "Record the date information the source provides and flag what is missing. Leave a qualified reviewer to decide how the entry should be used."
+    }
   },
   "outsourced-behavioral-health-intake-scheduling-services": {
     "title": "Make intake routing clear when a request needs review",
@@ -319,7 +429,12 @@
     ],
     "review": "Review a request that met the practice’s scheduling rules and one that needed further review. The record should show what the practice confirmed, what is still pending, and who received the handoff. Keep sensitive intake details in the record system the practice designates.",
     "question": "Who determines whether a request needs a different care pathway?",
-    "answer": "The practice’s designated clinical team makes that decision. The coordinator records the scheduling status and forwards the request under the approved procedure."
+    "answer": "The practice’s designated clinical team makes that decision. The coordinator records the scheduling status and forwards the request under the approved procedure.",
+    "nextReview": "For an intake request with incomplete administrative information, record the missing fields and apply the practice’s approved scheduling workflow. If a message contains content the assistant is instructed to escalate, send it through the designated route and track the administrative handoff.",
+    "nextQuestion": {
+      "question": "Who decides whether a request needs a clinical response?",
+      "answer": "The designated clinical team retains that decision. The assistant follows the intake script, records the routing status, and leaves any assessment with that team."
+    }
   },
   "healthcare-claims-follow-up": {
     "title": "Build a status register around an approved claim queue",
@@ -333,7 +448,12 @@
     ],
     "review": "Verify the latest status against the source and show whether additional action is pending with the payer or your practice. Preserve payer wording where it matters to review and separate the message from a decision about resubmission. Assign each unresolved item to a named owner.",
     "question": "Who decides what to do with a denial?",
-    "answer": "The authorized billing owner interprets the response and determines next steps. The follow-up register gives them the reference, reported reason, and outstanding items."
+    "answer": "The authorized billing owner interprets the response and determines next steps. The follow-up register gives them the reference, reported reason, and outstanding items.",
+    "nextReview": "If several updates arrive for one claim, keep the payer reference and date with each event. Separate a submission receipt from a later review status or request for documentation. Assign unresolved steps to the billing owner who can confirm the approved action.",
+    "nextQuestion": {
+      "question": "Can part of a claim be tracked separately while the rest is pending?",
+      "answer": "Use line-level entries when the approved workflow supports them. Preserve the overall claim reference and record which items still need billing review."
+    }
   },
   "emergency-department-follow-up-service": {
     "title": "Organize the outreach list and clinical routing in advance",
@@ -347,7 +467,12 @@
     ],
     "review": "Match the records to the approved list and check that each open item has a responsible owner. Distinguish contact success from appointment confirmation. Keep clinically directed follow-up separate from scheduling notes and record when an item was passed to the receiving team.",
     "question": "What if a patient describes a new concern during outreach?",
-    "answer": "Follow the practice’s escalation procedure and send the relevant context to its clinical team. The coordinator records the handoff; the clinical team decides the response."
+    "answer": "Follow the practice’s escalation procedure and send the relevant context to its clinical team. The coordinator records the handoff; the clinical team decides the response.",
+    "nextReview": "For an approved outreach list, keep contact attempts and administrative actions in distinct fields. If a patient’s reply requires routing under the care team’s instructions, record the routing time and receiver. The next shift should be able to distinguish documented contact from a pending clinical action.",
+    "nextQuestion": {
+      "question": "What should the next shift see on an unresolved follow-up?",
+      "answer": "Show the latest documented contact, the action already routed, and the named owner. Leave clinical assessments with the designated care team."
+    }
   },
   "scheduling-performance-reporting": {
     "title": "Set reporting definitions before comparing calendar activity",
@@ -361,7 +486,12 @@
     ],
     "review": "Check a sample of underlying records for each status used in the report. Show which figures are affected by missing or conflicting entries. Keep any interpretation about staffing or calendar policy with the scheduling owner and document approved corrections before comparing reporting periods.",
     "question": "How should a late appointment update appear in the report?",
-    "answer": "Use the approved cutoff rule and log the change with its source. The reporting owner decides whether it belongs in a revision or the next reporting period."
+    "answer": "Use the approved cutoff rule and log the change with its source. The reporting owner decides whether it belongs in a revision or the next reporting period.",
+    "nextReview": "Before comparing two schedules, verify that appointment status definitions and reporting windows match. Keep excluded records and source refresh times visible where they affect the comparison. Record changes to definitions so a reviewer can reproduce both periods independently.",
+    "nextQuestion": {
+      "question": "How are late status changes reflected in the report?",
+      "answer": "Record the source date and the applicable reporting window. Ask the reporting owner whether to update the prior report or note the change in the next one."
+    }
   },
   "outsourced-patient-inbound-call-handling-services": {
     "title": "Document overflow call ownership before launch",
@@ -375,7 +505,12 @@
     ],
     "review": "Check the handoff log at shift change. A message left for a team should be distinguishable from a transfer that was accepted. Compare call records with recorded scheduling outcomes and list any items the practice still needs to assign.",
     "question": "What if the receiving team does not answer an overflow transfer?",
-    "answer": "Use the practice’s fallback route. Record the delivery or callback status and the person responsible for the next action."
+    "answer": "Use the practice’s fallback route. Record the delivery or callback status and the person responsible for the next action.",
+    "nextReview": "When a call leads to both an administrative task and a message for a care team, assign the actions separately in the approved system. Note the callback instructions and which team owns the pending response. Use the organization’s script and agreed routing process for information that falls outside the administrative role.",
+    "nextQuestion": {
+      "question": "Can a call be logged before the receiving team replies?",
+      "answer": "Yes. Keep the call disposition and the receiving team’s response status separate. Record the next check in the approved system."
+    }
   },
   "medical-record-scanning-and-digitization": {
     "title": "Match the scan batch to its source inventory",
@@ -389,7 +524,12 @@
     ],
     "review": "Compare selected scans with the paper sequence and the index. Verify that pages are legible, correctly associated, and marked for review when quality is uncertain. Leave decisions about source disposal, disclosure, or record changes to the authorized records owner.",
     "question": "How is a page handled when it cannot be scanned clearly?",
-    "answer": "Record the batch and page reference, flag the exception, and route it for review. The records owner decides whether to rescan or obtain another copy."
+    "answer": "Record the batch and page reference, flag the exception, and route it for review. The records owner decides whether to rescan or obtain another copy.",
+    "nextReview": "During spot checks, match a scan’s page order, file identifier, and approved index entry to the source batch. Flag missing or unclear pages without marking the full record verified. Keep the remediation decision and latest check date with any item that needs another pass.",
+    "nextQuestion": {
+      "question": "How do you document a rescanned page?",
+      "answer": "Identify the affected source record and mark the new scan with its review status. Record the reviewer’s approval before designating the replacement version as current."
+    }
   },
   "outsourced-care-handoff-coordination-administrative-services": {
     "title": "Track sender and receiver actions during the same handoff",
@@ -403,7 +543,12 @@
     ],
     "review": "Check that the record distinguishes packet sent, received, and reviewed. A transfer may have been accepted even when one administrative item remains open, so record that dependency clearly. Escalate unclear care instructions under the practice’s approved procedure.",
     "question": "What if the receiving team has acknowledged the handoff but needs another document?",
-    "answer": "Keep both statuses visible. Record the acknowledgment, the requested document, and the person responsible for obtaining it."
+    "answer": "Keep both statuses visible. Record the acknowledgment, the requested document, and the person responsible for obtaining it.",
+    "nextReview": "When a sender completes their part of a handoff, record which materials went out and whether the receiving team acknowledged them. Keep any open question with its assigned owner. If the receiving team requests an additional item, link that request to the original handoff without changing its earlier delivery details.",
+    "nextQuestion": {
+      "question": "Can a handoff show more than one open action?",
+      "answer": "Yes. Link each action to the handoff reference and give it its own owner, status, and next check."
+    }
   },
   "virtual-assistant-administrative-support": {
     "title": "Define a bounded queue before delegating work",
@@ -417,7 +562,12 @@
     ],
     "review": "Review a few closed tasks and outstanding items with the practice supervisor. The activity view should let the supervisor find the source, confirm the reported status, and identify the next action. Route access requests and out-of-scope decisions to the team that owns them.",
     "question": "Can the assistant pick up another queue later?",
-    "answer": "The practice owner can approve a new queue after defining its permissions, instructions, and escalation rules. Record the change before delegating new work."
+    "answer": "The practice owner can approve a new queue after defining its permissions, instructions, and escalation rules. Record the change before delegating new work.",
+    "nextReview": "Select one recurring administrative queue for the first review and make the inputs, approvals, and completion evidence explicit. Keep a dated list of exceptions and the last source check. A teammate should be able to distinguish work ready to proceed from work that needs guidance.",
+    "nextQuestion": {
+      "question": "How should a new request outside the agreed scope be recorded?",
+      "answer": "Log the request and route it to the workflow owner. Record any approved change to responsibilities before adding it to the routine queue."
+    }
   },
   "after-hours-patient-scheduling": {
     "title": "Set the rules for late requests and next-shift handoff",
@@ -431,7 +581,12 @@
     ],
     "review": "Check booking records against the allowed slots and confirm the schedule handoff flags open requests. Make it easy for the morning team to distinguish a confirmed appointment from a callback or a question requiring review. Record any escalation under the practice’s approved procedure.",
     "question": "What if the appointment cannot be booked after hours?",
-    "answer": "Log the request and send it to the designated next-shift owner with the relevant context. Use only the confirmation or callback wording the practice has approved."
+    "answer": "Log the request and send it to the designated next-shift owner with the relevant context. Use only the confirmation or callback wording the practice has approved.",
+    "nextReview": "When a scheduling request arrives after the normal office window, record the request time and the approved action the team took. Keep a proposed appointment distinct from a confirmation. If an item must wait for the next shift, leave the assigned owner and context in the approved handoff.",
+    "nextQuestion": {
+      "question": "What happens when an after-hours scheduling request needs daytime approval?",
+      "answer": "Record the pending decision and notify the designated next-shift owner using the agreed process. Keep the appointment status provisional until it is confirmed."
+    }
   },
   "medical-record-retrieval-for-law-firms": {
     "title": "Track the approved request from source search to receipt",
@@ -445,6 +600,11 @@
     ],
     "review": "Match received documents against the approved request list and flag any missing time period or source. Keep custody and delivery entries traceable in the restricted system. Route changes in scope and questions about disclosure to the authorized owner for review.",
     "question": "What if the custodian can provide only part of the requested record?",
-    "answer": "Log what was received and which portion remains outstanding. Ask the designated reviewer whether to follow up, revise the approved request, or close it as partial."
+    "answer": "Log what was received and which portion remains outstanding. Ask the designated reviewer whether to follow up, revise the approved request, or close it as partial.",
+    "nextReview": "When a records response includes more or less material than the approved request, record the received range and check it against the request reference. Keep unexpected material in the approved workspace and alert the assigned reviewer. The authorized owner determines the next contact and how the records are used.",
+    "nextQuestion": {
+      "question": "How do you track which sources have answered a records request?",
+      "answer": "Give each approved source its own status, date, and response reference. Keep partial or unresolved responses visible until the request owner reviews them."
+    }
   }
 }
