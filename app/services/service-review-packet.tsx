@@ -8,6 +8,7 @@ type CareReview = {
   question: string;
   answer: string;
   nextReview: string;
+  closeout: string;
   nextQuestion: { question: string; answer: string };
 };
 
@@ -36,6 +37,7 @@ export function ServiceReviewPacket({ slug, className }: { slug: string; classNa
             <h3>How to review the handoff</h3>
             <p>{review.review}</p>
             <p data-care-next-review="">{review.nextReview}</p>
+            <p data-redo-review="">{review.closeout}</p>
           </div>
         </div>
       </div>
