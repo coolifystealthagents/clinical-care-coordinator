@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/intensive-care-coordination.before.md",
+  "before_sha256": "36f95dff936cc2f128a9cb06536f713098984509c985fbeb595d9f44e9769599",
+  "audit_path": "publishing/humanizer/intensive-care-coordination.audit.md",
+  "final_sha256": "028e94e0cf559c6b406dc5264261dc219e59ade110d92083bc9d25624447517e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Intensive Care Coordination",
+    "What is Intensive Care Coordination?",
+    "Key Roles and Responsibilities",
+    "Benefits to Patients and Providers",
+    "Challenges in Implementation",
+    "Best Practices and Strategies",
+    "Future Trends in Intensive Care Coordination",
+    "Common questions",
+    "What is the difference between care coordination and intensive care coordination?",
+    "Who can be an intensive care coordinator?",
+    "Is intensive care coordination the same as care management?",
+    "How do teams measure whether coordination works?",
+    "Can a coordinator give medical advice?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1128,
+    "sentences": 128,
+    "average_sentence_words": 8.81,
+    "estimated_grade": 3.75,
+    "long_sentences": 0
+  }
+}
