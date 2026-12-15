@@ -29,6 +29,7 @@ export type EditorialFields = {
   conclusion?: string;
   relatedService?: string;
   relatedArticles?: RelatedArticle[];
+  sources?: { label: string; url: string }[];
   sourceContext?: string;
   archiveCanonical?: string;
 };

@@ -30,7 +30,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     kind="Blog" slug={post.slug} title={post.title} description={post.description} category={post.category}
     publishedAt={post.publishedAt} indexable={post.indexable === true} thumbnail={post.thumbnail}
     keyTakeaway={post.keyTakeaway} sections={post.sections} faq={post.faq} conclusion={post.conclusion}
-    sources={[post.source]} sourceContext={post.sourceContext} relatedService={post.relatedService || post.internalService}
+    sources={post.sources && post.sources.length > 0 ? post.sources : [post.source]} sourceContext={post.sourceContext} relatedService={post.relatedService || post.internalService}
     relatedArticles={post.relatedArticles} archiveCanonical={post.archiveCanonical}
   />;
 }

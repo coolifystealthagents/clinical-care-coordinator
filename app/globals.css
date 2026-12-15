@@ -193,3 +193,36 @@
   .editorial-filter-block form[role=search]{grid-template-columns:1fr}.editorial-filter-block form[role=search] label{grid-column:1}.editorial-pagination{justify-content:flex-start}
 }
 @media(prefers-reduced-motion:reduce){.service-card-media img{transition:none}.service-preview-card:hover .service-card-media img,.service-preview-card:focus-visible .service-card-media img,.service-image-card:hover .service-card-media img,.service-image-card:focus-within .service-card-media img{transform:none}}
+
+/* 2026-12-15 owner article article-layout and banner adjustments */
+body{overflow-x:clip}
+.article-shell{grid-template-columns:minmax(0,1fr) minmax(240px,280px);gap:clamp(1.5rem,4vw,2.5rem);justify-content:center}
+.article-prose a:not(.button){color:var(--pine);text-decoration:underline;text-decoration-thickness:.1em}
+.article-prose .article-banner-shell{margin-top:clamp(2rem,4vw,3rem)}
+.article-rail{position:sticky;top:92px;align-self:start;display:grid;align-content:start;gap:1rem;height:calc(100dvh - 92px);max-height:calc(100dvh - 92px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.rail-card{padding:1rem 1.1rem}
+.rail-toc{gap:.05rem}
+.rail-toc a{min-height:34px;font-size:15px;line-height:1.45;padding:.1rem 0}
+.rail-cta .eyebrow{color:#f2c14e;margin-bottom:.55rem}
+.rail-cta p{font-size:.95rem;line-height:1.5}
+.rail-cta .button{width:100%;margin-top:.65rem;background:#f2c14e;color:#102d24;border-color:#f2c14e}
+.article-banner-shell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1rem,3vw,2rem);align-items:center}
+.article-banner-copy p{margin-bottom:.5rem}
+.article-banner-copy p:last-child{margin-bottom:0}
+.article-banner-title{font-size:clamp(1.35rem,2.2vw,1.85rem);line-height:1.15;color:#fff}
+.article-cta .eyebrow{color:#f2c14e;margin-bottom:.55rem}
+.article-cta .owner-sheet-banner-button{min-width:max-content;background:#f2c14e;color:#102d24;border-color:#f2c14e}
+.article-faq details summary{color:var(--pine-dark)}
+@media(max-width:950px){
+  .article-shell{grid-template-columns:1fr}
+  .article-rail{position:static;order:-1;display:grid;align-content:start;height:auto;max-height:none;overflow:visible;margin-bottom:.5rem}
+  .article-rail .rail-toc{display:none}
+  .mobile-toc{display:grid}
+}
+@media(max-width:900px){
+  .mobile-toc[open]{max-height:none;overflow:visible}
+}
+@media(max-width:700px){
+  .article-banner-shell{grid-template-columns:1fr}
+  .article-cta .owner-sheet-banner-button{width:100%;min-width:0;text-align:center}
+}

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Fragment, type ReactNode } from 'react';
 import { site } from '@/lib/site';
 import type { ArticleSection, FAQ, RelatedArticle } from '@/lib/types';
 
@@ -32,6 +33,32 @@ function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
 
+function renderInline(text: string): ReactNode[] {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g);
+  return parts.map((part, index) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) return <a key={`link-${index}`} href={link[2]}>{link[1]}</a>;
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) return <strong key={`bold-${index}`}>{bold[1]}</strong>;
+    return part;
+  });
+}
+
+function ArticleBanner({ position }: { position: 'top' | 'middle' | 'bottom' }) {
+  return <section className="article-cta article-banner-shell owner-sheet-banner" data-article-banner={position} data-owner-banner="true" aria-label="Workflow consultation">
+    <div className="article-banner-copy">
+      <p className="eyebrow">Apply this to your workflow</p>
+      <p className="article-banner-title"><strong>Define a support role with visible boundaries.</strong></p>
+      <p>Bring one recurring administrative workflow. We will help map the permitted tasks, evidence, review owner, and escalation points.</p>
+    </div>
+    <Link className="button primary owner-sheet-banner-button" data-banner-cta="true" href="/contact-us">Book a free consultation</Link>
+  </section>;
+}
+
+function publishedLabel(date: string) {
+  return `Published ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`))}`;
+}
+
 export function EditorialArticle(props: EditorialArticleProps) {
   const segment = props.kind.toLowerCase();
   const canonicalPath = `/${segment}/${props.slug}`;
@@ -63,9 +90,8 @@ export function EditorialArticle(props: EditorialArticleProps) {
   const toc = [
     ...props.sections.map((section) => ({ id: headingId(section.heading), label: section.heading })),
     ...(props.methodology ? [{ id: 'methodology', label: 'Methodology' }] : []),
-    { id: 'common-questions', label: 'Common questions' },
-    { id: 'conclusion', label: 'Conclusion' },
-    { id: 'sources', label: 'Sources and context' },
+    { id: headingId('Common questions'), label: 'Common questions' },
+    { id: headingId('Conclusion'), label: 'Conclusion' },
   ];
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'Article', headline: props.title,
@@ -83,7 +109,7 @@ export function EditorialArticle(props: EditorialArticleProps) {
   };
   const faqSchema = {
     '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: props.faq.map((item) => ({
-      '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a },
+      '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a.replace(/\*\*([^*]+)\*\*/g, '$1') },
     })),
   };
 
@@ -98,29 +124,49 @@ export function EditorialArticle(props: EditorialArticleProps) {
           <p className="eyebrow">{props.category}</p>
           <h1>{props.title}</h1>
           <p className="article-deck">{props.description}</p>
-          <p className="meta">By {site.name} Editorial Team · <time dateTime={props.publishedAt}>{`Published ${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${props.publishedAt}T00:00:00Z`))}`}</time></p>
+          <p className="meta">By {site.name} Editorial Team · <time dateTime={props.publishedAt}>{publishedLabel(props.publishedAt)}</time></p>
         </div>
         {props.thumbnail && <figure className="topic-image"><img src={props.thumbnail} alt={`${props.title} topic illustration`} /></figure>}
       </div>
     </header>
     <section className="article-shell">
-      <article className="article-prose">
-        <div className="takeaway"><p className="eyebrow">Key takeaway</p><p>{props.keyTakeaway}</p></div>
+      <article className="article-prose" data-article-body="true">
+        {props.keyTakeaway && <div className="takeaway"><p className="eyebrow">Key takeaway</p><p>{renderInline(props.keyTakeaway)}</p></div>}
         <details className="mobile-toc"><summary>Table of contents</summary><nav aria-label="Table of contents">{toc.map((item) => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}</nav></details>
-        {props.sections.map((section) => <section id={headingId(section.heading)} key={section.heading}>
-          <h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-        </section>)}
-        {props.methodology && <section id="methodology"><h2>Methodology</h2><p>{props.methodology}</p></section>}
-        <section id="common-questions" className="article-faq"><h2>Common questions</h2>{props.faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
-        <section id="conclusion"><h2>Conclusion</h2><p>{props.conclusion}</p></section>
-        <section id="sources" className="source-panel"><h2>Sources and context</h2><p>{props.sourceContext}</p><ul>{props.sources.map((source) => <li key={source.url}><a href={source.url} rel="noopener noreferrer">{source.label}</a></li>)}</ul></section>
-        <section className="article-cta"><p className="eyebrow">Apply this to your workflow</p><h2>Define a support role with visible boundaries.</h2><p>Bring one recurring administrative workflow. We will help map the permitted tasks, evidence, review owner, and escalation points.</p><Link className="button primary" href="/contact-us">Book a free consultation</Link></section>
+        <ArticleBanner position="top" />
+        {props.sections.map((section, index) => <Fragment key={section.heading}>
+          <section className="article-section">
+            <h2 id={headingId(section.heading)}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph, paragraphIndex) => <p key={paragraphIndex}>{renderInline(paragraph)}</p>)}
+          </section>
+          {index === 2 && <ArticleBanner position="middle" />}
+        </Fragment>)}
+        {props.methodology && <section><h2 id="methodology">Methodology</h2><p>{renderInline(props.methodology)}</p></section>}
+        <section className="article-faq" aria-labelledby="common-questions">
+          <h2 id="common-questions">Common questions</h2>
+          {props.faq.map((item) => <details key={item.q} open><summary>{item.q}</summary><p>{renderInline(item.a)}</p></details>)}
+        </section>
+        {props.conclusion && <section className="article-conclusion" aria-labelledby="conclusion">
+          <h2 id="conclusion">Conclusion</h2>
+          <p>{renderInline(props.conclusion)}</p>
+        </section>}
+        {props.sources.length > 0 && <section className="source-panel" aria-labelledby="references-heading">
+          <h2 id="references-heading">References</h2>
+          {props.sourceContext && <p>{renderInline(props.sourceContext)}</p>}
+          <ul>{props.sources.map((source) => <li key={source.url}><a href={source.url} rel="noopener noreferrer">{source.label}</a></li>)}</ul>
+        </section>}
+        <ArticleBanner position="bottom" />
       </article>
-      <aside className="article-rail" aria-label="Article resources">
-        <nav className="rail-card" aria-label="On this page"><strong>On this page</strong>{toc.map((item) => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}</nav>
-        <div className="rail-card"><p className="eyebrow">Related service</p><Link href={props.relatedService || '/services'}>Explore the related support role</Link></div>
-        <div className="rail-card"><p className="eyebrow">Continue reading</p>{props.relatedArticles?.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}</div>
-        <div className="rail-card rail-cta"><p>Need a controlled first workflow?</p><Link className="button secondary" href="/contact-us">Talk with our team</Link></div>
+      <aside className="article-rail" aria-label="Article resources" data-article-sidebar="true">
+        <nav className="rail-card rail-toc" aria-label="On this page">
+          <strong>On this page</strong>
+          {toc.map((item) => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}
+        </nav>
+        <div className="rail-card rail-cta">
+          <p className="eyebrow">Need a controlled first workflow?</p>
+          <p>Bring one recurring handoff. We can map the steps, owner, and review check with you.</p>
+          <Link className="button light owner-sheet-banner-button" href="/contact-us">Talk with our team</Link>
+        </div>
       </aside>
     </section>
   </main>;
