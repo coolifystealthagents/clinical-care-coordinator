@@ -138,6 +138,10 @@ export function EditorialArticle(props: EditorialArticleProps) {
           <section className="article-section">
             <h2 id={headingId(section.heading)}>{section.heading}</h2>
             {section.paragraphs.map((paragraph, paragraphIndex) => <p key={paragraphIndex}>{renderInline(paragraph)}</p>)}
+            {section.table && <div className="article-table-wrap"><table>
+              <thead><tr>{section.table.headers.map((header) => <th key={header} scope="col">{header}</th>)}</tr></thead>
+              <tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{renderInline(cell)}</td>)}</tr>)}</tbody>
+            </table></div>}
           </section>
           {index === 2 && <ArticleBanner position="middle" />}
         </Fragment>)}

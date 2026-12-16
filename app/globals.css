@@ -238,3 +238,8 @@ html:root:has(link[rel="canonical"][href$="/services"]) body main > section.sect
 html:root:has(link[rel="canonical"]:is([href$="clinicalcarecoordinator.com/"],[href$="clinicalcarecoordinator.com"],[href$="clinicalcarecoordinator.com/"])) body main DIV.article-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
 }
 
+.article-table-wrap{width:100%;overflow-x:auto;margin:1.25rem 0 0}
+.article-table-wrap table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45}
+.article-table-wrap th,.article-table-wrap td{padding:.7rem .8rem;border:1px solid var(--line);text-align:left;vertical-align:top}
+.article-table-wrap th{background:#f3f6f2;color:var(--pine-dark)}
+

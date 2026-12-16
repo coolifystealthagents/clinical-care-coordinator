@@ -21,7 +21,7 @@ export type Service = {
   faq: FAQ[];
   reading: { label: string; href: string }[];
 };
-export type ArticleSection = { heading: string; paragraphs: string[] };
+export type ArticleSection = { heading: string; paragraphs: string[]; table?: { headers: string[]; rows: string[][] } };
 export type RelatedArticle = { label: string; href: string };
 export type EditorialFields = {
   indexable?: boolean;
