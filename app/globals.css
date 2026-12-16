@@ -226,3 +226,10 @@ body{overflow-x:clip}
   .article-banner-shell{grid-template-columns:1fr}
   .article-cta .owner-sheet-banner-button{width:100%;min-width:0;text-align:center}
 }
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href$="/about"]) body main > section.section.parent-proof > div > p.eyebrow{color:#cb9f94!important}
+html:root:has(link[rel="canonical"][href$="/blog"]) body main > section.collection-context > div > p.eyebrow{color:#cb9f94!important}
+html:root:has(link[rel="canonical"][href$="/research"]) body main > section.collection-context.research-context > div > p.eyebrow{color:#d4afa6!important}
+html:root:has(link[rel="canonical"][href$="/services"]) body main > section.section.boundary-panel > div > p.eyebrow{color:#cb9f94!important}
