@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/patient-care-coordinator.before.md",
+  "before_sha256": "a7db5a9207fbec8ffa054eb169b266fdeb90ac270a6dad5b5741ff6f2824f095",
+  "audit_path": "publishing/humanizer/patient-care-coordinator.audit.md",
+  "final_sha256": "fb14cfda57d61245da8de81a4392ca9f67517051a78d7a99b0d9efed1f8e3230",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Patient Care Coordinator",
+    "Overview of the Patient Care Coordinator Role",
+    "Typical Job Responsibilities",
+    "Skills and Qualifications Required",
+    "Work Environments and Settings",
+    "Career Opportunities and Growth",
+    "Tips for Success in the Role",
+    "Common questions",
+    "What does a patient care coordinator do?",
+    "Is a patient care coordinator a nurse?",
+    "What skills help in this role?",
+    "Can a patient care coordinator work from home?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 970,
+    "sentences": 113,
+    "average_sentence_words": 8.58,
+    "estimated_grade": 3.73,
+    "long_sentences": 0
+  }
+}
