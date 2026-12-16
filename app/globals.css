@@ -233,3 +233,8 @@ html:root:has(link[rel="canonical"][href$="/about"]) body main > section.section
 html:root:has(link[rel="canonical"][href$="/blog"]) body main > section.collection-context > div > p.eyebrow{color:#cb9f94!important}
 html:root:has(link[rel="canonical"][href$="/research"]) body main > section.collection-context.research-context > div > p.eyebrow{color:#d4afa6!important}
 html:root:has(link[rel="canonical"][href$="/services"]) body main > section.section.boundary-panel > div > p.eyebrow{color:#cb9f94!important}
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="clinicalcarecoordinator.com/"],[href$="clinicalcarecoordinator.com"],[href$="clinicalcarecoordinator.com/"])) body main DIV.article-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+}
+
