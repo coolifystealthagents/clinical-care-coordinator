@@ -72,6 +72,7 @@ export function EditorialCollection({ kind, items, searchParams = {} }: Props) {
     if (!normalizedQuery) return true;
     return `${item.title} ${item.summary} ${item.topic} ${item.finding ?? ''}`.toLocaleLowerCase().includes(normalizedQuery);
   });
+  if (kind === 'blog') filtered.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const pageParam = scalar(searchParams.page);
   const requestedPage = /^\d+$/.test(pageParam) ? Number(pageParam) : 1;
@@ -109,6 +110,11 @@ export function EditorialCollection({ kind, items, searchParams = {} }: Props) {
         <TopicVisual title={item.title} src={item.image} />
         <span className="pill">{item.topic}</span>
         <h3>{item.title}</h3>
+        {kind === 'blog' && item.publishedAt && (
+          <small>Published <time dateTime={item.publishedAt}>{new Date(item.publishedAt).toLocaleDateString('en-US', {
+            month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC',
+          })}</time></small>
+        )}
         <p>{item.summary}</p>
         {item.finding && <p className="research-card-finding"><strong>Finding:</strong> {item.finding}</p>}
         <span className="text-link">{kind === 'blog' ? `Read the guide${item.meta ? ` · ${item.meta}` : ''}` : 'Read the brief'}</span>
