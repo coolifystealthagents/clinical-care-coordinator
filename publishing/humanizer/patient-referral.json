@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/patient-referral.before.md",
+  "before_sha256": "90a17107866a28e1b172b2def1f454dcdf48daf67be154b5cab602f9c4ae0847",
+  "audit_path": "publishing/humanizer/patient-referral.audit.md",
+  "final_sha256": "7dcead976b25b9838a789c04b2bf5052ad54b8e4d0c1d4d4f0fbab0c50c9fb0a",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Patient Referral",
+    "Understanding Patient Referrals",
+    "Types of Medical Referrals",
+    "Steps in the Referral Process",
+    "Creating Effective Referral Letters",
+    "Managing Referral Follow-Up",
+    "Common Challenges and Solutions",
+    "Common questions",
+    "What is a patient referral?",
+    "Do I always need a referral?",
+    "What should a referral letter include?",
+    "How do clinics track referrals?",
+    "Why do referrals get delayed?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1703,
+    "sentences": 211,
+    "average_sentence_words": 8.07,
+    "estimated_grade": 3.38,
+    "long_sentences": 0
+  }
+}
