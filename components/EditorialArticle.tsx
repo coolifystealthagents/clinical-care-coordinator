@@ -44,6 +44,10 @@ function renderInline(text: string): ReactNode[] {
   });
 }
 
+function renderParagraphs(text: string): ReactNode[] {
+  return text.split(/\r?\n\s*\r?\n/).map((paragraph, index) => <p key={`paragraph-${index}`}>{renderInline(paragraph)}</p>);
+}
+
 function ArticleBanner({ position }: { position: 'top' | 'middle' | 'bottom' }) {
   return <section className="article-cta article-banner-shell owner-sheet-banner" data-article-banner={position} data-owner-banner="true" aria-label="Workflow consultation">
     <div className="article-banner-copy">
@@ -109,7 +113,7 @@ export function EditorialArticle(props: EditorialArticleProps) {
   };
   const faqSchema = {
     '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: props.faq.map((item) => ({
-      '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a.replace(/\*\*([^*]+)\*\*/g, '$1') },
+      '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s*\r?\n\s*/g, ' ') },
     })),
   };
 
@@ -148,11 +152,11 @@ export function EditorialArticle(props: EditorialArticleProps) {
         {props.methodology && <section><h2 id="methodology">Methodology</h2><p>{renderInline(props.methodology)}</p></section>}
         <section className="article-faq" aria-labelledby="common-questions">
           <h2 id="common-questions">Common questions</h2>
-          {props.faq.map((item) => <details key={item.q} open><summary>{item.q}</summary><p>{renderInline(item.a)}</p></details>)}
+          {props.faq.map((item) => <details key={item.q} open><summary>{item.q}</summary>{renderParagraphs(item.a)}</details>)}
         </section>
         {props.conclusion && <section className="article-conclusion" aria-labelledby="conclusion">
           <h2 id="conclusion">Conclusion</h2>
-          <p>{renderInline(props.conclusion)}</p>
+          {renderParagraphs(props.conclusion)}
         </section>}
         {props.sources.length > 0 && <section className="source-panel" aria-labelledby="references-heading">
           <h2 id="references-heading">References</h2>

@@ -55,6 +55,7 @@ import { october25ResearchPosts } from './october25-research';
 import { curatedBlogPosts, curatedResearchPosts } from './curated-content';
 import { december15BlogPosts } from './december15-blog';
 import { december16BlogPosts } from './december16-blog';
+import { december19BlogPosts } from './december19-blog';
 import { december17BlogPosts } from './december17-blog';
 
 const legacyBlogPosts: BlogPost[] = [
@@ -104,8 +105,8 @@ function applyEditorialPolicy<T extends { slug: string }>(
 }
 
 export const blogPosts: BlogPost[] = applyEditorialPolicy(
-  [...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november19BlogPosts, ...november20BlogPosts, ...november21BlogPosts, ...november23BlogPosts, ...november24BlogPosts, ...november22BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...october28BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...october12BlogPosts, ...legacyBlogPosts],
-  [...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november24BlogPosts, ...november23BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november20BlogPosts, ...november19BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...october28BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...curatedBlogPosts],
+  [...december19BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november19BlogPosts, ...november20BlogPosts, ...november21BlogPosts, ...november23BlogPosts, ...november24BlogPosts, ...november22BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...october28BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...october12BlogPosts, ...legacyBlogPosts],
+  [...december19BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november24BlogPosts, ...november23BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november20BlogPosts, ...november19BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...october28BlogPosts, ...october27BlogPosts, ...october26BlogPosts, ...october25BlogPosts, ...october22BlogPosts, ...curatedBlogPosts],
   blogArchiveGuide,
 );
 export const researchPosts: ResearchPost[] = applyEditorialPolicy(
