@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/patient-navigation.before.md",
+  "before_sha256": "fe4d3934bce3f5d901624136e54c76e3fa2f5ac641943816efad57f53f00b6bb",
+  "audit_path": "publishing/humanizer/patient-navigation.audit.md",
+  "final_sha256": "bb98dfd053884c1e5745c451806e93f20ce33aa6684c3438c95ea535c21f376e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Patient Navigation",
+    "What is Patient Navigation?",
+    "Role of Navigators in Cancer Care",
+    "Benefits to Patients and Families",
+    "Key Skills and Training for Navigators",
+    "Examples of Navigation Programs",
+    "How to Access Patient Navigation Services",
+    "Common questions",
+    "What is patient navigation?",
+    "What does a cancer navigator do?",
+    "What is the difference between a clinical and non-clinical navigator?",
+    "How much does patient navigation cost?",
+    "How do I find a patient navigator?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 4547,
+    "sentences": 583,
+    "average_sentence_words": 7.8,
+    "estimated_grade": 3.57,
+    "long_sentences": 0
+  }
+}
