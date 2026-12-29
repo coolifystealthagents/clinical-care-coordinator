@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/referral-form-for-patient.before.md",
+  "before_sha256": "9d87d54ec9da2c4d654709e8443ea2e83b30e4ddfa49b56dc9cd3dbd05c857b5",
+  "audit_path": "publishing/humanizer/referral-form-for-patient.audit.md",
+  "final_sha256": "e90548fb7464a03ee88f93b8a0be5c49966f43fa90773eddf1c07bec96e278e9",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Physician Referral Form - nckl",
+    "Purpose and Importance of Physician Referral Forms",
+    "Key Components of an Effective Referral Form",
+    "Best Practices for Completing Referral Forms",
+    "Common Challenges and How to Address Them",
+    "Examples of Referral Forms and Templates",
+    "Tips for Streamlining the Referral Process",
+    "Common questions",
+    "What is a referral form for patient care?",
+    "What should a referral form include?",
+    "How urgent should a referral be?",
+    "How can a clinic make referrals easier?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1089,
+    "sentences": 110,
+    "average_sentence_words": 9.9,
+    "estimated_grade": 3.78,
+    "long_sentences": 0
+  }
+}
