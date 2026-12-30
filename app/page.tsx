@@ -1,2 +1,5 @@
 import { HomePage } from '@/components/Marketing';
-export default function Page() { return <HomePage />; }
+import TeamFilm from "./TeamFilm";
+
+export default function Page() { return <><HomePage />
+<TeamFilm page="home" /></>; }

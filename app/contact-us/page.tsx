@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { LeadForm } from '@/components/LeadForm';
 import { site } from '@/lib/site';
 import './contact.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: 'Contact our care coordination staffing team',
@@ -36,5 +38,6 @@ export default function ContactPage() {
 
     <section className="contact-section faq-section"><div className="contact-faq-container"><div className="section-heading"><p className="eyebrow">Before you submit</p><h2>Contact questions.</h2></div>{faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}/>
-  </main>;
+  <TeamFilm page="contact" />
+</main>;
 }

@@ -7,6 +7,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { CircleCheckIcon, ClipboardCheckIcon, InboxIcon, RouteIcon } from '@/components/Icons';
 import { site } from '@/lib/site';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: 'Administrative care coordination services',
@@ -76,5 +78,6 @@ export default function ServicesPage() {
     <section className="section launch-path"><div className="section-heading"><p className="eyebrow">How engagement starts</p><h2>Begin with a workflow small enough to inspect.</h2><p>A conversation starts with operational context, not patient details, and does not commit either party to a placement or launch.</p></div><div className="path-line"><article><h3>Bring the current state</h3><p>Share the administrative steps, systems, queue owner, and recurring failure points. Keep patient information out of the inquiry form.</p></article><article><h3>Set acceptance rules</h3><p>Agree on inputs, output evidence, access, response rules, and the exact point where the work transfers.</p></article><article><h3>Test and review</h3><p>Use a limited initial scope, review a sample, and revise the procedure before adding volume or adjacent tasks.</p></article></div></section>
 
     <section className="closing"><p className="eyebrow">Bring one recurring queue</p><h2>Turn a coordination problem into a reviewable role.</h2><p>We can discuss fit and next steps without collecting patient or clinical details.</p><Link className="button light" href="/contact-us">Start the conversation</Link></section>
-  </main>;
+  <TeamFilm page="services" />
+</main>;
 }

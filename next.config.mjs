@@ -11,7 +11,7 @@ const securityHeaders = [
     "img-src 'self' data:",
     "font-src 'self' data:",
     "connect-src https://databull.stealthagents.us 'self' https://acrtracking.stealthagents.us https://cloudflareinsights.com",
-    "frame-src https://go.oncehub.com https://*.oncehub.com https://*.scheduleonce.com",
+    "frame-src https://www.youtube-nocookie.com/embed/ZjVmnKhruqo https://go.oncehub.com https://*.oncehub.com https://*.scheduleonce.com",
   ].join('; ') },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'X-Content-Type-Options', value: 'nosniff' },
