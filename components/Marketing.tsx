@@ -52,8 +52,8 @@ export function HomePage() {
       <section className="section handoff-section">
         <figure className="handoff-photo">
           <Image
-            src="/editorial/controlled-launch-handoff.webp"
-            alt="Two clinic team members reviewing an administrative handoff document at a desk"
+            src="/section-images/M-PEOPLE-012.webp"
+            alt="Assistant meeting with colleagues"
             width={1200}
             height={800}
             sizes="(max-width: 950px) 90vw, 43vw"
@@ -65,7 +65,7 @@ export function HomePage() {
       <ReviewLane />
 
       <section className="section credibility-section">
-        <div className="team-photo"><Image src="/brand/stealth-agents-team-bacolod.webp" alt="Stealth Agents team members in the Bacolod office" fill sizes="(max-width: 800px) 100vw, 48vw" /></div>
+        <div className="team-photo"><Image src="/section-images/M-PEOPLE-013.webp" alt="Assistant meeting with colleagues" fill sizes="(max-width: 800px) 100vw, 48vw" /></div>
         <div><p className="eyebrow">Powered by Stealth Agents</p><h2>People behind the operational support.</h2><p>Clinical Care Coordinator is powered by Stealth Agents. Candidate matching and ongoing support are grounded in role clarity, documented expectations, and accountable management.</p><p>This is a staffing service for administrative coordination. It does not provide medical care or replace licensed personnel.</p><Link className="quiet-link" href="/about">Read how the model works</Link></div>
       </section>
 
