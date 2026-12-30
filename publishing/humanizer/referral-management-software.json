@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/referral-management-software.before.md",
+  "before_sha256": "813f606b82e55444df6b3bedba53c8ae4a7eacf1c90db36055eb1239701b48d0",
+  "audit_path": "publishing/humanizer/referral-management-software.audit.md",
+  "final_sha256": "133d4daf5aeb44a5e6787f64544bb06752d1574de7615aa2e0d18b74ca85998e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Top Healthcare Software for ReferralMD in 2026",
+    "Introduction to Referral Management Software",
+    "Overview of ReferralMD Features and Benefits",
+    "Comparison with Other Leading Referral Software",
+    "Integration with Appointment Reminder Systems",
+    "User Experience and Implementation Considerations",
+    "Future Trends in Referral Management Technology",
+    "Common questions",
+    "What is referral management software?",
+    "Is ReferralMD free?",
+    "Which referral tool fits a small clinic?",
+    "How do referral and reminder tools work together?",
+    "Conclusion",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1209,
+    "sentences": 130,
+    "average_sentence_words": 9.3,
+    "estimated_grade": 3.82,
+    "long_sentences": 0
+  }
+}
